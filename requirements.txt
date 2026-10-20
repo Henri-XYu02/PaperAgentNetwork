@@ -1,0 +1,19 @@
+# PAN and the task evaluators it runs, pinned to the versions the paper's runs
+# used (Python 3.11). Minimum versions alone are not enough: a fresh install
+# picked up openai 3.x, which drops the httpx dependency the tests use.
+openai==2.54.0
+httpx==0.28.1
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.5
+networkx==3.6.1
+matplotlib==3.11.1
+pyyaml==6.0.3
+pypdf==6.16.2
+torch==2.5.1          # autolab_resnet_bit_flip, KernelBench tasks
+torchvision==0.20.1   # autolab_resnet_bit_flip
+pytest==9.1.1
+# Preparing the SciCode, TravelPlanner and MLE-Bench tasks (scripts/prepare_tasks.py)
+gdown==6.4.2
+h5py==3.16.0
+kaggle==2.2.4

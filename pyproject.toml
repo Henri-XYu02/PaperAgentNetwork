@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pan"
+version = "0.0.1"
+description = "Paper Agent Network: literature-grounded multi-agent program evolution"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["pan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# `tmp_path` defaults under /tmp, which on this host is the root filesystem that
+# other users keep at 100%. One test calling a task's `setup()` copies eplb's
+# 234 MB trace and filled the disk mid-run.
+tmp_path_retention_count = 1
+tmp_path_retention_policy = "failed"
+markers = [
+    "gpu: needs a CUDA GPU (compiles and times real kernels)",
+    "enroot: starts real containers via enroot",
+    "network: hits the real alphaXiv/GitHub APIs",
+]

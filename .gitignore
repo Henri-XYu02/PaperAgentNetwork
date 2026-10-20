@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+corpus_cache/
+runs/
+api_key/
+.api-key.txt
+*.key
+.env
+.hf_token.txt
+
+# Externally cloned dependencies (see README.md) — fetched per
+# environment, not part of this repo's own source.
+third_party/
+
+# `data`, `runs` and `logs` are symlinks onto a large volume; a trailing-slash
+# pattern misses a symlink.
+data
+runs
+logs
+.vscode/
+
+# Archives and packed benchmark files
+*.zip
+*.tar.gz
+
+
+# Paper context written by runs: pools, frozen selections, text, method trees, PDFs.
+/paper/
+.venv/
