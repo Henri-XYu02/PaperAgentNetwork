@@ -210,7 +210,11 @@ def mlebench() -> None:
         subprocess.run([sys.executable, "-c",
                         "import importlib.util, sys; from pathlib import Path\n"
                         f"sys.path.insert(0, {str(grader)!r})\n"
-                        f"spec = importlib.util.spec_from_file_location('prep', {str(grader / package / 'prepare.py')!r})\n"
+                        # As a module of its package: some prepare.py import siblings relatively.
+                        f"name = 'mlebench.competitions.' + {competition.replace('-', '_')!r}\n"
+                        f"package = importlib.util.spec_from_file_location(name, {str(grader / package / '__init__.py')!r}, submodule_search_locations=[{str(grader / package)!r}])\n"
+                        "sys.modules[name] = importlib.util.module_from_spec(package)\n"
+                        f"spec = importlib.util.spec_from_file_location(name + '.prepare', {str(grader / package / 'prepare.py')!r})\n"
                         "module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)\n"
                         f"module.prepare(raw=Path({str(raw)!r}), public=Path({str(public)!r}), private=Path({str(private)!r}))"],
                        check=True)

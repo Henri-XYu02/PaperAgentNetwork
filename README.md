@@ -37,7 +37,7 @@ Contents: [1. Setup](#1-setup) · [2. Quickstart](#2-quickstart) · [3. Running 
 ### Python environment
 
 ```bash
-git clone <this repository> PaperAgentNetwork && cd PaperAgentNetwork
+git clone https://github.com/Henri-XYu02/PaperAgentNetwork.git && cd PaperAgentNetwork
 python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
