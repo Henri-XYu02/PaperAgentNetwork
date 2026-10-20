@@ -13,7 +13,9 @@
 # `paper/pools/` holds each task's candidate papers and its saved choice of
 # agents and reserves, and `paper/cache/tree` the method index of each chosen
 # paper; with both, a run uses the paper's papers without paying for selection
-# or indexing. Paper text and PDFs are left out: open-access papers are fetched
+# or indexing. Pools ship with paper ids and titles but without abstracts, which
+# belong to each paper's authors or publisher; a run with a saved choice never
+# reads them. Paper text and PDFs are left out: open-access papers are fetched
 # again on first read, and PDFs added by hand have to be supplied by whoever
 # runs the tasks.
 set -euo pipefail
@@ -21,7 +23,23 @@ ROOT=$(realpath "$(dirname "$0")/..")
 DATA=$(realpath "${PAN_DATA:-$ROOT/data}")
 OUT=$(realpath -m "${1:-pan_benchmarks.tar.gz}")
 SKIP=$(mktemp)
-trap 'rm -f "$SKIP"' EXIT
+STAGE=$(mktemp -d)
+trap 'rm -rf "$SKIP" "$STAGE"' EXIT
+mkdir -p "$STAGE/paper"
+cp -r "$ROOT/paper/pools" "$STAGE/paper/pools"
+PY=$([ -x "$ROOT/.venv/bin/python" ] && echo "$ROOT/.venv/bin/python" || echo python3)
+"$PY" - "$STAGE/paper/pools" <<'PY'
+import json, sys
+from pathlib import Path
+def strip(value):
+    if isinstance(value, dict):
+        return {k: strip(v) for k, v in value.items() if k != "abstract"}
+    if isinstance(value, list):
+        return [strip(v) for v in value]
+    return value
+for path in Path(sys.argv[1]).glob("*.json"):
+    path.write_text(json.dumps(strip(json.loads(path.read_text())), indent=1))
+PY
 {
   echo 'benchmarks/adrs_bench/llm_sql/evaluator/datasets'
   echo 'benchmarks/adrs_bench/cloudcast/evaluator/profiles'
@@ -37,5 +55,6 @@ tar -czhf "$OUT" --exclude='*.tmp' --exclude='__pycache__' --exclude='build.log'
     -C "$DATA" benchmarks/adaevolve_bench benchmarks/adrs_bench benchmarks/autolab_calib \
     -C "$ROOT" --transform 's|^licenses/|benchmarks/|' \
        licenses/LICENSE-skydiscover licenses/LICENSE-autolab licenses/BENCHMARKS.md \
-       paper/pools paper/cache/tree
+       paper/cache/tree \
+    -C "$STAGE" paper/pools
 echo "wrote $OUT ($(du -h "$OUT" | cut -f1))"
