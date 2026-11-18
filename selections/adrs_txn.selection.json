@@ -1,0 +1,24 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:19:10",
+ "choices": [
+  {
+   "paper_id": "openalex:W2072544773",
+   "title": "Transactional contention management as a non-clairvoyant scheduling problem",
+   "reason": "Directly addresses transaction conflicts and makespan. Its work-conserving contention-management and GREEDY-style resource arbitration provide implementable mechanisms for deciding which conflicting transaction proceeds and can guide schedule construction.",
+   "lineage": "Standalone transaction-scheduling/contention-management work."
+  },
+  {
+   "paper_id": "2608.08175",
+   "title": "AOC-CBS: Anytime-Optimal Continuous-time Conflict-Based Search",
+   "reason": "Provides a concrete conflict-based scheduling algorithm: construct a feasible schedule, detect conflicts, branch on conflict resolutions, and use safe-interval repair to improve makespan. The same conflict-resolution structure can be adapted from agent paths to transaction/resource reservations.",
+   "lineage": "Conflict-Based Search / continuous-time MAPF lineage."
+  },
+  {
+   "paper_id": "2512.23150",
+   "title": "Constraint programming model and biased random-key genetic algorithm for coupled task scheduling",
+   "reason": "The exact-delay coupled-task formulation is structurally relevant to transactions with ordered operations and resource constraints. Its constraint model, restart/shake strategy, and local-improvement construction offer implementable scheduling heuristics, although the genetic-search component should be adapted rather than copied wholesale.",
+   "lineage": "Coupled-task scheduling / CP and BRKGA lineage."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 12:10:55",
+ "choices": [
+  {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "reason": "Provides a concrete adaptive partial-string-matching context model that can be implemented online for next-byte prediction, combining short-history Markov contexts with backoff to longer or partially matching contexts. This directly targets the task's mixed Markov, periodic, and structured byte streams.",
+   "lineage": "Adaptive context/partial-string matching compression"
+  },
+  {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "reason": "Describes a concrete context-modeling and adaptive probability-estimation framework. Although designed for binary symbols, its per-context state updates, context selection, and probability adaptation can be transferred to byte prediction using bitwise or byte-derived contexts.",
+   "lineage": "CABAC-style adaptive context probability estimation"
+  },
+  {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "reason": "Offers a lightweight online locality-of-reference heuristic based on self-organizing sequential search and adaptive integer coding. Its recency/frequency adaptation is implementable as a byte predictor and is especially applicable to runs, repeated motifs, and regime-local symbol distributions.",
+   "lineage": "Locally adaptive recency/self-organizing compression"
+  }
+ ]
+}

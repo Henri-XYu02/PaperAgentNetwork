@@ -1,0 +1,42 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:13:39",
+ "choices": [
+  {
+   "paper_id": "2608.13057",
+   "title": "TEMPO: Makespan-Aware Expert-Parallel Load Balancing",
+   "reason": "Directly addresses the task with an implementable max-affine expert-cost model and a fixed-charge makespan dispatcher. Its explicit treatment of replica-dependent memory cost and GEMM tile padding is useful for optimizing both balance quality and the resulting placement plan, while the millisecond-scale solver targets the algorithm-speed half of the rubric.",
+   "lineage": "Makespan-aware expert dispatch and replica placement"
+  },
+  {
+   "paper_id": "2603.28768",
+   "title": "CRAFT: Efficient Expert Replication Framework",
+   "reason": "Provides a directly applicable replication heuristic: estimate the marginal benefit of each additional expert replica and select fine-grained per-layer replicas under a memory budget. This offers a practical alternative to naive over-replication and can be adapted to assign selected replicas across GPUs.",
+   "lineage": "Marginal-benefit, memory-budgeted expert replication"
+  },
+  {
+   "paper_id": "2606.04101",
+   "title": "UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes",
+   "reason": "Its quota-driven planner is designed for exact-load, real-time balancing and is highly relevant to fast replica-count decisions and GPU assignment. The hierarchical organization and efficient planning are especially applicable when the evaluator rewards rebalancing speed as well as final imbalance.",
+   "lineage": "Quota-driven hierarchical exact-load planning"
+  },
+  {
+   "paper_id": "2509.25041",
+   "title": "GRACE-MoE: Grouping and Replication with Locality-Aware Routing for SMoE inference",
+   "reason": "Directly targets expert grouping, dynamic replication, replica selection, and hierarchical GPU/node placement. Its locality-aware routing and hierarchical communication design could improve the benchmark's balance/placement quality without requiring expensive global search.",
+   "lineage": "GRACE-MoE; standalone grouping-and-replication/locality-aware placement line"
+  },
+  {
+   "paper_id": "2605.08639",
+   "title": "ReLibra: Routing-Replay-Guided Load Balancing for MoE",
+   "reason": "Provides concrete mechanisms for the exact bottleneck: expert reordering across nodes and dynamic within-node replication based on known or predicted routing loads. Its hierarchical separation of batch-level and micro-batch-level balancing could inspire a fast two-timescale rebalancer.",
+   "lineage": "ReLibra; routing-replay-guided hierarchical load balancing line"
+  },
+  {
+   "paper_id": "2504.03871",
+   "title": "HeterMoE: Efficient Training of Mixture-of-Experts Models on Heterogeneous GPUs",
+   "reason": "Its asymmetric expert assignment strategy is directly applicable to assigning different numbers of expert replicas to GPUs with differing effective capacities. The construction can be adapted to weighted bin packing or greedy assignment, offering a mechanism distinct from locality-aware replication.",
+   "lineage": "HeterMoE; heterogeneous-capacity asymmetric expert assignment line"
+  }
+ ]
+}

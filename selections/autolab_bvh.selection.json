@@ -1,0 +1,36 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:58:56",
+ "choices": [
+  {
+   "paper_id": "openalex:W2139317493",
+   "title": "Spatial splits in bounding volume hierarchies",
+   "reason": "Provides a concrete BVH construction method using SAH-guided spatial splitting. Duplicating triangles across split regions can produce tighter bounds and reduce ray traversal and triangle tests, making it directly applicable to Build() and Intersect().",
+   "lineage": "Spatial-split BVH construction"
+  },
+  {
+   "paper_id": "2506.22849",
+   "title": "DOBB-BVH: Efficient Ray Traversal by Transforming Wide BVHs into Oriented Bounding Boxes",
+   "reason": "Describes a concrete post-build conversion from axis-aligned BVHs to OBB or k-DOP hierarchies using a fixed set of quantized orientations. Tighter oriented bounds could reduce traversal work for elongated or rotated geometry, and the ray/volume tests can plausibly be implemented in solve.cpp.",
+   "lineage": "Oriented/discrete-orientation BVH traversal"
+  },
+  {
+   "paper_id": "openalex:W2977977922",
+   "title": "Hash-Based Ray Path Prediction: Skipping BVH Traversal Computation by Exploiting Ray Locality",
+   "reason": "Uses spatial and ray locality to predict previously traversed BVH paths, potentially allowing coherent primary rays to test likely hit leaves before normal traversal. This is a distinct traversal heuristic that could be implemented with a small ray-path cache and a correctness fallback.",
+   "lineage": "Ray-locality path prediction"
+  },
+  {
+   "paper_id": "openalex:W2137706341",
+   "title": "Fast BVH Construction on GPUs",
+   "reason": "The paper describes concrete Morton-code and top-down SAH BVH construction methods. Although construction is not timed here, a higher-quality SAH hierarchy could reduce traversal work for the fixed triangle scene, and the top-down SAH idea is implementable on the CPU.",
+   "lineage": "BVH construction and hierarchy-quality lineage"
+  },
+  {
+   "paper_id": "2511.15028",
+   "title": "Decoupling Data Layouts from Bounding Volume Hierarchies",
+   "reason": "Its focus on BVH data layout, cache utilization, and vectorization is directly relevant to CPU Intersect() performance. Layout techniques such as compact, traversal-oriented node storage and SIMD-friendly organization could plausibly improve this implementation.",
+   "lineage": "BVH data-layout and representation lineage"
+  }
+ ]
+}

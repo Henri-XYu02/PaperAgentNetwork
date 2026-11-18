@@ -143,6 +143,46 @@ def load_api_key() -> str:
     return KEY_FILE.read_text().strip()
 
 
+# The same OpenAI models on Amazon Bedrock: set PAN_BEDROCK_KEYS to an IAM access-key
+# CSV (as the AWS console exports it) and pass Bedrock model ids, e.g.
+# `us.openai.gpt-5.6-luna` — a bare `openai.*` id is refused on-demand.
+BEDROCK_REGION = os.environ.get("PAN_BEDROCK_REGION", "us-east-1")
+
+
+def bedrock_token(key_csv: str, region: str = BEDROCK_REGION) -> str:
+    """A Bedrock bearer token signed from IAM keys. It lasts 12 hours, which
+    outlives a run: `run_lane.sh` caps each at 6."""
+    import base64
+    import csv
+
+    import boto3
+    from botocore.auth import SigV4QueryAuth
+    from botocore.awsrequest import AWSRequest
+
+    with open(key_csv, encoding="utf-8-sig") as f:
+        row = next(csv.DictReader(f))
+    credentials = boto3.Session(
+        aws_access_key_id=row["Access key ID"].strip(),
+        aws_secret_access_key=row["Secret access key"].strip()).get_credentials()
+    request = AWSRequest(method="POST", url="https://bedrock.amazonaws.com/",
+                         headers={"host": "bedrock.amazonaws.com"},
+                         params={"Action": "CallWithBearerToken"})
+    SigV4QueryAuth(credentials, "bedrock", region, expires=43200).add_auth(request)
+    signed = request.url.replace("https://", "") + "&Version=1"
+    return "bedrock-api-key-" + base64.b64encode(signed.encode()).decode()
+
+
+def bedrock_base_url(region: str = BEDROCK_REGION) -> str:
+    return f"https://bedrock-runtime.{region}.amazonaws.com/openai/v1"
+
+
+def make_client() -> OpenAI:
+    keys = os.environ.get("PAN_BEDROCK_KEYS")
+    if keys:
+        return OpenAI(api_key=bedrock_token(keys), base_url=bedrock_base_url())
+    return OpenAI(api_key=load_api_key())
+
+
 def _truncate(text: str) -> str:
     if len(text) <= MAX_TOOL_OUTPUT:
         return text
@@ -429,7 +469,7 @@ class AgentTools:
 
         target.write_text(updated)
         delta = len(updated) - len(original)
-        return (f"applied {applied} block(s) to {target.relative_to(self.workdir)} "
+        return (f"applied {applied} block(s) to {target.relative_to(self.workdir.resolve())} "
                 f"({delta:+d} chars)")
 
     def _candidate_in(self, cmd: str) -> Path | None:
@@ -672,7 +712,7 @@ class AgentTools:
             return f"refused: {path} belongs to the grader"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(content)
-        return f"wrote {target.relative_to(self.workdir)} ({len(content)} chars)"
+        return f"wrote {target.relative_to(self.workdir.resolve())} ({len(content)} chars)"
 
     def corpus(self, name: str, arguments: dict) -> str:
         # A non-arXiv paper has no alphaXiv record. Route it to the source it
@@ -766,7 +806,7 @@ class PaperAgent:
         # which is what makes a re-tasked agent keep its context.
         self.transcript: list[dict] = []
         self.compactions = 0
-        self._client = client or OpenAI(api_key=load_api_key())
+        self._client = client or make_client()
 
     @property
     def _window_chars(self) -> int:
@@ -894,14 +934,17 @@ class PaperAgent:
 
         Rate limits and 5xx are transient and documented as retryable; a 502 at
         agent start ended a whole task. Anything else (a bad request, an auth
-        failure) is ours and is raised at once.
+        failure) is ours and is raised at once — except Bedrock's `invalid_prompt`,
+        a usage-policy flag on an ordinary turn that ended a no-persist
+        `ada_signal` run at 8 of 30 evaluations.
         """
         for attempt in range(API_RETRIES):
             try:
                 return self._client.responses.create(**params)
             except (APIConnectionError, APIStatusError) as exc:
                 status = getattr(exc, "status_code", None)
-                retryable = isinstance(exc, APIConnectionError) or status == 429 or (
+                flagged = getattr(exc, "code", None) == "invalid_prompt"
+                retryable = isinstance(exc, APIConnectionError) or status == 429 or flagged or (
                     status is not None and status >= 500)
                 if not retryable or attempt + 1 == API_RETRIES:
                     raise

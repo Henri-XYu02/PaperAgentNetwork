@@ -1,0 +1,1187 @@
+{
+ "task": "adrs_prism",
+ "resolved_at": "2026-09-18T09:31:55",
+ "topics": [
+  "transformers",
+  "model-serving-infrastructure",
+  "evolutionary-algorithms",
+  "cs.LG",
+  "cs.CL",
+  "cs.DC",
+  "cs.NE",
+  "cs.OS",
+  "math.OC",
+  "stat.ML"
+ ],
+ "found": {
+  "topics_used": [
+   "transformers",
+   "model-serving-infrastructure",
+   "evolutionary-algorithms",
+   "cs.LG",
+   "cs.CL",
+   "cs.DC",
+   "cs.NE",
+   "cs.OS",
+   "math.OC",
+   "stat.ML"
+  ],
+  "pool_size": 168,
+  "keyword_query": "assign cluster worst cache pressure ratio across gpus",
+  "keyword_matches": [
+   {
+    "paper_id": "2606.00946",
+    "title": "Lodestar: An Online-Learning LLM Inference Router - arXiv"
+   },
+   {
+    "paper_id": "2606.24506",
+    "title": "Efficient Multi-LLM Serving for Cold MoE Models through KV-Cache ..."
+   },
+   {
+    "paper_id": "2505.04021",
+    "title": "Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning"
+   },
+   {
+    "paper_id": "2504.08930",
+    "title": "VectorLiteRAG: Latency-Aware and Fine-Grained Resource ... - arXiv"
+   },
+   {
+    "paper_id": "2606.01839",
+    "title": "1 Introduction - arXiv"
+   },
+   {
+    "paper_id": "2606.17949",
+    "title": "RouteBalance: Fused Model Routing and Load Balancing for ... - arXiv"
+   },
+   {
+    "paper_id": "2604.26837",
+    "title": "Unifying Sparse Attention with Hierarchical Memory for Scalable ..."
+   },
+   {
+    "paper_id": "2608.07971",
+    "title": "Elastic Configuration and Interference-Aware Orchestration for GPU ..."
+   },
+   {
+    "paper_id": "2410.17954",
+    "title": "ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive ..."
+   },
+   {
+    "paper_id": "2607.09889",
+    "title": "A Learnable Dirichlet-Process Cache Between State-Space Models ..."
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2503.06823",
+    "title": "eMoE: Task-aware Memory Efficient Mixture-of-Experts-Based (MoE) Model  Inference",
+    "score": 0.383,
+    "shared_topics": [
+     "cs.DC",
+     "cs.LG"
+    ],
+    "matched_terms": [
+     "cost",
+     "each",
+     "every",
+     "gpus",
+     "higher",
+     "model",
+     "models",
+     "rather",
+     "systems",
+     "task",
+     "tasks",
+     "than"
+    ],
+    "found_via": "cs.DC",
+    "published": "2025-03-10T01:11:52.000Z",
+    "votes": 276
+   },
+   {
+    "paper_id": "2609.04019",
+    "title": "DREAM: Deep-Reparametrization of Adaptive Regularization Maps for Fast Zero-Shot Self-Supervised Learning",
+    "score": 0.287,
+    "shared_topics": [
+     "math.OC"
+    ],
+    "matched_terms": [
+     "across",
+     "algorithm",
+     "between",
+     "block",
+     "means",
+     "model",
+     "models",
+     "smaller",
+     "than"
+    ],
+    "found_via": "math.OC",
+    "published": "2026-09-03T15:58:39.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2605.22817",
+    "title": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search",
+    "score": 0.292,
+    "shared_topics": [
+     "cs.CL",
+     "cs.LG",
+     "cs.NE",
+     "evolutionary-algorithms",
+     "transformers"
+    ],
+    "matched_terms": [
+     "across",
+     "algorithm",
+     "but",
+     "case",
+     "code",
+     "llm",
+     "models",
+     "task",
+     "tasks",
+     "where"
+    ],
+    "found_via": "cs.NE",
+    "published": "2026-05-21T17:59:26.000Z",
+    "votes": 245
+   },
+   {
+    "paper_id": "2609.02702",
+    "title": "Trace as State: Reasoning Traces as Conditional States for Long-Context Transformers",
+    "score": 0.308,
+    "shared_topics": [
+     "cs.CL"
+    ],
+    "matched_terms": [
+     "across",
+     "before",
+     "block",
+     "but",
+     "case",
+     "initial",
+     "metric",
+     "model",
+     "models",
+     "task",
+     "tasks",
+     "than",
+     "these",
+     "worst"
+    ],
+    "found_via": "cs.CL",
+    "published": "2026-09-02T15:06:46.000Z",
+    "votes": 61
+   },
+   {
+    "paper_id": "2504.19720",
+    "title": "Taming the Titans: A Survey of Efficient LLM Inference Serving",
+    "score": 0.312,
+    "shared_topics": [
+     "cs.CL",
+     "cs.DC",
+     "cs.LG",
+     "model-serving-infrastructure",
+     "transformers"
+    ],
+    "matched_terms": [
+     "across",
+     "but",
+     "cluster",
+     "combined",
+     "gpu",
+     "into",
+     "llm",
+     "model",
+     "models",
+     "placement",
+     "request",
+     "serving",
+     "several",
+     "tasks",
+     "these"
+    ],
+    "found_via": "model-serving-infrastructure",
+    "published": "2025-04-28T12:14:02.000Z",
+    "votes": 128
+   },
+   {
+    "paper_id": "2609.04774",
+    "title": "Adaptive Context Parallelism for Production LLM Serving",
+    "score": 0.308,
+    "shared_topics": [
+     "cs.OS"
+    ],
+    "matched_terms": [
+     "across",
+     "baseline",
+     "cache",
+     "cluster",
+     "cost",
+     "gpu",
+     "llm",
+     "loads",
+     "placement",
+     "request",
+     "serving",
+     "systems",
+     "under",
+     "which"
+    ],
+    "found_via": "cs.OS",
+    "published": "2026-09-04T06:10:15.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2609.05304",
+    "title": "What Makes a Redundant Representation Remember? Lineage Isolation, Not Masking",
+    "score": 0.296,
+    "shared_topics": [
+     "cs.NE"
+    ],
+    "matched_terms": [
+     "across",
+     "baseline",
+     "benchmarks",
+     "every",
+     "not",
+     "one",
+     "rather",
+     "real",
+     "than",
+     "under",
+     "which"
+    ],
+    "found_via": "cs.NE",
+    "published": "2026-09-04T15:57:10.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.03677",
+    "title": "Understanding Autonomous Driving Datasets by Describing Differences between Image Subsets in Natural Language",
+    "score": 0.287,
+    "shared_topics": [
+     "cs.CL",
+     "cs.LG",
+     "cs.NE"
+    ],
+    "matched_terms": [
+     "across",
+     "benchmark",
+     "between",
+     "evaluate",
+     "implementation",
+     "models",
+     "not",
+     "real",
+     "which"
+    ],
+    "found_via": "cs.NE",
+    "published": "2026-09-03T11:15:23.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2609.03352",
+    "title": "Efficient Constant Optimization for Symbolic Regression with GPU-Accelerated Tree-Based Genetic Programming",
+    "score": 0.296,
+    "shared_topics": [
+     "cs.DC",
+     "cs.LG",
+     "cs.NE",
+     "evolutionary-algorithms"
+    ],
+    "matched_terms": [
+     "across",
+     "benchmark",
+     "but",
+     "code",
+     "cost",
+     "fixed",
+     "gpu",
+     "initial",
+     "into",
+     "one",
+     "than"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-09-03T04:20:27.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2609.01338",
+    "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+    "score": 0.268,
+    "shared_topics": [
+     "cs.DC",
+     "cs.LG",
+     "cs.OS",
+     "model-serving-infrastructure"
+    ],
+    "matched_terms": [
+     "between",
+     "cache",
+     "gpu",
+     "into",
+     "llm",
+     "model",
+     "pressure",
+     "real",
+     "request",
+     "under",
+     "where"
+    ],
+    "found_via": "model-serving-infrastructure",
+    "published": "2026-09-01T14:49:20.000Z",
+    "votes": 13
+   },
+   {
+    "paper_id": "2609.03355",
+    "title": "ALRA: Adaptive Local Relational Alignment for Logit-Based Pre-training Distillation of Autoregressive Language Models",
+    "score": 0.225,
+    "shared_topics": [
+     "cs.CL",
+     "cs.LG",
+     "stat.ML",
+     "transformers"
+    ],
+    "matched_terms": [
+     "across",
+     "baseline",
+     "benchmarks",
+     "each",
+     "models",
+     "term"
+    ],
+    "found_via": "stat.ML",
+    "published": "2026-09-03T04:26:39.000Z",
+    "votes": 14
+   },
+   {
+    "paper_id": "2609.04382",
+    "title": "Privacy Failure in Split-LLM Training, The Returned Gradient Nullifies the Decoys",
+    "score": 0.233,
+    "shared_topics": [
+     "cs.DC",
+     "cs.LG",
+     "transformers"
+    ],
+    "matched_terms": [
+     "across",
+     "baseline",
+     "before",
+     "case",
+     "does",
+     "each",
+     "every",
+     "exactly",
+     "finding",
+     "fixed",
+     "including",
+     "leaving",
+     "llm",
+     "model",
+     "not",
+     "one",
+     "real",
+     "systems",
+     "which",
+     "whose"
+    ],
+    "found_via": "cs.DC",
+    "published": "2026-09-03T18:43:24.000Z",
+    "votes": 3
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2505.04021",
+   "title": "Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2504.08930",
+   "title": "VectorLiteRAG: Latency-Aware and Fine-Grained Resource ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W4387321091",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4386721862",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2606.00946",
+   "title": "Lodestar: An Online-Learning LLM Inference Router - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2606.24506",
+   "title": "Efficient Multi-LLM Serving for Cold MoE Models through KV-Cache ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2606.01839",
+   "title": "1 Introduction - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2410.17954",
+   "title": "ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2504.19720",
+   "title": "Taming the Titans: A Survey of Efficient LLM Inference Serving",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.04774",
+   "title": "Adaptive Context Parallelism for Production LLM Serving",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.01338",
+   "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2606.17949",
+   "title": "RouteBalance: Fused Model Routing and Load Balancing for ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2604.26837",
+   "title": "Unifying Sparse Attention with Hierarchical Memory for Scalable ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W4404401018",
+   "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2503.06823",
+   "title": "eMoE: Task-aware Memory Efficient Mixture-of-Experts-Based (MoE) Model  Inference",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.03677",
+   "title": "Understanding Autonomous Driving Datasets by Describing Differences between Image Subsets in Natural Language",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.04382",
+   "title": "Privacy Failure in Split-LLM Training, The Returned Gradient Nullifies the Decoys",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2608.07971",
+   "title": "Elastic Configuration and Interference-Aware Orchestration for GPU ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2607.09889",
+   "title": "A Learnable Dirichlet-Process Cache Between State-Space Models ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W4362515116",
+   "title": "A Survey of Large Language Models",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4393578753",
+   "title": "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4324297016",
+   "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2152762220": {
+   "paper_id": "openalex:W2152762220",
+   "title": "Glyph-based Visualization: Foundations, Design Guidelines, Techniques and Applications",
+   "topics": [
+    "Glyph (data visualization)",
+    "Computer science",
+    "Visualization",
+    "Data visualization",
+    "Information visualization",
+    "Rendering (computer graphics)"
+   ],
+   "published": "2012",
+   "votes": 266,
+   "venue": "Cronfa (Swansea University)",
+   "pdf_urls": [
+    "https://cronfa.swan.ac.uk/Record/cronfa19674"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.2312/conf/eg2013/stars/039-063",
+   "full_text": null
+  },
+  "openalex:W1567218086": {
+   "paper_id": "openalex:W1567218086",
+   "title": "Data Imprecision in Computational Geometry",
+   "topics": [
+    "Correctness",
+    "Mathematical proof",
+    "Algorithm",
+    "Position (finance)",
+    "Computer science",
+    "Point (geometry)"
+   ],
+   "published": "2009",
+   "votes": 59,
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "pdf_urls": [
+    "https://dspace.library.uu.nl/handle/1874/36022"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W2788575766": {
+   "paper_id": "openalex:W2788575766",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container using formulation space search",
+   "topics": [
+    "Container (type theory)",
+    "Packing problems",
+    "Heuristic",
+    "Mathematical optimization",
+    "Mathematics",
+    "Integer (computer science)"
+   ],
+   "published": "2018",
+   "votes": 1,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/1802.07519"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.1802.07519",
+   "full_text": true
+  },
+  "openalex:W2025309272": {
+   "paper_id": "openalex:W2025309272",
+   "title": "The directed Hausdorff distance between imprecise point sets",
+   "topics": [
+    "Hausdorff distance",
+    "Mathematics",
+    "Point (geometry)",
+    "Upper and lower bounds",
+    "Combinatorics",
+    "Hausdorff space"
+   ],
+   "published": "2011",
+   "votes": 23,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0304397511001058/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2011.01.039",
+   "full_text": null
+  },
+  "openalex:W2783612938": {
+   "paper_id": "openalex:W2783612938",
+   "title": "Additive manufacturing of ceramics and ceramic composites via robocasting",
+   "topics": [
+    "Ceramic",
+    "Materials science",
+    "Composite material"
+   ],
+   "published": "2017",
+   "votes": 35,
+   "venue": "Spiral (Imperial College London)",
+   "pdf_urls": [
+    "http://hdl.handle.net/10044/1/55940"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.25560/55940",
+   "full_text": null
+  },
+  "openalex:W1587557763": {
+   "paper_id": "openalex:W1587557763",
+   "title": "Development of Novel Image Analysis Methods for the Morphological Quantification of Filamentous Fungi",
+   "topics": [
+    "Filamentous fungus",
+    "Digital image analysis",
+    "Biology",
+    "Artificial intelligence",
+    "Computer science",
+    "Computer vision"
+   ],
+   "published": "2010",
+   "votes": 6,
+   "venue": "Arrow - TU Dublin (Technological University Dublin)",
+   "pdf_urls": [
+    "https://arrow.dit.ie/sciendoc/92"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.21427/d7730d",
+   "full_text": null
+  },
+  "openalex:W2137054396": {
+   "paper_id": "openalex:W2137054396",
+   "title": "Investigating categorical perception of gender with 3-D morphs of familiar faces",
+   "topics": [
+    "Psychology"
+   ],
+   "published": "2000",
+   "votes": 13,
+   "venue": "MPG.PuRe (Max Planck Society)",
+   "pdf_urls": [
+    "http://hdl.handle.net/11858/00-001M-0000-0013-E489-2"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W4380995296": {
+   "paper_id": "openalex:W4380995296",
+   "title": "Comparison of Different Configurations for Shoreline Pond Electrode Station for HVDC Transmission Systems\u2014Part I: Electric Field Study for Frames of Linear Electrode Arrangement Based on a Simplified Analytical Model",
+   "topics": [
+    "Interconnection",
+    "Electrode",
+    "Superposition principle",
+    "High-voltage direct current",
+    "Breakwater",
+    "Electric field"
+   ],
+   "published": "2023",
+   "votes": 2,
+   "venue": "Applied Sciences",
+   "pdf_urls": [
+    "https://www.mdpi.com/2076-3417/13/12/7136/pdf?version=1686824462"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/app13127136",
+   "full_text": null
+  },
+  "openalex:W2061585704": {
+   "paper_id": "openalex:W2061585704",
+   "title": "The dynamical distance and intrinsic structure of the globular cluster\u03c9Centauri",
+   "topics": [
+    "Physics",
+    "Globular cluster",
+    "Rotation (mathematics)",
+    "Stars",
+    "Orbital plane",
+    "Orbit (dynamics)"
+   ],
+   "published": "2005",
+   "votes": 302,
+   "venue": "Astronomy and Astrophysics",
+   "pdf_urls": [
+    "https://www.aanda.org/articles/aa/pdf/2006/02/aa3061-05.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1051/0004-6361:20053061",
+   "full_text": false
+  },
+  "openalex:W2783489174": {
+   "paper_id": "openalex:W2783489174",
+   "title": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness",
+   "topics": [
+    "Popularity",
+    "Robustness (evolution)",
+    "Variety (cybernetics)",
+    "Criticism",
+    "Globe",
+    "Composite indicator"
+   ],
+   "published": "2018",
+   "votes": 1244,
+   "venue": "Social Indicators Research",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11205-017-1832-9.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s11205-017-1832-9",
+   "full_text": true
+  },
+  "openalex:W2146942363": {
+   "paper_id": "openalex:W2146942363",
+   "title": "LHCb detector performance",
+   "topics": [
+    "Physics",
+    "Large Hadron Collider",
+    "Detector",
+    "Particle physics",
+    "Charm (quantum number)",
+    "Spectrometer"
+   ],
+   "published": "2015",
+   "votes": 1064,
+   "venue": "International Journal of Modern Physics A",
+   "pdf_urls": [
+    "https://pure.rug.nl/ws/files/130328286/s0217751x15300227.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1142/s0217751x15300227",
+   "full_text": null
+  },
+  "openalex:W2084855057": {
+   "paper_id": "openalex:W2084855057",
+   "title": "Identification of structure in condensed matter with the topological cluster classification",
+   "topics": [
+    "Cluster (spacecraft)",
+    "Monatomic ion",
+    "Voronoi diagram",
+    "Topology (electrical circuits)",
+    "Binary number",
+    "Simple (philosophy)"
+   ],
+   "published": "2013",
+   "votes": 184,
+   "venue": "The Journal of Chemical Physics",
+   "pdf_urls": [
+    "https://aip.scitation.org/doi/pdf/10.1063/1.4832897"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1063/1.4832897",
+   "full_text": null
+  },
+  "openalex:W2169527365": {
+   "paper_id": "openalex:W2169527365",
+   "title": "A review of methods for the calculation of solution free energies and the modelling of systems in solution",
+   "topics": [
+    "Biochemical engineering",
+    "Solubility",
+    "Drug development",
+    "Drug",
+    "Aqueous medium",
+    "Computer science"
+   ],
+   "published": "2015",
+   "votes": 531,
+   "venue": "Physical Chemistry Chemical Physics",
+   "pdf_urls": [
+    "https://pubs.rsc.org/en/content/articlepdf/2015/cp/c5cp00288e"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1039/c5cp00288e",
+   "full_text": null
+  },
+  "openalex:W1591258193": {
+   "paper_id": "openalex:W1591258193",
+   "title": "Physics and Detectors at CLIC: CLIC Conceptual Design Report",
+   "topics": [
+    "Detector",
+    "Physics",
+    "Collider",
+    "Benchmark (surveying)",
+    "Particle physics",
+    "Physics beyond the Standard Model"
+   ],
+   "published": "2012",
+   "votes": 357,
+   "venue": "DESY (CERN, DESY, Fermilab, IHEP, and SLAC)",
+   "pdf_urls": [
+    "https://bib-pubdb1.desy.de/search?p=id:%22PHPPUBDB-23252%22"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.5170/cern-2012-003",
+   "full_text": null
+  },
+  "openalex:W1989914740": {
+   "paper_id": "openalex:W1989914740",
+   "title": "Deterministic planning in the fifth international planning competition: PDDL3 and experimental evaluation of the planners",
+   "topics": [
+    "Competition (biology)",
+    "Computer science",
+    "Plan (archaeology)",
+    "Quality (philosophy)",
+    "Benchmark (surveying)",
+    "Field (mathematics)"
+   ],
+   "published": "2008",
+   "votes": 296,
+   "venue": "Artificial Intelligence",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0004370208001847/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.artint.2008.10.012",
+   "full_text": null
+  },
+  "openalex:W1977659080": {
+   "paper_id": "openalex:W1977659080",
+   "title": "Distributing many points on spheres: Minimal energy and designs",
+   "topics": [
+    "SPHERES",
+    "Mathematics",
+    "Energy (signal processing)",
+    "Statistics",
+    "Engineering",
+    "Aerospace engineering"
+   ],
+   "published": "2015",
+   "votes": 110,
+   "venue": "Journal of Complexity",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0885064X15000205/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.jco.2015.02.003",
+   "full_text": null
+  },
+  "openalex:W1997480692": {
+   "paper_id": "openalex:W1997480692",
+   "title": "Simultaneous image fusion and denoising with adaptive sparse representation",
+   "topics": [
+    "Sparse approximation",
+    "Image denoising",
+    "Artificial intelligence",
+    "Image fusion",
+    "Noise reduction",
+    "Computer science"
+   ],
+   "published": "2014",
+   "votes": 349,
+   "venue": "IET Image Processing",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/iet-ipr.2014.0311"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1049/iet-ipr.2014.0311",
+   "full_text": false
+  },
+  "openalex:W2480496932": {
+   "paper_id": "openalex:W2480496932",
+   "title": "Window Functions and Their Applications in Signal Processing",
+   "topics": [
+    "Window (computing)",
+    "Computer science",
+    "Signal processing",
+    "Digital signal processing",
+    "Computer hardware",
+    "World Wide Web"
+   ],
+   "published": "2018",
+   "votes": 133,
+   "venue": "",
+   "pdf_urls": [
+    "https://api.taylorfrancis.com/content/books/oa-mono/download?identifierName=doi&identifierValue=10.1201/9781315216386&type=webpdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1201/9781315216386",
+   "full_text": false
+  },
+  "openalex:W2753630964": {
+   "paper_id": "openalex:W2753630964",
+   "title": "Light Field Image Processing: An Overview",
+   "topics": [
+    "Computational photography",
+    "Computer science",
+    "Light field",
+    "Computer vision",
+    "Artificial intelligence",
+    "Computer graphics"
+   ],
+   "published": "2017",
+   "votes": 594,
+   "venue": "IEEE Journal of Selected Topics in Signal Processing",
+   "pdf_urls": [
+    "https://zaguan.unizar.es/record/74812/files/texto_completo.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/jstsp.2017.2747126",
+   "full_text": true
+  },
+  "openalex:W2147155457": {
+   "paper_id": "openalex:W2147155457",
+   "title": "Generalized methods and solvers for noise removal from piecewise constant signals. I. Background theory",
+   "topics": [
+    "Piecewise",
+    "Total variation denoising",
+    "Solver",
+    "Noise reduction",
+    "Regularization (linguistics)",
+    "Cluster analysis"
+   ],
+   "published": "2011",
+   "votes": 118,
+   "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+   "pdf_urls": [
+    "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.2010.0671"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1098/rspa.2010.0671",
+   "full_text": true
+  },
+  "openalex:W2115340664": {
+   "paper_id": "openalex:W2115340664",
+   "title": "Wavelet transforms and the ECG: a review",
+   "topics": [
+    "Wavelet",
+    "Wavelet transform",
+    "Computer science",
+    "Artificial intelligence",
+    "Pattern recognition (psychology)",
+    "Speech recognition"
+   ],
+   "published": "2005",
+   "votes": 902,
+   "venue": "Physiological Measurement",
+   "pdf_urls": [
+    "https://iopscience.iop.org/article/10.1088/0967-3334/26/5/R01/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1088/0967-3334/26/5/r01",
+   "full_text": false
+  },
+  "openalex:W4404046959": {
+   "paper_id": "openalex:W4404046959",
+   "title": "Preprocessing and Denoising Techniques for Electrocardiography and Magnetocardiography: A Review",
+   "topics": [
+    "Noise reduction",
+    "Magnetocardiography",
+    "Computer science",
+    "Preprocessor",
+    "Artificial intelligence",
+    "Noise (video)"
+   ],
+   "published": "2024",
+   "votes": 49,
+   "venue": "Bioengineering",
+   "pdf_urls": [
+    "https://doi.org/10.3390/bioengineering11111109"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/bioengineering11111109",
+   "full_text": true
+  },
+  "openalex:W3116862509": {
+   "paper_id": "openalex:W3116862509",
+   "title": "Signal and Image Processing in Biomedical Photoacoustic Imaging: A Review",
+   "topics": [
+    "Photoacoustic imaging in biomedicine",
+    "Attenuation",
+    "Computer science",
+    "SIGNAL (programming language)",
+    "Image processing",
+    "Computer vision"
+   ],
+   "published": "2020",
+   "votes": 96,
+   "venue": "Optics",
+   "pdf_urls": [
+    "https://www.mdpi.com/2673-3269/2/1/1/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/opt2010001",
+   "full_text": false
+  },
+  "openalex:W4214513770": {
+   "paper_id": "openalex:W4214513770",
+   "title": "Deep learning in optical metrology: a review",
+   "topics": [
+    "Metrology",
+    "Computer science",
+    "Deep learning",
+    "Artificial intelligence",
+    "Field (mathematics)",
+    "Artificial neural network"
+   ],
+   "published": "2022",
+   "votes": 699,
+   "venue": "Light Science & Applications",
+   "pdf_urls": [
+    "https://www.nature.com/articles/s41377-022-00714-x.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1038/s41377-022-00714-x",
+   "full_text": true
+  },
+  "s2:fd8050e998b352366592e402d8dc7cad64111352": {
+   "paper_id": "s2:fd8050e998b352366592e402d8dc7cad64111352",
+   "title": "Protecting the Moon farside radio-telescopes from RFI produced at the future Lagrangian-Points space stations",
+   "topics": [
+    "Physics",
+    "Geography"
+   ],
+   "published": "2006",
+   "votes": 9,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "10.2514/6.IAC-06-D4.1.01",
+   "full_text": null
+  },
+  "openalex:W4387321091": {
+   "paper_id": "openalex:W4387321091",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "topics": [
+    "Computer science",
+    "Paging",
+    "Cache",
+    "Demand paging",
+    "Parallel computing",
+    "Memory management"
+   ],
+   "published": "2023",
+   "votes": 1462,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3600006.3613165",
+   "full_text": true
+  },
+  "openalex:W4362515116": {
+   "paper_id": "openalex:W4362515116",
+   "title": "A Survey of Large Language Models",
+   "topics": [
+    "Language model",
+    "Computer science",
+    "Mainstream",
+    "Scale (ratio)",
+    "Artificial intelligence",
+    "Scaling"
+   ],
+   "published": "2026",
+   "votes": 1523,
+   "venue": "Frontiers of Computer Science",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s11704-026-60308-3",
+   "full_text": true
+  },
+  "openalex:W4404401018": {
+   "paper_id": "openalex:W4404401018",
+   "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+   "topics": [
+    "Computer science",
+    "Parallel computing",
+    "Computer graphics (images)"
+   ],
+   "published": "2024",
+   "votes": 117,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3694715.3695964"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3694715.3695964",
+   "full_text": true
+  },
+  "openalex:W4392427708": {
+   "paper_id": "openalex:W4392427708",
+   "title": "NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing",
+   "topics": [
+    "Computer science",
+    "Parallel computing",
+    "Computation",
+    "Interleaving",
+    "Block (permutation group theory)",
+    "Key (lock)"
+   ],
+   "published": "2024",
+   "votes": 117,
+   "venue": "",
+   "pdf_urls": [
+    "https://doi.org/10.1145/3620666.3651380"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3620666.3651380",
+   "full_text": null
+  },
+  "openalex:W4390263770": {
+   "paper_id": "openalex:W4390263770",
+   "title": "Deep Learning Workload Scheduling in GPU Datacenters: A Survey",
+   "topics": [
+    "Computer science",
+    "Workload",
+    "Scheduling (production processes)",
+    "Inference",
+    "Big data",
+    "Distributed computing"
+   ],
+   "published": "2023",
+   "votes": 119,
+   "venue": "ACM Computing Surveys",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3638757"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3638757",
+   "full_text": null
+  },
+  "openalex:W4393578753": {
+   "paper_id": "openalex:W4393578753",
+   "title": "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs",
+   "topics": [
+    "Computer science",
+    "Inference",
+    "Field-programmable gate array",
+    "Programming language",
+    "Parallel computing",
+    "Flow (mathematics)"
+   ],
+   "published": "2024",
+   "votes": 131,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3626202.3637562"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3626202.3637562",
+   "full_text": true
+  },
+  "openalex:W4324297016": {
+   "paper_id": "openalex:W4324297016",
+   "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+   "topics": [
+    "Computer science",
+    "Benchmark (surveying)",
+    "Throughput",
+    "Parallel computing",
+    "Inference",
+    "Cache"
+   ],
+   "published": "2023",
+   "votes": 47,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2303.06865"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2303.06865",
+   "full_text": true
+  },
+  "openalex:W4386721862": {
+   "paper_id": "openalex:W4386721862",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "topics": [
+    "Computer science",
+    "Paging",
+    "Cache",
+    "Demand paging",
+    "Parallel computing",
+    "Cache pollution"
+   ],
+   "published": "2023",
+   "votes": 47,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2309.06180"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2309.06180",
+   "full_text": true
+  }
+ }
+}

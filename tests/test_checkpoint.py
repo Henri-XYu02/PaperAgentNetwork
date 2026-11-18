@@ -116,8 +116,7 @@ class TestResumeReusesWork:
     def test_a_restored_session_is_continued_not_replaced(self, tmp_path, monkeypatch):
         from pan.orchestration import adapters, pipeline
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
 
         restored = make_agent(tmp_path, [{"role": "user", "content": "read your paper"}])
@@ -139,8 +138,7 @@ class TestResumeReusesWork:
     def test_a_new_paper_still_gets_a_fresh_session(self, tmp_path, monkeypatch):
         from pan.orchestration import adapters, pipeline
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         monkeypatch.setattr(adapters, "PaperAgent",

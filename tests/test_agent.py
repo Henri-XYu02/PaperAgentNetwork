@@ -244,16 +244,14 @@ class TestModelSlots:
     def test_judgement_defaults_to_the_agent_model(self, tmp_path, monkeypatch):
         from pan.orchestration import adapters
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path, model="agent-m")
         assert state.judgement_model == mod_default()
 
     def test_judgement_model_can_be_cheaper_than_the_agent_model(self, tmp_path, monkeypatch):
         from pan.orchestration import adapters
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path, model="big", judgement_model="small")
         assert (state.model, state.judgement_model) == ("big", "small")
 
@@ -391,6 +389,18 @@ class TestApplyDiff:
     def test_refuses_outside_the_workdir(self, tmp_path):
         tools = self._file(tmp_path)
         assert "refused" in tools.apply_diff("../escape.py", "x")
+
+    def test_a_symlinked_workdir_reports_success(self, tmp_path):
+        """`runs/` is a symlink: the edit landed, then the success message raised
+        ValueError, so agents in nearly every run were told a good edit failed."""
+        real = tmp_path / "real"
+        real.mkdir()
+        (real / "solve.py").write_text("x = 1\n")
+        (tmp_path / "link").symlink_to(real)
+        tools = AgentTools(workdir=tmp_path / "link")
+        assert tools.apply_diff("solve.py",
+            "<<<<<<< SEARCH\nx = 1\n=======\nx = 2\n>>>>>>> REPLACE").startswith("applied")
+        assert tools.write_file("new.py", "y = 1\n").startswith("wrote")
 
     def test_missing_file_points_at_write_file(self, tmp_path):
         tools = self._file(tmp_path)
@@ -1074,6 +1084,17 @@ class TestTransientApiFailuresAreRetried:
         with pytest.raises(openai.BadRequestError):
             agent.send("go")
 
+
+    def test_a_policy_flag_is_retried(self, monkeypatch):
+        import openai
+        from pan.orchestration import agent as agent_module
+
+        monkeypatch.setattr(agent_module.time, "sleep", lambda s: None)
+        error = openai.BadRequestError(
+            "flagged", response=httpx.Response(400, request=httpx.Request("POST", "http://x")),
+            body={"code": "invalid_prompt", "message": "flagged"})
+        agent = self._agent([error, self._reply("recovered")])
+        assert agent.send("go") == "recovered"
 
 class TestForeignRunDirectoriesAreRefused:
     """Run directories are siblings, so an agent could read a previous run of the

@@ -1,0 +1,38 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 10:56:30",
+ "edited_at": "2026-09-18 11:27:20",
+ "edit": "manual: 'Numerical Recipes in C' removed from the reserve \u2014 its only readable text is the book's title page and table of contents.",
+ "choices": [
+  {
+   "paper_id": "2010.14508",
+   "title": "Denoising Scheme Based on Singular-Value Decomposition",
+   "reason": "Provides a directly implementable low-rank denoising method: embed the 1D signal in a partial circulant matrix, use SVD, identify signal components via singular-vector total variation, and reconstruct from the retained low-rank components. This is well suited to additive-noise signals and offers a mechanism distinct from filtering.",
+   "lineage": "Standalone SVD/structured-low-rank denoising lineage."
+  },
+  {
+   "paper_id": "1909.08980",
+   "title": "SNR Enhancement in Brillouin Microspectroscopy using Spectrum ...",
+   "reason": "Contributes concrete maximum-entropy reconstruction and wavelet-analysis denoising procedures. Wavelet thresholding and spectral reconstruction are straightforward to adapt to a generic 1D noisy signal and provide a mechanism different from SVD and Wiener filtering.",
+   "lineage": "Standalone wavelet/maximum-entropy spectral-denoising lineage."
+  },
+  {
+   "paper_id": "2007.10164",
+   "title": "\u201cSelf-Wiener\u201d Filtering: Data-Driven Deconvolution of Deterministic ...",
+   "reason": "Presents a directly applicable frequency-domain, threshold-type Wiener-like estimator whose per-frequency thresholds are inferred from the observed data. It is a plausible adaptive denoiser when the signal is approximately bandlimited or frequency-sparse, and is mechanistically distinct from low-rank and wavelet methods.",
+   "lineage": "Standalone data-driven frequency-domain Wiener/deconvolution lineage."
+  },
+  {
+   "paper_id": "2201.12683",
+   "title": "A Priori Denoising Strategies for Sparse Identification of Nonlinear Dynamical Systems",
+   "reason": "Provides directly implementable local and global smoothing methods for noisy time series, along with automatic parameter-selection ideas such as generalized cross-validation and Pareto criteria. These mechanisms can plausibly improve denoising without requiring training data.",
+   "lineage": "Classical smoothing and data-driven smoothing-parameter selection"
+  },
+  {
+   "paper_id": "openalex:W2147155457",
+   "title": "Generalized methods and solvers for noise removal from piecewise constant signals. I. Background theory",
+   "reason": "Describes implementable piecewise-constant denoisers including total-variation regularization, running medians, convex clustering, and jump-placement methods. These are plausible alternatives to ordinary averaging when the evaluator contains edges, steps, or sparse jumps.",
+   "lineage": "Piecewise-constant and edge-preserving variational denoising"
+  }
+ ]
+}

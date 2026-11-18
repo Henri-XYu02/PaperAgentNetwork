@@ -1,0 +1,524 @@
+{
+ "task": "ada_circle_rect",
+ "resolved_at": "2026-09-13T23:00:24",
+ "topics": [
+  "cs.CG",
+  "optimization-methods",
+  "evolutionary-algorithms",
+  "cs.NE",
+  "math.MG",
+  "math.CO",
+  "math.OC"
+ ],
+ "found": {
+  "topics_used": [
+   "cs.CG",
+   "optimization-methods",
+   "evolutionary-algorithms",
+   "cs.NE",
+   "math.MG",
+   "math.CO",
+   "math.OC"
+  ],
+  "pool_size": 134,
+  "keyword_query": "place overlapping circles inside rectangle perimeter maximising radii",
+  "keyword_matches": [
+   {
+    "paper_id": "2601.05943",
+    "title": "Global Optimization for Combinatorial Geometry Problems Revisited ..."
+   },
+   {
+    "paper_id": "2605.04850",
+    "title": "Out-of-the-Box Global Optimization for Packing Problems - arXiv"
+   },
+   {
+    "paper_id": "2602.02570",
+    "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular ..."
+   },
+   {
+    "paper_id": "1705.09346",
+    "title": "Range Assignment of Base-Stations Maximizing Coverage Area ..."
+   },
+   {
+    "paper_id": "1802.07519",
+    "title": "Packing unequal rectangles and squares in a fixed size circular ..."
+   },
+   {
+    "paper_id": "2510.14150",
+    "title": "CodeEvolve: An open source evolutionary coding agent for ... - arXiv"
+   },
+   {
+    "paper_id": "2608.23082",
+    "title": "A fast improved quasi-physical dynamic algorithm for efficient ... - arXiv"
+   },
+   {
+    "paper_id": "1011.5920",
+    "title": "On Short Cuts or Fencing in Rectangular Strips - arXiv"
+   },
+   {
+    "paper_id": "2604.24372",
+    "title": "SeaEvo: Advancing Algorithm Discovery with Strategy Space ... - arXiv"
+   },
+   {
+    "paper_id": "2605.22613",
+    "title": "Evolutionary Multi-Task Optimization for LLM-Guided Program ..."
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2411.19826",
+    "title": "Optimality of Gerver's Sofa",
+    "score": 0.379,
+    "shared_topics": [
+     "math.CO",
+     "math.MG",
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construction"
+    ],
+    "found_via": "math.MG",
+    "published": "2024-11-29T16:37:23.000Z",
+    "votes": 56
+   },
+   {
+    "paper_id": "2605.22817",
+    "title": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search",
+    "score": 0.262,
+    "shared_topics": [
+     "cs.NE",
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "all",
+     "alphaevolve",
+     "cannot",
+     "inside",
+     "matches",
+     "must",
+     "objective",
+     "per",
+     "search",
+     "select",
+     "task",
+     "where"
+    ],
+    "found_via": "cs.NE",
+    "published": "2026-05-21T17:59:26.000Z",
+    "votes": 245
+   },
+   {
+    "paper_id": "2609.00917",
+    "title": "The Discrete Harmonic Center of a Quadrilateral",
+    "score": 0.178,
+    "shared_topics": [
+     "cs.CG",
+     "math.MG"
+    ],
+    "matched_terms": [
+     "all",
+     "circle",
+     "function"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T08:44:27.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04591",
+    "title": "Balanced Support Calibrations for Moser's Worm Problem: Exact Certificate and Bound of Triangular Cover",
+    "score": 0.274,
+    "shared_topics": [
+     "math.MG"
+    ],
+    "matched_terms": [
+     "checks",
+     "one",
+     "positive",
+     "rectangle",
+     "satisfy",
+     "three"
+    ],
+    "found_via": "math.MG",
+    "published": "2026-09-04T00:46:13.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05414",
+    "title": "Non-Hamiltonian $\\frac{3}{2}$-Tough Plane Triangulations",
+    "score": 0.27,
+    "shared_topics": [
+     "math.CO"
+    ],
+    "matched_terms": [
+     "construction",
+     "non",
+     "not",
+     "positive",
+     "three"
+    ],
+    "found_via": "math.CO",
+    "published": "2026-09-04T17:58:53.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05364",
+    "title": "Design Docs Are All You Need: An AI-native Machine-Learning Performance Tool",
+    "score": 0.107,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "all",
+     "construction",
+     "contains",
+     "edit",
+     "enough",
+     "human",
+     "into",
+     "not",
+     "only"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-04T17:08:51.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05174",
+    "title": "SMILE: Self-Explainable Multimodal Information Bottleneck for Medical Diagnosis",
+    "score": 0.087,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "bottleneck",
+     "inside",
+     "into",
+     "their"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-04T14:13:24.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04659",
+    "title": "A Complete Resolution of Forsythe's Conjecture for Restarted Conjugate Gradients",
+    "score": 0.149,
+    "shared_topics": [
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construction",
+     "never",
+     "not",
+     "positive",
+     "published",
+     "real"
+    ],
+    "found_via": "math.OC",
+    "published": "2026-09-04T02:46:48.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2504.16678",
+    "title": "An Intersection Product for the Polytope Algebra",
+    "score": 0.349,
+    "shared_topics": [
+     "math.CO",
+     "math.MG"
+    ],
+    "matched_terms": [
+     "appears",
+     "construction",
+     "one",
+     "satisfy"
+    ],
+    "found_via": "math.MG",
+    "published": "2025-04-23T12:54:07.000Z",
+    "votes": 76
+   },
+   {
+    "paper_id": "2609.01493",
+    "title": "Rethinking Learnability in Offline Data-driven Optimization",
+    "score": 0.174,
+    "shared_topics": [
+     "cs.NE",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "candidate",
+     "construction",
+     "first",
+     "only",
+     "query",
+     "real",
+     "search",
+     "while"
+    ],
+    "found_via": "cs.NE",
+    "published": "2026-09-02T03:18:47.000Z",
+    "votes": 3
+   },
+   {
+    "paper_id": "2609.00487",
+    "title": "EvoFlint: An Evolutionary Atlas of Multi-Turn LLM Vulnerabilities",
+    "score": 0.103,
+    "shared_topics": [
+     "evolutionary-algorithms"
+    ],
+    "matched_terms": [
+     "attack",
+     "better",
+     "inside",
+     "into",
+     "not",
+     "one",
+     "same",
+     "search"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-08-31T23:33:33.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2609.05293",
+    "title": "Solutions to fourth order degenerate parabolic equations obtained via weighted energy dissipation",
+    "score": 0.186,
+    "shared_topics": [
+     "math.MG"
+    ],
+    "matched_terms": [
+     "appears",
+     "construction",
+     "first",
+     "not",
+     "while"
+    ],
+    "found_via": "math.MG",
+    "published": "2026-09-04T15:45:55.000Z",
+    "votes": 0
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2510.14150",
+   "title": "CodeEvolve: An open source evolutionary coding agent for ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2605.22613",
+   "title": "Evolutionary Multi-Task Optimization for LLM-Guided Program ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2605.04850",
+   "title": "Out-of-the-Box Global Optimization for Packing Problems - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2602.02570",
+   "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1705.09346",
+   "title": "Range Assignment of Base-Stations Maximizing Coverage Area ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1011.5920",
+   "title": "On Short Cuts or Fencing in Rectangular Strips - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2411.19826",
+   "title": "Optimality of Gerver's Sofa",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2605.22817",
+   "title": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2504.16678",
+   "title": "An Intersection Product for the Polytope Algebra",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "openalex:W2788575766",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container using formulation space search",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2152762220": {
+   "paper_id": "openalex:W2152762220",
+   "title": "Glyph-based Visualization: Foundations, Design Guidelines, Techniques and Applications",
+   "topics": [
+    "Glyph (data visualization)",
+    "Computer science",
+    "Visualization",
+    "Data visualization",
+    "Information visualization",
+    "Rendering (computer graphics)"
+   ],
+   "published": "2012",
+   "votes": 266,
+   "venue": "Cronfa (Swansea University)",
+   "pdf_urls": [
+    "https://cronfa.swan.ac.uk/Record/cronfa19674"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.2312/conf/eg2013/stars/039-063",
+   "full_text": null
+  },
+  "openalex:W1567218086": {
+   "paper_id": "openalex:W1567218086",
+   "title": "Data Imprecision in Computational Geometry",
+   "topics": [
+    "Correctness",
+    "Mathematical proof",
+    "Algorithm",
+    "Position (finance)",
+    "Computer science",
+    "Point (geometry)"
+   ],
+   "published": "2009",
+   "votes": 59,
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "pdf_urls": [
+    "https://dspace.library.uu.nl/handle/1874/36022"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W2788575766": {
+   "paper_id": "openalex:W2788575766",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container using formulation space search",
+   "topics": [
+    "Container (type theory)",
+    "Packing problems",
+    "Heuristic",
+    "Mathematical optimization",
+    "Mathematics",
+    "Integer (computer science)"
+   ],
+   "published": "2018",
+   "votes": 1,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/1802.07519"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.1802.07519",
+   "full_text": true
+  },
+  "openalex:W2025309272": {
+   "paper_id": "openalex:W2025309272",
+   "title": "The directed Hausdorff distance between imprecise point sets",
+   "topics": [
+    "Hausdorff distance",
+    "Mathematics",
+    "Point (geometry)",
+    "Upper and lower bounds",
+    "Combinatorics",
+    "Hausdorff space"
+   ],
+   "published": "2011",
+   "votes": 23,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0304397511001058/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2011.01.039",
+   "full_text": null
+  },
+  "openalex:W2783612938": {
+   "paper_id": "openalex:W2783612938",
+   "title": "Additive manufacturing of ceramics and ceramic composites via robocasting",
+   "topics": [
+    "Ceramic",
+    "Materials science",
+    "Composite material"
+   ],
+   "published": "2017",
+   "votes": 35,
+   "venue": "Spiral (Imperial College London)",
+   "pdf_urls": [
+    "http://hdl.handle.net/10044/1/55940"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.25560/55940",
+   "full_text": null
+  },
+  "openalex:W1587557763": {
+   "paper_id": "openalex:W1587557763",
+   "title": "Development of Novel Image Analysis Methods for the Morphological Quantification of Filamentous Fungi",
+   "topics": [
+    "Filamentous fungus",
+    "Digital image analysis",
+    "Biology",
+    "Artificial intelligence",
+    "Computer science",
+    "Computer vision"
+   ],
+   "published": "2010",
+   "votes": 6,
+   "venue": "Arrow - TU Dublin (Technological University Dublin)",
+   "pdf_urls": [
+    "https://arrow.dit.ie/sciendoc/92"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.21427/d7730d",
+   "full_text": null
+  },
+  "openalex:W2137054396": {
+   "paper_id": "openalex:W2137054396",
+   "title": "Investigating categorical perception of gender with 3-D morphs of familiar faces",
+   "topics": [
+    "Psychology"
+   ],
+   "published": "2000",
+   "votes": 13,
+   "venue": "MPG.PuRe (Max Planck Society)",
+   "pdf_urls": [
+    "http://hdl.handle.net/11858/00-001M-0000-0013-E489-2"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W4380995296": {
+   "paper_id": "openalex:W4380995296",
+   "title": "Comparison of Different Configurations for Shoreline Pond Electrode Station for HVDC Transmission Systems\u2014Part I: Electric Field Study for Frames of Linear Electrode Arrangement Based on a Simplified Analytical Model",
+   "topics": [
+    "Interconnection",
+    "Electrode",
+    "Superposition principle",
+    "High-voltage direct current",
+    "Breakwater",
+    "Electric field"
+   ],
+   "published": "2023",
+   "votes": 2,
+   "venue": "Applied Sciences",
+   "pdf_urls": [
+    "https://www.mdpi.com/2076-3417/13/12/7136/pdf?version=1686824462"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/app13127136",
+   "full_text": null
+  }
+ }
+}

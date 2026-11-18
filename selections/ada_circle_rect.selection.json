@@ -1,0 +1,30 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 10:53:07",
+ "choices": [
+  {
+   "paper_id": "2605.04850",
+   "title": "Out-of-the-Box Global Optimization for Packing Problems",
+   "reason": "Directly addresses circle packing and fixed-perimeter rectangle packing. Its nonlinear formulations for containment and pairwise non-overlap can be adapted to optimize circle centers and radii, providing a concrete mathematical model for the task.",
+   "lineage": "Global nonlinear-optimization formulations for geometric packing"
+  },
+  {
+   "paper_id": "2602.02570",
+   "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular Coverage",
+   "reason": "Provides an implementable geometric heuristic: hexagonal-packing initialization, virtual forces, friction, radius expansion, and boundary correction. Although its objective is coverage, the radius-expansion and boundary-handling mechanisms plausibly transfer to maximizing the sum of radii.",
+   "lineage": "Quasi-physical force-based circle-placement and radius-expansion heuristics"
+  },
+  {
+   "paper_id": "openalex:W2788575766",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container using formulation space search",
+   "reason": "Offers a concrete formulation-space search heuristic for packing unequal objects, including disjunctive non-overlap constraints and container-feasibility handling. The same search strategy can be adapted from rectangles in a circle to circles in a rectangle.",
+   "lineage": "Formulation-space search heuristics for constrained container packing"
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited",
+   "reason": "Directly applicable: it formulates circle-packing-style geometric problems as nonlinear programs and uses global optimization to obtain constructions. The same formulation can optimize circle centers and radii under containment and pairwise non-overlap constraints.",
+   "lineage": "Global NLP formulation and solver-based geometric optimization"
+  }
+ ]
+}

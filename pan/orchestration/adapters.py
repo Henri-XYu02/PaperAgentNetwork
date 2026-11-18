@@ -21,20 +21,20 @@ is imported at module load, so importing the pipeline never requires a key.
 
 from __future__ import annotations
 
+import dataclasses
 import json
 import os
 import shutil
 from pathlib import Path
 from typing import Any, Sequence
 
-from openai import OpenAI
 
 from pan.corpus.alphaxiv import AlphaXivError
 from pan.corpus import alphaxiv, paper_text, scholar
 from pan.cost.resources import TokenUsage
 from pan.orchestration import agent as agent_mod, pipeline
 from pan.orchestration.agent import (
-    DEFAULT_MODEL, AgentTools, EvaluationBudget, PaperAgent, load_api_key,
+    DEFAULT_MODEL, AgentTools, EvaluationBudget, PaperAgent,
 )
 
 __all__ = ["install", "AdapterState"]
@@ -81,11 +81,13 @@ class AdapterState:
         self.assignments: dict[str, Any] = {}
         # Each agent's working directory (its workspace, or the run directory).
         self.workspaces: dict[str, Path] = {}
-        self.client = OpenAI(api_key=load_api_key())
+        self.client = agent_mod.make_client()
         self.judgement_usage = TokenUsage()
+        # Sessions closed by the no-persistence ablation still spent their tokens.
+        self.closed_usage = TokenUsage()
 
     def total_usage(self) -> TokenUsage:
-        total = self.judgement_usage
+        total = self.judgement_usage + self.closed_usage
         for agent in self.sessions.values():
             total = total + agent.usage
         return total
@@ -700,11 +702,23 @@ def install(state: AdapterState, task: Any = None) -> None:
         queued.setdefault(handle.paper_id, []).append(relay)
 
     def llm_continue_agent(handle, instruction: str) -> None:
-        start_turn(state.sessions[handle.paper_id], state.turn_limit)
         news = queued.pop(handle.paper_id, [])
         if news:
             instruction = ("While you were idle, other agents reported:\n\n"
                            + "\n\n".join(news) + "\n\n---\n\n" + instruction)
+        if pipeline.NO_PERSIST:
+            old = state.sessions.pop(handle.paper_id)
+            state.closed_usage = state.closed_usage + old.usage
+            request = state.assignments[handle.paper_id]
+            bar = pipeline.current_best(pipeline.read_board(state.workdir / "leaderboard.json"),
+                                        task_is_maximising(handle))
+            pipeline.llm_start_paper_agent(dataclasses.replace(
+                request, current_bar=bar,
+                briefing=("You are starting fresh on this run: you have no memory of "
+                          "earlier turns. Your own earlier work is summarised below and "
+                          "your candidate file holds your latest program.\n\n" + instruction)))
+            return
+        start_turn(state.sessions[handle.paper_id], state.turn_limit)
         state.sessions[handle.paper_id].send(instruction)
 
     def llm_distil_entry(report):

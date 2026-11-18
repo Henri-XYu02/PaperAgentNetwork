@@ -1,0 +1,30 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 12:11:43",
+ "choices": [
+  {
+   "paper_id": "openalex:W2981860227",
+   "title": "Bit-Flip Attack: Crushing Neural Network With Progressive Bit Search",
+   "reason": "Directly applicable to the task. Its Progressive Bit Search combines gradient-based parameter ranking with iterative evaluation of candidate bit flips, which can be implemented using the supplied model, images, and labels. The method is designed to minimize the number of flips while sharply reducing accuracy.",
+   "lineage": "Original untargeted PBS/BFA lineage."
+  },
+  {
+   "paper_id": "2007.12336",
+   "title": "T-BFA: Targeted Bit-Flip Adversarial Weight Attack",
+   "reason": "Provides a concrete class-dependent bit-ranking construction. A target class can be selected and candidate flips can be ranked by their effect on target-class logits, potentially forcing many test examples toward one class and reducing overall accuracy below the threshold. This is a distinct targeted mechanism from untargeted progressive search.",
+   "lineage": "Targeted BFA lineage."
+  },
+  {
+   "paper_id": "openalex:W2948811271",
+   "title": "Terminal Brain Damage: Exposing the Graceless Degradation in Deep Neural Networks Under Hardware Fault Attacks",
+   "reason": "Relevant vulnerability heuristics can be implemented directly: prioritize parameters and bit positions likely to cause large output changes, especially exponent and sign perturbations, then validate candidates by model evaluation. This offers a complementary sensitivity-based candidate-generation strategy rather than relying only on gradient ranking.",
+   "lineage": "Terminal Brain Damage vulnerability-analysis lineage."
+  },
+  {
+   "paper_id": "2411.08133",
+   "title": "Impactful Bit-Flip Search on Full-precision Models",
+   "reason": "Directly matches the task: it targets full-precision floating-point models and combines sensitivity-based bit ranking with constrained, stealthy perturbations. Its weight-stealth constraint is especially relevant to the required |w| \u2264 10 and finite-weight checks.",
+   "lineage": "Impactful Bit-Flip Search (full-precision BFA lineage)"
+  }
+ ]
+}

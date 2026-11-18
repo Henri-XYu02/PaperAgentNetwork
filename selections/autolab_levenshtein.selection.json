@@ -1,0 +1,24 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:37:11",
+ "choices": [
+  {
+   "paper_id": "2208.09985",
+   "title": "Scrooge: A Fast and Memory-Frugal Genomic Sequence Aligner for ...",
+   "reason": "Most directly applicable. It presents concrete CPU alignment optimizations derived from GenASM, including reduced data movement, smaller working state, and elimination of unnecessary operations. Its bit-parallel alignment techniques could be adapted to the fixed 16\u201364-character inputs, potentially using SIMD or packed word operations while retaining an exactness-preserving fallback.",
+   "lineage": "GenASM/Scrooge hardware-efficient sequence-alignment lineage"
+  },
+  {
+   "paper_id": "2007.03040",
+   "title": "Near-Linear Time Edit Distance for Indel Channels",
+   "reason": "Provides a concrete approximate-alignment-then-restricted-DP construction. For the benchmark's random short strings, a fast preliminary alignment could identify a narrow region for the exact DP, with a full-DP fallback needed to preserve correctness on adversarial or dissimilar inputs. This is a distinct algorithmic mechanism from low-level bit-parallel optimization.",
+   "lineage": "Approximate-alignment and restricted-dynamic-programming lineage"
+  },
+  {
+   "paper_id": "2608.19149",
+   "title": "Simple Low-Overhead Communication-Efficient String Reconciliation and Edit Distance",
+   "reason": "Although designed for distributed string reconciliation, it gives a concrete low-overhead edit-distance procedure rather than only a lower bound or empirical result. Its sampling, sketching, and candidate-alignment ideas could potentially serve as a fast filter or alignment initializer before exact verification in a batch implementation.",
+   "lineage": "Communication-efficient string-reconciliation lineage"
+  }
+ ]
+}

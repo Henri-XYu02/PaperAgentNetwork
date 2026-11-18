@@ -1,0 +1,374 @@
+{
+ "task": "ada_circle_square",
+ "resolved_at": "2026-09-04T03:23:26",
+ "topics": [
+  "cs.CG",
+  "optimization-methods",
+  "evolutionary-algorithms",
+  "math.MG",
+  "math.CO",
+  "math.OC"
+ ],
+ "found": {
+  "topics_used": [
+   "cs.CG",
+   "optimization-methods",
+   "evolutionary-algorithms",
+   "math.MG",
+   "math.CO",
+   "math.OC"
+  ],
+  "pool_size": 117,
+  "keyword_query": "place overlapping circles inside unit square maximising their",
+  "keyword_matches": [
+   {
+    "paper_id": "1802.07519",
+    "title": "Packing unequal rectangles and squares in a fixed size circular ..."
+   },
+   {
+    "paper_id": "2601.05943",
+    "title": "Global Optimization for Combinatorial Geometry Problems Revisited ..."
+   },
+   {
+    "paper_id": "2606.13662",
+    "title": "EurekAgent: Agent Environment Engineering is All You Need for ..."
+   },
+   {
+    "paper_id": "2404.03091",
+    "title": "The circle packing problem: a theoretical comparison of various ..."
+   },
+   {
+    "paper_id": "2604.24372",
+    "title": "SeaEvo: Advancing Algorithm Discovery with Strategy Space ... - arXiv"
+   },
+   {
+    "paper_id": "1705.09346",
+    "title": "Range Assignment of Base-Stations Maximizing Coverage Area ..."
+   },
+   {
+    "paper_id": "2308.07335",
+    "title": "An Encoder-Decoder Approach for Packing Circles - arXiv"
+   },
+   {
+    "paper_id": "2602.02570",
+    "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular ..."
+   },
+   {
+    "paper_id": "2605.04850",
+    "title": "Out-of-the-Box Global Optimization for Packing Problems - arXiv"
+   },
+   {
+    "paper_id": "2510.06056",
+    "title": "Scientific Algorithm Discovery by Augmenting AlphaEvolve ... - arXiv"
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2411.19826",
+    "title": "Optimality of Gerver's Sofa",
+    "score": 0.379,
+    "shared_topics": [
+     "math.CO",
+     "math.MG",
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construction"
+    ],
+    "found_via": "math.MG",
+    "published": "2024-11-29T16:37:23.000Z",
+    "votes": 56
+   },
+   {
+    "paper_id": "2609.00393",
+    "title": "A Dimension-Reducing Fr\u00e9chet Simplification Oracle",
+    "score": 0.282,
+    "shared_topics": [
+     "cs.CG"
+    ],
+    "matched_terms": [
+     "all",
+     "construct",
+     "find",
+     "into",
+     "one",
+     "query",
+     "real",
+     "where"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-08-31T21:23:47.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2608.29966",
+    "title": "DataFoundry: Evolving Data Preparators via Recursive Self-Improvement",
+    "score": 0.202,
+    "shared_topics": [
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "before",
+     "construction",
+     "evaluate",
+     "find",
+     "higher",
+     "into",
+     "not",
+     "only",
+     "while"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-08-30T18:53:24.000Z",
+    "votes": 6
+   },
+   {
+    "paper_id": "2609.03352",
+    "title": "Efficient Constant Optimization for Symbolic Regression with GPU-Accelerated Tree-Based Genetic Programming",
+    "score": 0.206,
+    "shared_topics": [
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "candidate",
+     "initial",
+     "into",
+     "never",
+     "one",
+     "per",
+     "search",
+     "their",
+     "while"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-09-03T04:20:27.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.01528",
+    "title": "Sierpi\u0144ski--Knopp Wasserstein Distance for Persistence Diagrams and Applications to 2-Wasserstein Approximation",
+    "score": 0.206,
+    "shared_topics": [
+     "cs.CG",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "between",
+     "directly",
+     "into",
+     "one",
+     "per",
+     "positive",
+     "their",
+     "unit",
+     "while"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T16:57:04.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2510.13651",
+    "title": "What is the objective of reasoning with reinforcement learning?",
+    "score": 0.175,
+    "shared_topics": [
+     "math.OC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "objective",
+     "square"
+    ],
+    "found_via": "math.OC",
+    "published": "2025-10-15T15:13:38.000Z",
+    "votes": 134
+   },
+   {
+    "paper_id": "2311.06374",
+    "title": "Higher-Order Newton Methods with Polynomial Work per Iteration",
+    "score": 0.224,
+    "shared_topics": [
+     "math.OC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "construct",
+     "function",
+     "higher",
+     "per",
+     "sum",
+     "their"
+    ],
+    "found_via": "math.OC",
+    "published": "2024-06-12T17:30:24.000Z",
+    "votes": 144
+   },
+   {
+    "paper_id": "2503.19037",
+    "title": "Evolutionary Policy Optimization",
+    "score": 0.179,
+    "shared_topics": [
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "into",
+     "search",
+     "their"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2025-11-12T05:16:01.000Z",
+    "votes": 262
+   },
+   {
+    "paper_id": "2609.02284",
+    "title": "The trapezoid comparison inequality in metric spaces with curvature bounded above",
+    "score": 0.274,
+    "shared_topics": [
+     "math.MG"
+    ],
+    "matched_terms": [
+     "between",
+     "function",
+     "only",
+     "positive",
+     "their",
+     "where"
+    ],
+    "found_via": "math.MG",
+    "published": "2026-09-02T08:33:13.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.00449",
+    "title": "Investigating Hyperparameter Optimization and Transferability for ES-HyperNEAT: A TPE Approach",
+    "score": 0.187,
+    "shared_topics": [
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "into",
+     "search",
+     "task",
+     "their",
+     "while"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-08-31T22:39:47.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04069",
+    "title": "Positive and Negative Square Energies of $2$-Connected Graphs",
+    "score": 0.27,
+    "shared_topics": [
+     "math.CO"
+    ],
+    "matched_terms": [
+     "enough",
+     "not",
+     "only",
+     "positive",
+     "square"
+    ],
+    "found_via": "math.CO",
+    "published": "2026-09-03T16:42:09.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02870",
+    "title": "Gaussian-Restricted Barycenters for KL-Unbalanced Optimal Transport: Variational Theory and Fixed-Point Convergence",
+    "score": 0.262,
+    "shared_topics": [
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construct",
+     "first",
+     "sum"
+    ],
+    "found_via": "math.OC",
+    "published": "2026-09-02T17:52:28.000Z",
+    "votes": 2
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "1802.07519",
+   "title": "Packing unequal rectangles and squares in a fixed size circular ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2404.03091",
+   "title": "The circle packing problem: a theoretical comparison of various ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2605.04850",
+   "title": "Out-of-the-Box Global Optimization for Packing Problems - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2602.02570",
+   "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2308.07335",
+   "title": "An Encoder-Decoder Approach for Packing Circles - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2609.01528",
+   "title": "Sierpi\u0144ski--Knopp Wasserstein Distance for Persistence Diagrams and Applications to 2-Wasserstein Approximation",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2311.06374",
+   "title": "Higher-Order Newton Methods with Polynomial Work per Iteration",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "1705.09346",
+   "title": "Range Assignment of Base-Stations Maximizing Coverage Area ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2411.19826",
+   "title": "Optimality of Gerver's Sofa",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.00393",
+   "title": "A Dimension-Reducing Fr\u00e9chet Simplification Oracle",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2503.19037",
+   "title": "Evolutionary Policy Optimization",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.00449",
+   "title": "Investigating Hyperparameter Optimization and Transferability for ES-HyperNEAT: A TPE Approach",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.04069",
+   "title": "Positive and Negative Square Energies of $2$-Connected Graphs",
+   "source": "shortlist"
+  }
+ ]
+}

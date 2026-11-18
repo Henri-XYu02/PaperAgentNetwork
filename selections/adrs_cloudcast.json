@@ -1,0 +1,927 @@
+{
+ "task": "adrs_cloudcast",
+ "resolved_at": "2026-09-18T10:04:50",
+ "topics": [
+  "cloud-computing",
+  "optimization-methods",
+  "cs.DC",
+  "cs.NI",
+  "cs.DS",
+  "math.CO",
+  "math.OC",
+  "cs.OS"
+ ],
+ "found": {
+  "topics_used": [
+   "cloud-computing",
+   "optimization-methods",
+   "cs.DC",
+   "cs.NI",
+   "cs.DS",
+   "math.CO",
+   "math.OC",
+   "cs.OS"
+  ],
+  "pool_size": 150,
+  "keyword_query": "broadcast dataset cloud region minimum total building relay",
+  "keyword_matches": [
+   {
+    "paper_id": "2602.11456",
+    "title": "Overcoming the Bandwidth Barrier with Lossless Sparse Deltas"
+   },
+   {
+    "paper_id": "2504.02676",
+    "title": "Snow: Self-organizing Broadcast Protocol for Cloud - arXiv"
+   },
+   {
+    "paper_id": "2509.21475",
+    "title": "Geographical Centralization Resilience in Ethereum's Block ... - arXiv"
+   },
+   {
+    "paper_id": "2603.21321",
+    "title": "Improving Coherence and Persistence in Agentic AI for System ..."
+   },
+   {
+    "paper_id": "2110.05715",
+    "title": "Joint 3-D Positioning and Power Allocation for UAV Relay Aided by ..."
+   },
+   {
+    "paper_id": "2605.22491",
+    "title": "Relay-Based Synchronization of Replicated Data Types in ... - arXiv"
+   },
+   {
+    "paper_id": "2607.00709",
+    "title": "Mobile Base Station Positioning in Smart Ports Based on Kriged ..."
+   },
+   {
+    "paper_id": "2410.23470",
+    "title": "Performance Analysis of Varied Optical Ground Station Network ..."
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2609.04417",
+    "title": "Tuning Collective Patterns to Alleviate Congestion in Shared AI Clusters",
+    "score": 0.297,
+    "shared_topics": [
+     "cs.DC",
+     "cs.NI"
+    ],
+    "matched_terms": [
+     "across",
+     "algorithm",
+     "between",
+     "cloud",
+     "evaluate",
+     "one",
+     "own",
+     "routing",
+     "runtime",
+     "underlying",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DC",
+    "published": "2026-09-03T19:32:40.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04019",
+    "title": "DREAM: Deep-Reparametrization of Adaptive Regularization Maps for Fast Zero-Shot Self-Supervised Learning",
+    "score": 0.285,
+    "shared_topics": [
+     "math.OC"
+    ],
+    "matched_terms": [
+     "across",
+     "algorithm",
+     "between",
+     "block",
+     "building",
+     "means",
+     "smaller",
+     "than",
+     "total"
+    ],
+    "found_via": "math.OC",
+    "published": "2026-09-03T15:58:39.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05057",
+    "title": "Online Matching in Convex Bipartite Graphs",
+    "score": 0.297,
+    "shared_topics": [
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "algorithm",
+     "before",
+     "does",
+     "every",
+     "exactly",
+     "like",
+     "not",
+     "one",
+     "systems",
+     "than",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-04T12:17:25.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02646",
+    "title": "Differentiable Electricity-Market Clearing for Gradient-Based Planning",
+    "score": 0.262,
+    "shared_topics": [
+     "cloud-computing",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "across",
+     "between",
+     "but",
+     "cost",
+     "every",
+     "exactly",
+     "here",
+     "into",
+     "not",
+     "one",
+     "prices",
+     "rather",
+     "search",
+     "than",
+     "these",
+     "which"
+    ],
+    "found_via": "cloud-computing",
+    "published": "2026-09-02T14:20:32.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.00954",
+    "title": "Influence of Logging Frameworks on Bind9",
+    "score": 0.281,
+    "shared_topics": [
+     "cs.NI",
+     "cs.OS"
+    ],
+    "matched_terms": [
+     "block",
+     "higher",
+     "itself",
+     "minimum",
+     "one",
+     "own",
+     "systems",
+     "than"
+    ],
+    "found_via": "cs.OS",
+    "published": "2026-09-01T09:12:04.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2604.05091",
+    "title": "MegaTrain: Full Precision Training of 100B+ Parameter Large Language Models on a Single GPU",
+    "score": 0.195,
+    "shared_topics": [
+     "cs.DC",
+     "cs.OS",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "across",
+     "systems"
+    ],
+    "found_via": "cs.OS",
+    "published": "2026-04-06T18:43:56.000Z",
+    "votes": 101
+   },
+   {
+    "paper_id": "2609.05417",
+    "title": "The Erd\\H os-S\u00f3s conjecture in dense graphs",
+    "score": 0.269,
+    "shared_topics": [
+     "math.CO"
+    ],
+    "matched_terms": [
+     "every",
+     "holds",
+     "than",
+     "there",
+     "trees"
+    ],
+    "found_via": "math.CO",
+    "published": "2026-09-04T17:59:54.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2609.04763",
+    "title": "Resilience Beyond Stationary Client Unavailability: Unlocking Efficient and Unbiased Federated Learning",
+    "score": 0.215,
+    "shared_topics": [
+     "cs.DC",
+     "math.OC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "algorithmic",
+     "heterogeneous",
+     "not",
+     "point",
+     "real",
+     "systems",
+     "which"
+    ],
+    "found_via": "cs.DC",
+    "published": "2026-09-04T05:49:21.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2608.26021",
+    "title": "Slasher: Power Flexibility for Cloud Datacenters",
+    "score": 0.219,
+    "shared_topics": [
+     "cs.DC",
+     "cs.OS"
+    ],
+    "matched_terms": [
+     "cloud",
+     "evaluate",
+     "many",
+     "multi",
+     "these"
+    ],
+    "found_via": "cs.OS",
+    "published": "2026-08-26T17:01:31.000Z",
+    "votes": 3
+   },
+   {
+    "paper_id": "2609.03590",
+    "title": "From Prior-Guided Heuristics to Deployable Agents: Accelerating Demonstration-Driven Reinforcement Learning for Deadline-Constrained Network Control",
+    "score": 0.152,
+    "shared_topics": [
+     "cs.NI",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "heterogeneous",
+     "into",
+     "multi",
+     "not",
+     "routing",
+     "term",
+     "which"
+    ],
+    "found_via": "cs.NI",
+    "published": "2026-09-03T09:36:56.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2503.11575",
+    "title": "Finding a Fair Scoring Function for Top-$k$ Selection: From Hardness to Practice",
+    "score": 0.233,
+    "shared_topics": [
+     "cs.DC",
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "algorithm",
+     "dataset",
+     "does",
+     "finding",
+     "here",
+     "higher",
+     "including",
+     "into",
+     "not",
+     "real",
+     "score",
+     "scoring",
+     "several",
+     "task",
+     "than",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-03-30T16:05:34.000Z",
+    "votes": 148
+   },
+   {
+    "paper_id": "2609.04079",
+    "title": "Diffuse Gaussian Truncation For Deterministic Approximate Counting",
+    "score": 0.235,
+    "shared_topics": [
+     "cs.DS",
+     "math.CO"
+    ],
+    "matched_terms": [
+     "exactly",
+     "here",
+     "including",
+     "lower",
+     "minimum",
+     "real",
+     "term",
+     "than",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-03T16:47:58.000Z",
+    "votes": 4
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2504.02676",
+   "title": "Snow: Self-organizing Broadcast Protocol for Cloud - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2603.21321",
+   "title": "Improving Coherence and Persistence in Agentic AI for System ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2110.05715",
+   "title": "Joint 3-D Positioning and Power Allocation for UAV Relay Aided by ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2065317549",
+   "title": "An architecture for wide-area multicast routing",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2509.21475",
+   "title": "Geographical Centralization Resilience in Ethereum's Block ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2607.00709",
+   "title": "Mobile Base Station Positioning in Smart Ports Based on Kriged ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2410.23470",
+   "title": "Performance Analysis of Varied Optical Ground Station Network ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2105346939",
+   "title": "A Cloud-Based Smart-Parking System Based on Internet-of-Things Technologies",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2609.05057",
+   "title": "Online Matching in Convex Bipartite Graphs",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02646",
+   "title": "Differentiable Electricity-Market Clearing for Gradient-Based Planning",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2608.26021",
+   "title": "Slasher: Power Flexibility for Cloud Datacenters",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.03590",
+   "title": "From Prior-Guided Heuristics to Deployable Agents: Accelerating Demonstration-Driven Reinforcement Learning for Deadline-Constrained Network Control",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2503.11575",
+   "title": "Finding a Fair Scoring Function for Top-$k$ Selection: From Hardness to Practice",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2602.11456",
+   "title": "Overcoming the Bandwidth Barrier with Lossless Sparse Deltas",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2605.22491",
+   "title": "Relay-Based Synchronization of Replicated Data Types in ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W3036601975",
+   "title": "In-Kernel Aggregation and Broadcast Acceleration for Distributed Communication",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2045287414",
+   "title": "CloudSim: a toolkit for modeling and simulation of cloud computing environments and evaluation of resource provisioning algorithms",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2956571997",
+   "title": "A Survey on Internet of Things and Cloud Computing for Healthcare",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2931122162",
+   "title": "An Open-Source Benchmark Suite for Microservices and Their Hardware-Software Implications for Cloud & Edge Systems",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2128145324",
+   "title": "A Survey of 5G Network: Architecture and Emerging Technologies",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2125527601": {
+   "paper_id": "openalex:W2125527601",
+   "title": "Adaptive wavelet thresholding for image denoising and compression",
+   "topics": [
+    "Thresholding",
+    "Mathematics",
+    "Noise reduction",
+    "Artificial intelligence",
+    "Lossy compression",
+    "Image compression"
+   ],
+   "published": "2000",
+   "votes": 2942,
+   "venue": "IEEE Transactions on Image Processing",
+   "pdf_urls": [
+    "http://infoscience.epfl.ch/record/33854"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/83.862633",
+   "full_text": false
+  },
+  "openalex:W2161628678": {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "topics": [
+    "Arithmetic coding",
+    "Computer science",
+    "Data compression",
+    "Adaptive coding",
+    "Algorithm",
+    "Coding (social sciences)"
+   ],
+   "published": "1984",
+   "votes": 1255,
+   "venue": "IEEE Transactions on Communications",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcom.1984.1096090",
+   "full_text": true
+  },
+  "openalex:W2129768577": {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "topics": [
+    "Context-adaptive binary arithmetic coding",
+    "Context-adaptive variable-length coding",
+    "Arithmetic coding",
+    "Entropy encoding",
+    "Computer science",
+    "Data compression"
+   ],
+   "published": "2003",
+   "votes": 1219,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcsvt.2003.815173",
+   "full_text": true
+  },
+  "openalex:W2085904443": {
+   "paper_id": "openalex:W2085904443",
+   "title": "Generation of 38-fs pulses from adaptive compression of a cascaded hollow fiber supercontinuum",
+   "topics": [
+    "Supercontinuum",
+    "Optics",
+    "Pulse compression",
+    "Materials science",
+    "Interferometry",
+    "Self-phase modulation"
+   ],
+   "published": "2003",
+   "votes": 228,
+   "venue": "Optics Letters",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1364/ol.28.001987",
+   "full_text": false
+  },
+  "openalex:W1975965284": {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "topics": [
+    "Huffman coding",
+    "Computer science",
+    "Shannon\u2013Fano coding",
+    "Algorithm",
+    "Decoding methods",
+    "Tunstall coding"
+   ],
+   "published": "1986",
+   "votes": 529,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/5684.5688"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/5684.5688",
+   "full_text": true
+  },
+  "openalex:W2113641473": {
+   "paper_id": "openalex:W2113641473",
+   "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+   "topics": [
+    "Computer science",
+    "Novelty",
+    "Data compression",
+    "Divergence (linguistics)",
+    "Algorithm",
+    "Zero (linguistics)"
+   ],
+   "published": "1991",
+   "votes": 728,
+   "venue": "IEEE Transactions on Information Theory",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/18.87000",
+   "full_text": false
+  },
+  "openalex:W2062468501": {
+   "paper_id": "openalex:W2062468501",
+   "title": "Cloud-based adaptive compression and secure management services for 3D healthcare data",
+   "topics": [
+    "Computer science",
+    "Cloud computing",
+    "Lossless compression",
+    "Health care",
+    "Computer security",
+    "Architecture"
+   ],
+   "published": "2014",
+   "votes": 122,
+   "venue": "Future Generation Computer Systems",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.future.2014.07.001",
+   "full_text": false
+  },
+  "openalex:W2129652681": {
+   "paper_id": "openalex:W2129652681",
+   "title": "Arithmetic coding for data compression",
+   "topics": [
+    "Huffman coding",
+    "Arithmetic coding",
+    "Context-adaptive binary arithmetic coding",
+    "Tunstall coding",
+    "Data compression",
+    "Variable-length code"
+   ],
+   "published": "1987",
+   "votes": 2887,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/214762.214771"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/214762.214771",
+   "full_text": false
+  },
+  "openalex:W2101622459": {
+   "paper_id": "openalex:W2101622459",
+   "title": "Transactional Scheduling for Read-Dominated Workloads",
+   "topics": [
+    "Computer science",
+    "Database transaction",
+    "Transaction processing",
+    "Transactional memory",
+    "Scheduling (production processes)",
+    "Atomicity"
+   ],
+   "published": "2009",
+   "votes": 34,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [
+    "https://inria.hal.science/hal-00992692"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-10877-8_3",
+   "full_text": null
+  },
+  "openalex:W2982206554": {
+   "paper_id": "openalex:W2982206554",
+   "title": "A Task Scheduling Algorithm With Improved Makespan Based on Prediction of Tasks Computation Time algorithm for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Job shop scheduling",
+    "Algorithm",
+    "Scheduling (production processes)",
+    "Speedup",
+    "Dynamic priority scheduling"
+   ],
+   "published": "2019",
+   "votes": 107,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08878074.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2019.2948704",
+   "full_text": false
+  },
+  "openalex:W2072544773": {
+   "paper_id": "openalex:W2072544773",
+   "title": "Transactional contention management as a non-clairvoyant scheduling problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Database transaction",
+    "Commit",
+    "Transactional memory"
+   ],
+   "published": "2006",
+   "votes": 48,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/1146381.1146428",
+   "full_text": true
+  },
+  "openalex:W2334760274": {
+   "paper_id": "openalex:W2334760274",
+   "title": "Imperfect Information Dynamic Stackelberg Game Based Resource Allocation Using Hidden Markov for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Stackelberg competition",
+    "Cloud computing",
+    "Bidding",
+    "Service provider",
+    "Resource allocation"
+   ],
+   "published": "2016",
+   "votes": 349,
+   "venue": "IEEE Transactions on Services Computing",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tsc.2016.2528246",
+   "full_text": false
+  },
+  "openalex:W2108343462": {
+   "paper_id": "openalex:W2108343462",
+   "title": "A Novel Security-Driven Scheduling Algorithm for Precedence-Constrained Tasks in Heterogeneous Distributed Systems",
+   "topics": [
+    "Computer science",
+    "Scheduling (production processes)",
+    "Directed acyclic graph",
+    "Distributed computing",
+    "Speedup",
+    "Exploit"
+   ],
+   "published": "2010",
+   "votes": 131,
+   "venue": "IEEE Transactions on Computers",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tc.2010.117",
+   "full_text": false
+  },
+  "openalex:W1857380652": {
+   "paper_id": "openalex:W1857380652",
+   "title": "On Transactional Scheduling in Distributed Transactional Memory Systems",
+   "topics": [
+    "Computer science",
+    "Transactional memory",
+    "Parallel computing",
+    "Scheduling (production processes)",
+    "Cache",
+    "Distributed computing"
+   ],
+   "published": "2010",
+   "votes": 25,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-16023-3_29",
+   "full_text": null
+  },
+  "openalex:W2161205537": {
+   "paper_id": "openalex:W2161205537",
+   "title": "Transactional Contention Management as a Non-Clairvoyant Scheduling Problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Scheduling (production processes)",
+    "Transactional memory",
+    "Database transaction"
+   ],
+   "published": "2008",
+   "votes": 41,
+   "venue": "Algorithmica",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s00453-008-9195-x",
+   "full_text": null
+  },
+  "openalex:W2111714984": {
+   "paper_id": "openalex:W2111714984",
+   "title": "Coordination mechanisms for selfish scheduling",
+   "topics": [
+    "Job shop scheduling",
+    "Price of anarchy",
+    "Scheduling (production processes)",
+    "Computer science",
+    "Nash equilibrium",
+    "Mathematical optimization"
+   ],
+   "published": "2008",
+   "votes": 141,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S030439750800902X/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2008.12.032",
+   "full_text": null
+  },
+  "openalex:W3036601975": {
+   "paper_id": "openalex:W3036601975",
+   "title": "In-Kernel Aggregation and Broadcast Acceleration for Distributed Communication",
+   "topics": [
+    "Computer science",
+    "Natural language processing",
+    "Self representation",
+    "Artificial intelligence",
+    "Speech recognition",
+    "Art"
+   ],
+   "published": "2020",
+   "votes": 2452,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2006.11477"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.4230/oasics.nines.2026.13",
+   "full_text": true
+  },
+  "openalex:W2045287414": {
+   "paper_id": "openalex:W2045287414",
+   "title": "CloudSim: a toolkit for modeling and simulation of cloud computing environments and evaluation of resource provisioning algorithms",
+   "topics": [
+    "CloudSim",
+    "Provisioning",
+    "Cloud computing",
+    "Computer science",
+    "Distributed computing",
+    "Data center"
+   ],
+   "published": "2010",
+   "votes": 4960,
+   "venue": "Software Practice and Experience",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.995"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1002/spe.995",
+   "full_text": false
+  },
+  "openalex:W2181717997": {
+   "paper_id": "openalex:W2181717997",
+   "title": "The Dynamic Source Routing Protocol (DSR) for Mobile Ad Hoc Networks for IPv4",
+   "topics": [
+    "Computer science",
+    "Computer network",
+    "Dynamic Source Routing",
+    "Wireless Routing Protocol",
+    "Mobile ad hoc network",
+    "Optimized Link State Routing Protocol"
+   ],
+   "published": "2007",
+   "votes": 1531,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.17487/rfc4728",
+   "full_text": null
+  },
+  "openalex:W2956571997": {
+   "paper_id": "openalex:W2956571997",
+   "title": "A Survey on Internet of Things and Cloud Computing for Healthcare",
+   "topics": [
+    "Cloud computing",
+    "Health care",
+    "Internet of Things",
+    "Big data",
+    "Computer science",
+    "Computer security"
+   ],
+   "published": "2019",
+   "votes": 642,
+   "venue": "Electronics",
+   "pdf_urls": [
+    "https://www.mdpi.com/2079-9292/8/7/768/pdf?version=1562831363"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/electronics8070768",
+   "full_text": false
+  },
+  "openalex:W2931122162": {
+   "paper_id": "openalex:W2931122162",
+   "title": "An Open-Source Benchmark Suite for Microservices and Their Hardware-Software Implications for Cloud & Edge Systems",
+   "topics": [
+    "Microservices",
+    "Cloud computing",
+    "Suite",
+    "Benchmark (surveying)",
+    "Computer science",
+    "Enhanced Data Rates for GSM Evolution"
+   ],
+   "published": "2019",
+   "votes": 642,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3297858.3304013"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3297858.3304013",
+   "full_text": false
+  },
+  "openalex:W2105346939": {
+   "paper_id": "openalex:W2105346939",
+   "title": "A Cloud-Based Smart-Parking System Based on Internet-of-Things Technologies",
+   "topics": [
+    "Cloud computing",
+    "Computer science",
+    "Internet of Things",
+    "Architecture",
+    "The Internet",
+    "Space (punctuation)"
+   ],
+   "published": "2015",
+   "votes": 357,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://doi.org/10.1109/access.2015.2477299"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2015.2477299",
+   "full_text": false
+  },
+  "openalex:W2128145324": {
+   "paper_id": "openalex:W2128145324",
+   "title": "A Survey of 5G Network: Architecture and Emerging Technologies",
+   "topics": [
+    "Computer science",
+    "Cellular network",
+    "Cloud computing",
+    "Network architecture",
+    "Computer network",
+    "Quality of service"
+   ],
+   "published": "2015",
+   "votes": 2428,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/6287639/7042252/07169508.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2015.2461602",
+   "full_text": false
+  },
+  "openalex:W2065317549": {
+   "paper_id": "openalex:W2065317549",
+   "title": "An architecture for wide-area multicast routing",
+   "topics": [
+    "Multicast",
+    "Computer science",
+    "Computer network",
+    "Protocol Independent Multicast",
+    "Xcast",
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "published": "1994",
+   "votes": 345,
+   "venue": "ACM SIGCOMM Computer Communication Review",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/190809.190326"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/190809.190326",
+   "full_text": true
+  }
+ }
+}

@@ -1,0 +1,684 @@
+{
+ "task": "autolab_adaptive_compression",
+ "resolved_at": "2026-09-18T10:04:20",
+ "topics": [
+  "sequence-modeling",
+  "online-learning",
+  "statistical-learning",
+  "cs.IT",
+  "cs.LG",
+  "stat.ML",
+  "math.IT",
+  "cs.AI",
+  "cs.CL"
+ ],
+ "found": {
+  "topics_used": [
+   "sequence-modeling",
+   "online-learning",
+   "statistical-learning",
+   "cs.IT",
+   "cs.LG",
+   "stat.ML",
+   "math.IT",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "pool_size": 124,
+  "keyword_query": "optimise predictor next byte minimise bits diverse streams",
+  "keyword_matches": [
+   {
+    "paper_id": "2608.22760",
+    "title": "ByteAction: Byte-space Action Recognition Foundation Model - arXiv"
+   },
+   {
+    "paper_id": "2511.11337",
+    "title": "A Mamba-based lossless compressor for High Energy Physics data"
+   },
+   {
+    "paper_id": "2509.21002",
+    "title": "Lossless Compression: A New Benchmark for Time Series Model ..."
+   },
+   {
+    "paper_id": "2603.23162",
+    "title": "LiZIP: An Auto-Regressive Compression Framework for LiDAR Point ..."
+   },
+   {
+    "paper_id": "2402.19155",
+    "title": "Beyond Language Models: Byte Models are Digital World Simulators"
+   },
+   {
+    "paper_id": "2601.02875",
+    "title": "Revisiting Data Compression with Language Modeling - arXiv"
+   },
+   {
+    "paper_id": "2412.19437",
+    "title": "DeepSeek-V3 Technical Report - arXiv"
+   },
+   {
+    "paper_id": "2511.04684",
+    "title": "RAS: A Bit-Exact rANS Accelerator For High-Performance Neural ..."
+   },
+   {
+    "paper_id": "2301.03899",
+    "title": "A Storage-Effective BTB Organization for Servers - arXiv"
+   },
+   {
+    "paper_id": "2312.04871",
+    "title": "SysFlow: Efficient Execution Platform for IoT Devices - arXiv"
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2609.10196",
+    "title": "An Exponential Deterministic--Randomized Gap in ERM-Oracle Complexity for Thresholds on an Unknown Order",
+    "score": 0.32,
+    "shared_topics": [
+     "cs.LG",
+     "online-learning",
+     "stat.ML",
+     "statistical-learning"
+    ],
+    "matched_terms": [
+     "add",
+     "both",
+     "class",
+     "distribution",
+     "every",
+     "fixed",
+     "full",
+     "into",
+     "main",
+     "non",
+     "not",
+     "only",
+     "order",
+     "randomized",
+     "regime",
+     "reports",
+     "same",
+     "under"
+    ],
+    "found_via": "online-learning",
+    "published": "2026-09-09T14:02:47.000Z",
+    "votes": 5
+   },
+   {
+    "paper_id": "2609.11368",
+    "title": "A Tight Second-Order Converse Bound for Variable-Length Feedback Codes",
+    "score": 0.284,
+    "shared_topics": [
+     "cs.IT"
+    ],
+    "matched_terms": [
+     "average",
+     "entropy",
+     "every",
+     "first",
+     "have",
+     "length",
+     "must",
+     "non",
+     "order",
+     "over",
+     "probabilities",
+     "probability",
+     "regime",
+     "same",
+     "time",
+     "under",
+     "uses",
+     "where"
+    ],
+    "found_via": "cs.IT",
+    "published": "2026-09-10T11:02:57.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2501.00663",
+    "title": "Titans: Learning to Memorize at Test Time",
+    "score": 0.282,
+    "shared_topics": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG",
+     "sequence-modeling"
+    ],
+    "matched_terms": [
+     "all",
+     "called",
+     "data",
+     "entire",
+     "family",
+     "fixed",
+     "hidden",
+     "higher",
+     "how",
+     "into",
+     "length",
+     "one",
+     "over",
+     "series",
+     "test",
+     "three",
+     "time"
+    ],
+    "found_via": "sequence-modeling",
+    "published": "2024-12-31T22:32:03.000Z",
+    "votes": 1947
+   },
+   {
+    "paper_id": "2510.04618",
+    "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+    "score": 0.249,
+    "shared_topics": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG",
+     "online-learning"
+    ],
+    "matched_terms": [
+     "across",
+     "average",
+     "both",
+     "domain",
+     "matches",
+     "over",
+     "overall",
+     "ranked",
+     "self",
+     "specific",
+     "test",
+     "time",
+     "where",
+     "which"
+    ],
+    "found_via": "online-learning",
+    "published": "2026-03-29T09:18:02.000Z",
+    "votes": 647
+   },
+   {
+    "paper_id": "2609.11865",
+    "title": "Epistemic orientation predicts legislative effectiveness among members of the US Congress",
+    "score": 0.237,
+    "shared_topics": [
+     "cs.CL",
+     "sequence-modeling",
+     "statistical-learning"
+    ],
+    "matched_terms": [
+     "across",
+     "changes",
+     "cross",
+     "data",
+     "lower",
+     "not",
+     "only",
+     "overall",
+     "position",
+     "score",
+     "use",
+     "work"
+    ],
+    "found_via": "sequence-modeling",
+    "published": "2026-09-10T17:41:54.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2609.11065",
+    "title": "MOSAIC: Query-Aware Exploration Policy Adaptation for GraphRAG",
+    "score": 0.273,
+    "shared_topics": [
+     "cs.AI"
+    ],
+    "matched_terms": [
+     "across",
+     "fixed",
+     "into",
+     "local",
+     "over",
+     "overall",
+     "per",
+     "scoring",
+     "seed",
+     "specific",
+     "use",
+     "weighted"
+    ],
+    "found_via": "cs.AI",
+    "published": "2026-09-10T04:12:18.000Z",
+    "votes": 8
+   },
+   {
+    "paper_id": "2609.10986",
+    "title": "A Mathematical Theory of Pragmatic Information",
+    "score": 0.185,
+    "shared_topics": [
+     "cs.AI",
+     "cs.IT",
+     "statistical-learning"
+    ],
+    "matched_terms": [
+     "cross",
+     "develop",
+     "each",
+     "entropy",
+     "equivalent",
+     "mathematical",
+     "next",
+     "same",
+     "task",
+     "three"
+    ],
+    "found_via": "cs.IT",
+    "published": "2026-09-10T02:04:44.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2504.16929",
+    "title": "I-Con: A Unifying Framework for Representation Learning",
+    "score": 0.185,
+    "shared_topics": [
+     "cs.AI",
+     "cs.IT",
+     "cs.LG"
+    ],
+    "matched_terms": [
+     "across",
+     "development",
+     "different",
+     "hidden",
+     "literature",
+     "not",
+     "only",
+     "over",
+     "single",
+     "which"
+    ],
+    "found_via": "cs.IT",
+    "published": "2025-04-23T17:59:01.000Z",
+    "votes": 1267
+   },
+   {
+    "paper_id": "2504.11343",
+    "title": "A Minimalist Approach to LLM Reasoning: from Rejection Sampling to  Reinforce",
+    "score": 0.241,
+    "shared_topics": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG",
+     "stat.ML"
+    ],
+    "matched_terms": [
+     "baseline",
+     "both",
+     "find",
+     "main",
+     "negative",
+     "only",
+     "reward",
+     "them",
+     "which",
+     "work"
+    ],
+    "found_via": "stat.ML",
+    "published": "2025-06-12T06:03:24.000Z",
+    "votes": 1306
+   },
+   {
+    "paper_id": "2609.11768",
+    "title": "A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients",
+    "score": 0.265,
+    "shared_topics": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG",
+     "sequence-modeling"
+    ],
+    "matched_terms": [
+     "both",
+     "data",
+     "each",
+     "entropy",
+     "family",
+     "four",
+     "full",
+     "have",
+     "higher",
+     "mean",
+     "multi",
+     "never",
+     "not",
+     "one",
+     "only",
+     "per",
+     "report",
+     "seed",
+     "single",
+     "standard",
+     "task",
+     "three",
+     "which"
+    ],
+    "found_via": "sequence-modeling",
+    "published": "2026-09-10T16:22:35.000Z",
+    "votes": 6
+   },
+   {
+    "paper_id": "2504.07341",
+    "title": "Learning to erase quantum states: thermodynamic implications of quantum learning theory",
+    "score": 0.176,
+    "shared_topics": [
+     "cs.IT",
+     "cs.LG",
+     "statistical-learning"
+    ],
+    "matched_terms": [
+     "cannot",
+     "copies",
+     "standard",
+     "under",
+     "work"
+    ],
+    "found_via": "cs.IT",
+    "published": "2025-12-27T01:42:15.000Z",
+    "votes": 223
+   },
+   {
+    "paper_id": "2609.09905",
+    "title": "FlowCPO: A Unified Divergence View of Preference Alignment for Flow Models",
+    "score": 0.273,
+    "shared_topics": [
+     "cs.AI",
+     "cs.LG",
+     "stat.ML"
+    ],
+    "matched_terms": [
+     "both",
+     "data",
+     "domain",
+     "fixed",
+     "higher",
+     "lower",
+     "mean",
+     "only",
+     "reward",
+     "scores",
+     "under",
+     "uses"
+    ],
+    "found_via": "stat.ML",
+    "published": "2026-09-09T09:03:59.000Z",
+    "votes": 20
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2608.22760",
+   "title": "ByteAction: Byte-space Action Recognition Foundation Model - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2601.02875",
+   "title": "Revisiting Data Compression with Language Modeling - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2125527601",
+   "title": "Adaptive wavelet thresholding for image denoising and compression",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2113641473",
+   "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2509.21002",
+   "title": "Lossless Compression: A New Benchmark for Time Series Model ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2603.23162",
+   "title": "LiZIP: An Auto-Regressive Compression Framework for LiDAR Point ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2402.19155",
+   "title": "Beyond Language Models: Byte Models are Digital World Simulators",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2301.03899",
+   "title": "A Storage-Effective BTB Organization for Servers - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2312.04871",
+   "title": "SysFlow: Efficient Execution Platform for IoT Devices - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2609.11768",
+   "title": "A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2511.11337",
+   "title": "A Mamba-based lossless compressor for High Energy Physics data",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2412.19437",
+   "title": "DeepSeek-V3 Technical Report - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2511.04684",
+   "title": "RAS: A Bit-Exact rANS Accelerator For High-Performance Neural ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2085904443",
+   "title": "Generation of 38-fs pulses from adaptive compression of a cascaded hollow fiber supercontinuum",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2062468501",
+   "title": "Cloud-based adaptive compression and secure management services for 3D healthcare data",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2129652681",
+   "title": "Arithmetic coding for data compression",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2609.10196",
+   "title": "An Exponential Deterministic--Randomized Gap in ERM-Oracle Complexity for Thresholds on an Unknown Order",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.11065",
+   "title": "MOSAIC: Query-Aware Exploration Policy Adaptation for GraphRAG",
+   "source": "shortlist"
+  }
+ ],
+ "scholar": {
+  "openalex:W2125527601": {
+   "paper_id": "openalex:W2125527601",
+   "title": "Adaptive wavelet thresholding for image denoising and compression",
+   "topics": [
+    "Thresholding",
+    "Mathematics",
+    "Noise reduction",
+    "Artificial intelligence",
+    "Lossy compression",
+    "Image compression"
+   ],
+   "published": "2000",
+   "votes": 2942,
+   "venue": "IEEE Transactions on Image Processing",
+   "pdf_urls": [
+    "http://infoscience.epfl.ch/record/33854"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/83.862633",
+   "full_text": false
+  },
+  "openalex:W2161628678": {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "topics": [
+    "Arithmetic coding",
+    "Computer science",
+    "Data compression",
+    "Adaptive coding",
+    "Algorithm",
+    "Coding (social sciences)"
+   ],
+   "published": "1984",
+   "votes": 1255,
+   "venue": "IEEE Transactions on Communications",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcom.1984.1096090",
+   "full_text": true
+  },
+  "openalex:W2129768577": {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "topics": [
+    "Context-adaptive binary arithmetic coding",
+    "Context-adaptive variable-length coding",
+    "Arithmetic coding",
+    "Entropy encoding",
+    "Computer science",
+    "Data compression"
+   ],
+   "published": "2003",
+   "votes": 1219,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcsvt.2003.815173",
+   "full_text": true
+  },
+  "openalex:W2085904443": {
+   "paper_id": "openalex:W2085904443",
+   "title": "Generation of 38-fs pulses from adaptive compression of a cascaded hollow fiber supercontinuum",
+   "topics": [
+    "Supercontinuum",
+    "Optics",
+    "Pulse compression",
+    "Materials science",
+    "Interferometry",
+    "Self-phase modulation"
+   ],
+   "published": "2003",
+   "votes": 228,
+   "venue": "Optics Letters",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1364/ol.28.001987",
+   "full_text": false
+  },
+  "openalex:W1975965284": {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "topics": [
+    "Huffman coding",
+    "Computer science",
+    "Shannon\u2013Fano coding",
+    "Algorithm",
+    "Decoding methods",
+    "Tunstall coding"
+   ],
+   "published": "1986",
+   "votes": 529,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/5684.5688"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/5684.5688",
+   "full_text": true
+  },
+  "openalex:W2113641473": {
+   "paper_id": "openalex:W2113641473",
+   "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+   "topics": [
+    "Computer science",
+    "Novelty",
+    "Data compression",
+    "Divergence (linguistics)",
+    "Algorithm",
+    "Zero (linguistics)"
+   ],
+   "published": "1991",
+   "votes": 728,
+   "venue": "IEEE Transactions on Information Theory",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/18.87000",
+   "full_text": false
+  },
+  "openalex:W2062468501": {
+   "paper_id": "openalex:W2062468501",
+   "title": "Cloud-based adaptive compression and secure management services for 3D healthcare data",
+   "topics": [
+    "Computer science",
+    "Cloud computing",
+    "Lossless compression",
+    "Health care",
+    "Computer security",
+    "Architecture"
+   ],
+   "published": "2014",
+   "votes": 122,
+   "venue": "Future Generation Computer Systems",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.future.2014.07.001",
+   "full_text": false
+  },
+  "openalex:W2129652681": {
+   "paper_id": "openalex:W2129652681",
+   "title": "Arithmetic coding for data compression",
+   "topics": [
+    "Huffman coding",
+    "Arithmetic coding",
+    "Context-adaptive binary arithmetic coding",
+    "Tunstall coding",
+    "Data compression",
+    "Variable-length code"
+   ],
+   "published": "1987",
+   "votes": 2887,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/214762.214771"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/214762.214771",
+   "full_text": false
+  }
+ }
+}

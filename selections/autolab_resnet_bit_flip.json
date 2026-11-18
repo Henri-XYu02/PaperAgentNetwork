@@ -1,0 +1,2478 @@
+{
+ "task": "autolab_resnet_bit_flip",
+ "resolved_at": "2026-09-18T09:56:28",
+ "topics": [
+  "adversarial-attacks",
+  "computer-vision-security",
+  "model-robustness",
+  "adversarial-robustness",
+  "bit-flip-attacks",
+  "fault-injection",
+  "hardware-reliability",
+  "neural-network-security",
+  "weight-poisoning",
+  "parameter-efficient-attacks",
+  "quantization-and-precision",
+  "safety-critical-ml",
+  "cs.CV",
+  "ai-for-cybersecurity",
+  "cs.LG",
+  "stat.ML",
+  "cs.CR",
+  "cs.NE"
+ ],
+ "found": {
+  "topics_used": [
+   "adversarial-attacks",
+   "computer-vision-security",
+   "model-robustness",
+   "adversarial-robustness",
+   "bit-flip-attacks",
+   "fault-injection",
+   "hardware-reliability",
+   "neural-network-security",
+   "weight-poisoning",
+   "parameter-efficient-attacks",
+   "quantization-and-precision",
+   "safety-critical-ml"
+  ],
+  "pool_size": 66,
+  "keyword_query": "bit-flip attack deep neural network weights progressive bit search adversarial weight attack vulnerable bits neural network fault injection rowhammer attack neural network parameters single bit flip degrade neural network accuracy",
+  "keyword_matches": [
+   {
+    "paper_id": "1903.12269",
+    "title": "Bit-Flip Attack: Crushing Neural Network with Progressive Bit Search"
+   },
+   {
+    "paper_id": "2507.05531",
+    "title": "Bit-Flip Fault Attack: Crushing Graph Neural Networks via Gradual ..."
+   },
+   {
+    "paper_id": "2411.08133",
+    "title": "Impactful Bit-Flip Search on Full-precision Models - arXiv"
+   },
+   {
+    "paper_id": "2007.12336",
+    "title": "T-BFA: Targeted Bit-Flip Adversarial Weight Attack - arXiv"
+   },
+   {
+    "paper_id": "2509.21843",
+    "title": "SBFA: Single Sneaky Bit Flip Attack to Break Large Language Models"
+   },
+   {
+    "paper_id": "2101.08254",
+    "title": "Run-time Adversarial Weight Attack Detection and Accuracy Recovery"
+   },
+   {
+    "paper_id": "2405.13891",
+    "title": "DeepNcode: Encoding-Based Protection against Bit-Flip Attacks on ..."
+   },
+   {
+    "paper_id": "2112.13162",
+    "title": "Stealthy Attack on Algorithmic-Protected DNNs via Smart Bit Flipping"
+   },
+   {
+    "paper_id": "2602.16309",
+    "title": "EMFI Sensitivity Analysis of Embedded Deep Learning Models - arXiv"
+   },
+   {
+    "paper_id": "1909.05193",
+    "title": "TBT: Targeted Neural Network Attack with Bit Trojan - arXiv"
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "1608.04644",
+    "title": "Towards Evaluating the Robustness of Neural Networks",
+    "score": 0.272,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness",
+     "model-robustness"
+    ],
+    "matched_terms": [
+     "apply",
+     "attack",
+     "benchmark",
+     "both",
+     "does",
+     "find",
+     "input",
+     "literature",
+     "never",
+     "not",
+     "state",
+     "target",
+     "test"
+    ],
+    "found_via": "model-robustness",
+    "published": "2017-03-22T17:46:16.000Z",
+    "votes": 9
+   },
+   {
+    "paper_id": "2504.01737",
+    "title": "Enlightenment Period Improving DNN Performance",
+    "score": 0.091,
+    "shared_topics": [
+     "computer-vision-security"
+    ],
+    "matched_terms": [
+     "accuracy",
+     "across",
+     "cifar",
+     "data",
+     "model",
+     "parameter",
+     "phase",
+     "resnet",
+     "sample",
+     "series",
+     "set",
+     "small",
+     "time",
+     "training",
+     "where",
+     "within",
+     "work"
+    ],
+    "found_via": "computer-vision-security",
+    "published": "2025-10-29T06:27:21.000Z",
+    "votes": 375
+   },
+   {
+    "paper_id": "2504.15585",
+    "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training  and Deployment",
+    "score": 0.125,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness"
+    ],
+    "matched_terms": [
+     "across",
+     "agent",
+     "become",
+     "both",
+     "data",
+     "each",
+     "editing",
+     "every",
+     "existing",
+     "first",
+     "full",
+     "have",
+     "literature",
+     "model",
+     "not",
+     "only",
+     "papers",
+     "phase",
+     "pre",
+     "specific",
+     "time",
+     "training",
+     "unique",
+     "within",
+     "work"
+    ],
+    "found_via": "adversarial-attacks",
+    "published": "2025-06-09T02:36:20.000Z",
+    "votes": 541
+   },
+   {
+    "paper_id": "2311.01270",
+    "title": "People Make Better Edits: Measuring the Efficacy of LLM-Generated Counterfactually Augmented Data for Harmful Language Detection",
+    "score": 0.158,
+    "shared_topics": [
+     "adversarial-robustness",
+     "model-robustness"
+    ],
+    "matched_terms": [
+     "better",
+     "both",
+     "changes",
+     "data",
+     "domain",
+     "edits",
+     "evaluate",
+     "existing",
+     "flip",
+     "labels",
+     "lower",
+     "may",
+     "model",
+     "one",
+     "task",
+     "test",
+     "them",
+     "time",
+     "training",
+     "work"
+    ],
+    "found_via": "model-robustness",
+    "published": "2024-02-25T11:17:42.000Z",
+    "votes": 6
+   },
+   {
+    "paper_id": "2404.04159",
+    "title": "Noisy Label Processing for Classification: A Survey",
+    "score": 0.152,
+    "shared_topics": [
+     "computer-vision-security",
+     "model-robustness"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "cifar",
+     "data",
+     "dataset",
+     "evaluate",
+     "first",
+     "have",
+     "image",
+     "images",
+     "labels",
+     "model",
+     "noise",
+     "resulting",
+     "task",
+     "test",
+     "training"
+    ],
+    "found_via": "model-robustness",
+    "published": "2024-04-05T15:11:09.000Z",
+    "votes": 7
+   },
+   {
+    "paper_id": "2609.19122",
+    "title": "Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation",
+    "score": 0.16,
+    "shared_topics": [
+     "adversarial-robustness",
+     "computer-vision-security"
+    ],
+    "matched_terms": [
+     "bottleneck",
+     "cifar",
+     "data",
+     "fixed",
+     "input",
+     "inputs",
+     "main",
+     "parameters",
+     "task",
+     "training"
+    ],
+    "found_via": "computer-vision-security",
+    "published": "2026-09-17T16:02:23.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "1906.04584",
+    "title": "Provably Robust Deep Learning via Adversarially Trained Smoothed Classifiers",
+    "score": 0.204,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness",
+     "neural-network-security"
+    ],
+    "matched_terms": [
+     "attack",
+     "cifar",
+     "existing",
+     "find",
+     "have",
+     "how",
+     "pre",
+     "state",
+     "trained",
+     "training"
+    ],
+    "found_via": "neural-network-security",
+    "published": "2020-01-10T00:03:27.000Z",
+    "votes": 3
+   },
+   {
+    "paper_id": "2609.18133",
+    "title": "Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment",
+    "score": 0.203,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness",
+     "computer-vision-security"
+    ],
+    "matched_terms": [
+     "apply",
+     "attack",
+     "both",
+     "first",
+     "level",
+     "only",
+     "target",
+     "which",
+     "within"
+    ],
+    "found_via": "adversarial-attacks",
+    "published": "2026-09-16T05:16:19.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.19090",
+    "title": "Securing quantum error correction against misleading advice from AI agents",
+    "score": 0.11,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness"
+    ],
+    "matched_terms": [
+     "after",
+     "derive",
+     "fixed",
+     "how",
+     "into",
+     "measurement",
+     "noise",
+     "one",
+     "only",
+     "opposite",
+     "other",
+     "phase",
+     "produce",
+     "same",
+     "specific",
+     "time"
+    ],
+    "found_via": "adversarial-attacks",
+    "published": "2026-09-16T17:26:54.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.19818",
+    "title": "CoRELoop: Parameter-Efficient Controlled Recurrent Refinement for Audio Deepfake Detection",
+    "score": 0.083,
+    "shared_topics": [
+     "adversarial-robustness"
+    ],
+    "matched_terms": [
+     "already",
+     "apply",
+     "changes",
+     "data",
+     "domain",
+     "each",
+     "first",
+     "frozen",
+     "inputs",
+     "model",
+     "only",
+     "outputs",
+     "parameter",
+     "parameters",
+     "specific",
+     "state",
+     "test",
+     "trained",
+     "training",
+     "which"
+    ],
+    "found_via": "adversarial-robustness",
+    "published": "2026-09-17T07:28:40.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2305.01904",
+    "title": "Robust Multi-bit Natural Language Watermarking through Invariant Features",
+    "score": 0.142,
+    "shared_topics": [
+     "adversarial-robustness",
+     "model-robustness"
+    ],
+    "matched_terms": [
+     "bit",
+     "bits",
+     "both",
+     "calls",
+     "full",
+     "have",
+     "image",
+     "model",
+     "outputs",
+     "work"
+    ],
+    "found_via": "model-robustness",
+    "published": "2023-06-09T07:17:14.000Z",
+    "votes": 9
+   },
+   {
+    "paper_id": "2504.07467",
+    "title": "Defense against Prompt Injection Attacks via Mixture of Encodings",
+    "score": 0.128,
+    "shared_topics": [
+     "adversarial-attacks",
+     "adversarial-robustness"
+    ],
+    "matched_terms": [
+     "access",
+     "across",
+     "attack",
+     "both",
+     "existing",
+     "have",
+     "one",
+     "task",
+     "where",
+     "which"
+    ],
+    "found_via": "adversarial-robustness",
+    "published": "2025-04-10T05:35:21.000Z",
+    "votes": 236
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "openalex:W2981860227",
+   "title": "Bit-Flip Attack: Crushing Neural Network With Progressive Bit Search",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W3034579202",
+   "title": "TBT: Targeted Neural Network Attack With Bit Trojan",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W3092411122",
+   "title": "Defending Bit-Flip Attack through DNN Weight Reconstruction",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2948811271",
+   "title": "Terminal Brain Damage: Exposing the Graceless Degradation in Deep Neural Networks Under Hardware Fault Attacks",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2112.13162",
+   "title": "Stealthy Attack on Algorithmic-Protected DNNs via Smart Bit Flipping",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2946682676",
+   "title": "An Efficient Bit-Flip Resilience Optimization Method for Deep Neural Networks",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "1903.12269",
+   "title": "Bit-Flip Attack: Crushing Neural Network with Progressive Bit Search",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2101.08254",
+   "title": "Run-time Adversarial Weight Attack Detection and Accuracy Recovery",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W3197312262",
+   "title": "SNIFF: Reverse Engineering of Neural Networks With Fault Attacks",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2411.08133",
+   "title": "Impactful Bit-Flip Search on Full-precision Models - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2509.21843",
+   "title": "SBFA: Single Sneaky Bit Flip Attack to Break Large Language Models",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2007.12336",
+   "title": "T-BFA: Targeted Bit-Flip Adversarial Weight Attack - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2405.13891",
+   "title": "DeepNcode: Encoding-Based Protection against Bit-Flip Attacks on ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2507.05531",
+   "title": "Bit-Flip Fault Attack: Crushing Graph Neural Networks via Gradual ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2602.16309",
+   "title": "EMFI Sensitivity Analysis of Embedded Deep Learning Models - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1909.05193",
+   "title": "TBT: Targeted Neural Network Attack with Bit Trojan - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2504.01737",
+   "title": "Enlightenment Period Improving DNN Performance",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "1906.04584",
+   "title": "Provably Robust Deep Learning via Adversarially Trained Smoothed Classifiers",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "openalex:W4385342469",
+   "title": "Convolutional Neural Networks: A Survey",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "1608.04644",
+   "title": "Towards Evaluating the Robustness of Neural Networks",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "openalex:W2940895343",
+   "title": "Machine Learning-Based Network Vulnerability Analysis of Industrial Internet of Things",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2404.04159",
+   "title": "Noisy Label Processing for Classification: A Survey",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2504.15585",
+   "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training  and Deployment",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.18133",
+   "title": "Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.19818",
+   "title": "CoRELoop: Parameter-Efficient Controlled Recurrent Refinement for Audio Deepfake Detection",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2305.01904",
+   "title": "Robust Multi-bit Natural Language Watermarking through Invariant Features",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2504.07467",
+   "title": "Defense against Prompt Injection Attacks via Mixture of Encodings",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2405.12490",
+   "title": "Customize Your Own Paired Data via Few-shot Way - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2505.20612",
+   "title": "Roboflow100-VL: A Multi-Domain Object Detection Benchmark for ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2606.06140",
+   "title": "Agentic Red-Teaming of Image Safety Classifiers via MCTS-Guided ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1912.07768",
+   "title": "Accelerating Neural Architecture Search by Learning to Generate ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W4319596548",
+   "title": "A Survey of Bit-Flip Attacks on Deep Neural Network and Corresponding Defense Methods",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2608.11123",
+   "title": "AlbumentationsX: One Augmentation Pipeline for Images and ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2204.05393",
+   "title": "Improving Few-Shot Part Segmentation using Coarse Supervision",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W4390945703",
+   "title": "Rowhammer Attacks in Dynamic Random-Access Memory and Defense Methods",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W3044817893",
+   "title": "Hybrid Malware Classification Method Using Segmentation-Based Fractal Texture Analysis and Deep Convolution Neural Network Features",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2609.11780",
+   "title": "Predicting Privacy Leakage from Weight Spectral Density",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.11929",
+   "title": "SenseNova-U1.5: Towards Native Unified Visual Intelligence",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2503.03704",
+   "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2504.01218",
+   "title": "Prompting Forgetting: Unlearning in GANs via Textual Guidance",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2302.07944",
+   "title": "Effective Data Augmentation With Diffusion Models - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1902.09884",
+   "title": "Unsupervised Few-Shot Meta-Learning via Random Labels ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W3168489096",
+   "title": "When Vision Transformers Outperform ResNets without Pre-training or Strong Data Augmentations",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4391023335",
+   "title": "A Holistic Review of Machine Learning Adversarial Attacks in IoT Networks",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4410411356",
+   "title": "A Comprehensive Review of Adversarial Attacks and Defense Strategies in Deep Neural Networks",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W4389159687",
+   "title": "DeepRover: A Query-Efficient Blackbox Attack for Deep Neural Networks",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2152762220": {
+   "paper_id": "openalex:W2152762220",
+   "title": "Glyph-based Visualization: Foundations, Design Guidelines, Techniques and Applications",
+   "topics": [
+    "Glyph (data visualization)",
+    "Computer science",
+    "Visualization",
+    "Data visualization",
+    "Information visualization",
+    "Rendering (computer graphics)"
+   ],
+   "published": "2012",
+   "votes": 266,
+   "venue": "Cronfa (Swansea University)",
+   "pdf_urls": [
+    "https://cronfa.swan.ac.uk/Record/cronfa19674"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.2312/conf/eg2013/stars/039-063",
+   "full_text": null
+  },
+  "openalex:W1567218086": {
+   "paper_id": "openalex:W1567218086",
+   "title": "Data Imprecision in Computational Geometry",
+   "topics": [
+    "Correctness",
+    "Mathematical proof",
+    "Algorithm",
+    "Position (finance)",
+    "Computer science",
+    "Point (geometry)"
+   ],
+   "published": "2009",
+   "votes": 59,
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "pdf_urls": [
+    "https://dspace.library.uu.nl/handle/1874/36022"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W2788575766": {
+   "paper_id": "openalex:W2788575766",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container using formulation space search",
+   "topics": [
+    "Container (type theory)",
+    "Packing problems",
+    "Heuristic",
+    "Mathematical optimization",
+    "Mathematics",
+    "Integer (computer science)"
+   ],
+   "published": "2018",
+   "votes": 1,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/1802.07519"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.1802.07519",
+   "full_text": true
+  },
+  "openalex:W2025309272": {
+   "paper_id": "openalex:W2025309272",
+   "title": "The directed Hausdorff distance between imprecise point sets",
+   "topics": [
+    "Hausdorff distance",
+    "Mathematics",
+    "Point (geometry)",
+    "Upper and lower bounds",
+    "Combinatorics",
+    "Hausdorff space"
+   ],
+   "published": "2011",
+   "votes": 23,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0304397511001058/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2011.01.039",
+   "full_text": null
+  },
+  "openalex:W2783612938": {
+   "paper_id": "openalex:W2783612938",
+   "title": "Additive manufacturing of ceramics and ceramic composites via robocasting",
+   "topics": [
+    "Ceramic",
+    "Materials science",
+    "Composite material"
+   ],
+   "published": "2017",
+   "votes": 35,
+   "venue": "Spiral (Imperial College London)",
+   "pdf_urls": [
+    "http://hdl.handle.net/10044/1/55940"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.25560/55940",
+   "full_text": null
+  },
+  "openalex:W1587557763": {
+   "paper_id": "openalex:W1587557763",
+   "title": "Development of Novel Image Analysis Methods for the Morphological Quantification of Filamentous Fungi",
+   "topics": [
+    "Filamentous fungus",
+    "Digital image analysis",
+    "Biology",
+    "Artificial intelligence",
+    "Computer science",
+    "Computer vision"
+   ],
+   "published": "2010",
+   "votes": 6,
+   "venue": "Arrow - TU Dublin (Technological University Dublin)",
+   "pdf_urls": [
+    "https://arrow.dit.ie/sciendoc/92"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.21427/d7730d",
+   "full_text": null
+  },
+  "openalex:W2137054396": {
+   "paper_id": "openalex:W2137054396",
+   "title": "Investigating categorical perception of gender with 3-D morphs of familiar faces",
+   "topics": [
+    "Psychology"
+   ],
+   "published": "2000",
+   "votes": 13,
+   "venue": "MPG.PuRe (Max Planck Society)",
+   "pdf_urls": [
+    "http://hdl.handle.net/11858/00-001M-0000-0013-E489-2"
+   ],
+   "arxiv_id": "",
+   "doi": "",
+   "full_text": null
+  },
+  "openalex:W4380995296": {
+   "paper_id": "openalex:W4380995296",
+   "title": "Comparison of Different Configurations for Shoreline Pond Electrode Station for HVDC Transmission Systems\u2014Part I: Electric Field Study for Frames of Linear Electrode Arrangement Based on a Simplified Analytical Model",
+   "topics": [
+    "Interconnection",
+    "Electrode",
+    "Superposition principle",
+    "High-voltage direct current",
+    "Breakwater",
+    "Electric field"
+   ],
+   "published": "2023",
+   "votes": 2,
+   "venue": "Applied Sciences",
+   "pdf_urls": [
+    "https://www.mdpi.com/2076-3417/13/12/7136/pdf?version=1686824462"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/app13127136",
+   "full_text": null
+  },
+  "openalex:W2061585704": {
+   "paper_id": "openalex:W2061585704",
+   "title": "The dynamical distance and intrinsic structure of the globular cluster\u03c9Centauri",
+   "topics": [
+    "Physics",
+    "Globular cluster",
+    "Rotation (mathematics)",
+    "Stars",
+    "Orbital plane",
+    "Orbit (dynamics)"
+   ],
+   "published": "2005",
+   "votes": 302,
+   "venue": "Astronomy and Astrophysics",
+   "pdf_urls": [
+    "https://www.aanda.org/articles/aa/pdf/2006/02/aa3061-05.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1051/0004-6361:20053061",
+   "full_text": false
+  },
+  "openalex:W2783489174": {
+   "paper_id": "openalex:W2783489174",
+   "title": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness",
+   "topics": [
+    "Popularity",
+    "Robustness (evolution)",
+    "Variety (cybernetics)",
+    "Criticism",
+    "Globe",
+    "Composite indicator"
+   ],
+   "published": "2018",
+   "votes": 1244,
+   "venue": "Social Indicators Research",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11205-017-1832-9.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s11205-017-1832-9",
+   "full_text": true
+  },
+  "openalex:W2146942363": {
+   "paper_id": "openalex:W2146942363",
+   "title": "LHCb detector performance",
+   "topics": [
+    "Physics",
+    "Large Hadron Collider",
+    "Detector",
+    "Particle physics",
+    "Charm (quantum number)",
+    "Spectrometer"
+   ],
+   "published": "2015",
+   "votes": 1064,
+   "venue": "International Journal of Modern Physics A",
+   "pdf_urls": [
+    "https://pure.rug.nl/ws/files/130328286/s0217751x15300227.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1142/s0217751x15300227",
+   "full_text": null
+  },
+  "openalex:W2084855057": {
+   "paper_id": "openalex:W2084855057",
+   "title": "Identification of structure in condensed matter with the topological cluster classification",
+   "topics": [
+    "Cluster (spacecraft)",
+    "Monatomic ion",
+    "Voronoi diagram",
+    "Topology (electrical circuits)",
+    "Binary number",
+    "Simple (philosophy)"
+   ],
+   "published": "2013",
+   "votes": 184,
+   "venue": "The Journal of Chemical Physics",
+   "pdf_urls": [
+    "https://aip.scitation.org/doi/pdf/10.1063/1.4832897"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1063/1.4832897",
+   "full_text": null
+  },
+  "openalex:W2169527365": {
+   "paper_id": "openalex:W2169527365",
+   "title": "A review of methods for the calculation of solution free energies and the modelling of systems in solution",
+   "topics": [
+    "Biochemical engineering",
+    "Solubility",
+    "Drug development",
+    "Drug",
+    "Aqueous medium",
+    "Computer science"
+   ],
+   "published": "2015",
+   "votes": 531,
+   "venue": "Physical Chemistry Chemical Physics",
+   "pdf_urls": [
+    "https://pubs.rsc.org/en/content/articlepdf/2015/cp/c5cp00288e"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1039/c5cp00288e",
+   "full_text": null
+  },
+  "openalex:W1591258193": {
+   "paper_id": "openalex:W1591258193",
+   "title": "Physics and Detectors at CLIC: CLIC Conceptual Design Report",
+   "topics": [
+    "Detector",
+    "Physics",
+    "Collider",
+    "Benchmark (surveying)",
+    "Particle physics",
+    "Physics beyond the Standard Model"
+   ],
+   "published": "2012",
+   "votes": 357,
+   "venue": "DESY (CERN, DESY, Fermilab, IHEP, and SLAC)",
+   "pdf_urls": [
+    "https://bib-pubdb1.desy.de/search?p=id:%22PHPPUBDB-23252%22"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.5170/cern-2012-003",
+   "full_text": null
+  },
+  "openalex:W1989914740": {
+   "paper_id": "openalex:W1989914740",
+   "title": "Deterministic planning in the fifth international planning competition: PDDL3 and experimental evaluation of the planners",
+   "topics": [
+    "Competition (biology)",
+    "Computer science",
+    "Plan (archaeology)",
+    "Quality (philosophy)",
+    "Benchmark (surveying)",
+    "Field (mathematics)"
+   ],
+   "published": "2008",
+   "votes": 296,
+   "venue": "Artificial Intelligence",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0004370208001847/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.artint.2008.10.012",
+   "full_text": null
+  },
+  "openalex:W1977659080": {
+   "paper_id": "openalex:W1977659080",
+   "title": "Distributing many points on spheres: Minimal energy and designs",
+   "topics": [
+    "SPHERES",
+    "Mathematics",
+    "Energy (signal processing)",
+    "Statistics",
+    "Engineering",
+    "Aerospace engineering"
+   ],
+   "published": "2015",
+   "votes": 110,
+   "venue": "Journal of Complexity",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0885064X15000205/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.jco.2015.02.003",
+   "full_text": null
+  },
+  "openalex:W1997480692": {
+   "paper_id": "openalex:W1997480692",
+   "title": "Simultaneous image fusion and denoising with adaptive sparse representation",
+   "topics": [
+    "Sparse approximation",
+    "Image denoising",
+    "Artificial intelligence",
+    "Image fusion",
+    "Noise reduction",
+    "Computer science"
+   ],
+   "published": "2014",
+   "votes": 349,
+   "venue": "IET Image Processing",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/iet-ipr.2014.0311"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1049/iet-ipr.2014.0311",
+   "full_text": false
+  },
+  "openalex:W2480496932": {
+   "paper_id": "openalex:W2480496932",
+   "title": "Window Functions and Their Applications in Signal Processing",
+   "topics": [
+    "Window (computing)",
+    "Computer science",
+    "Signal processing",
+    "Digital signal processing",
+    "Computer hardware",
+    "World Wide Web"
+   ],
+   "published": "2018",
+   "votes": 133,
+   "venue": "",
+   "pdf_urls": [
+    "https://api.taylorfrancis.com/content/books/oa-mono/download?identifierName=doi&identifierValue=10.1201/9781315216386&type=webpdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1201/9781315216386",
+   "full_text": false
+  },
+  "openalex:W2753630964": {
+   "paper_id": "openalex:W2753630964",
+   "title": "Light Field Image Processing: An Overview",
+   "topics": [
+    "Computational photography",
+    "Computer science",
+    "Light field",
+    "Computer vision",
+    "Artificial intelligence",
+    "Computer graphics"
+   ],
+   "published": "2017",
+   "votes": 594,
+   "venue": "IEEE Journal of Selected Topics in Signal Processing",
+   "pdf_urls": [
+    "https://zaguan.unizar.es/record/74812/files/texto_completo.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/jstsp.2017.2747126",
+   "full_text": true
+  },
+  "openalex:W2147155457": {
+   "paper_id": "openalex:W2147155457",
+   "title": "Generalized methods and solvers for noise removal from piecewise constant signals. I. Background theory",
+   "topics": [
+    "Piecewise",
+    "Total variation denoising",
+    "Solver",
+    "Noise reduction",
+    "Regularization (linguistics)",
+    "Cluster analysis"
+   ],
+   "published": "2011",
+   "votes": 118,
+   "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+   "pdf_urls": [
+    "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.2010.0671"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1098/rspa.2010.0671",
+   "full_text": true
+  },
+  "openalex:W2115340664": {
+   "paper_id": "openalex:W2115340664",
+   "title": "Wavelet transforms and the ECG: a review",
+   "topics": [
+    "Wavelet",
+    "Wavelet transform",
+    "Computer science",
+    "Artificial intelligence",
+    "Pattern recognition (psychology)",
+    "Speech recognition"
+   ],
+   "published": "2005",
+   "votes": 902,
+   "venue": "Physiological Measurement",
+   "pdf_urls": [
+    "https://iopscience.iop.org/article/10.1088/0967-3334/26/5/R01/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1088/0967-3334/26/5/r01",
+   "full_text": false
+  },
+  "openalex:W4404046959": {
+   "paper_id": "openalex:W4404046959",
+   "title": "Preprocessing and Denoising Techniques for Electrocardiography and Magnetocardiography: A Review",
+   "topics": [
+    "Noise reduction",
+    "Magnetocardiography",
+    "Computer science",
+    "Preprocessor",
+    "Artificial intelligence",
+    "Noise (video)"
+   ],
+   "published": "2024",
+   "votes": 49,
+   "venue": "Bioengineering",
+   "pdf_urls": [
+    "https://doi.org/10.3390/bioengineering11111109"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/bioengineering11111109",
+   "full_text": true
+  },
+  "openalex:W3116862509": {
+   "paper_id": "openalex:W3116862509",
+   "title": "Signal and Image Processing in Biomedical Photoacoustic Imaging: A Review",
+   "topics": [
+    "Photoacoustic imaging in biomedicine",
+    "Attenuation",
+    "Computer science",
+    "SIGNAL (programming language)",
+    "Image processing",
+    "Computer vision"
+   ],
+   "published": "2020",
+   "votes": 96,
+   "venue": "Optics",
+   "pdf_urls": [
+    "https://www.mdpi.com/2673-3269/2/1/1/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/opt2010001",
+   "full_text": false
+  },
+  "openalex:W4214513770": {
+   "paper_id": "openalex:W4214513770",
+   "title": "Deep learning in optical metrology: a review",
+   "topics": [
+    "Metrology",
+    "Computer science",
+    "Deep learning",
+    "Artificial intelligence",
+    "Field (mathematics)",
+    "Artificial neural network"
+   ],
+   "published": "2022",
+   "votes": 699,
+   "venue": "Light Science & Applications",
+   "pdf_urls": [
+    "https://www.nature.com/articles/s41377-022-00714-x.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1038/s41377-022-00714-x",
+   "full_text": true
+  },
+  "s2:fd8050e998b352366592e402d8dc7cad64111352": {
+   "paper_id": "s2:fd8050e998b352366592e402d8dc7cad64111352",
+   "title": "Protecting the Moon farside radio-telescopes from RFI produced at the future Lagrangian-Points space stations",
+   "topics": [
+    "Physics",
+    "Geography"
+   ],
+   "published": "2006",
+   "votes": 9,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "10.2514/6.IAC-06-D4.1.01",
+   "full_text": null
+  },
+  "openalex:W4387321091": {
+   "paper_id": "openalex:W4387321091",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "topics": [
+    "Computer science",
+    "Paging",
+    "Cache",
+    "Demand paging",
+    "Parallel computing",
+    "Memory management"
+   ],
+   "published": "2023",
+   "votes": 1462,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3600006.3613165",
+   "full_text": true
+  },
+  "openalex:W4362515116": {
+   "paper_id": "openalex:W4362515116",
+   "title": "A Survey of Large Language Models",
+   "topics": [
+    "Language model",
+    "Computer science",
+    "Mainstream",
+    "Scale (ratio)",
+    "Artificial intelligence",
+    "Scaling"
+   ],
+   "published": "2026",
+   "votes": 1523,
+   "venue": "Frontiers of Computer Science",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s11704-026-60308-3",
+   "full_text": true
+  },
+  "openalex:W4404401018": {
+   "paper_id": "openalex:W4404401018",
+   "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+   "topics": [
+    "Computer science",
+    "Parallel computing",
+    "Computer graphics (images)"
+   ],
+   "published": "2024",
+   "votes": 117,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3694715.3695964"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3694715.3695964",
+   "full_text": true
+  },
+  "openalex:W4392427708": {
+   "paper_id": "openalex:W4392427708",
+   "title": "NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing",
+   "topics": [
+    "Computer science",
+    "Parallel computing",
+    "Computation",
+    "Interleaving",
+    "Block (permutation group theory)",
+    "Key (lock)"
+   ],
+   "published": "2024",
+   "votes": 117,
+   "venue": "",
+   "pdf_urls": [
+    "https://doi.org/10.1145/3620666.3651380"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3620666.3651380",
+   "full_text": null
+  },
+  "openalex:W4390263770": {
+   "paper_id": "openalex:W4390263770",
+   "title": "Deep Learning Workload Scheduling in GPU Datacenters: A Survey",
+   "topics": [
+    "Computer science",
+    "Workload",
+    "Scheduling (production processes)",
+    "Inference",
+    "Big data",
+    "Distributed computing"
+   ],
+   "published": "2023",
+   "votes": 119,
+   "venue": "ACM Computing Surveys",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3638757"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3638757",
+   "full_text": null
+  },
+  "openalex:W4393578753": {
+   "paper_id": "openalex:W4393578753",
+   "title": "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs",
+   "topics": [
+    "Computer science",
+    "Inference",
+    "Field-programmable gate array",
+    "Programming language",
+    "Parallel computing",
+    "Flow (mathematics)"
+   ],
+   "published": "2024",
+   "votes": 131,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3626202.3637562"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3626202.3637562",
+   "full_text": true
+  },
+  "openalex:W4324297016": {
+   "paper_id": "openalex:W4324297016",
+   "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+   "topics": [
+    "Computer science",
+    "Benchmark (surveying)",
+    "Throughput",
+    "Parallel computing",
+    "Inference",
+    "Cache"
+   ],
+   "published": "2023",
+   "votes": 47,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2303.06865"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2303.06865",
+   "full_text": true
+  },
+  "openalex:W4386721862": {
+   "paper_id": "openalex:W4386721862",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "topics": [
+    "Computer science",
+    "Paging",
+    "Cache",
+    "Demand paging",
+    "Parallel computing",
+    "Cache pollution"
+   ],
+   "published": "2023",
+   "votes": 47,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2309.06180"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2309.06180",
+   "full_text": true
+  },
+  "openalex:W4402671950": {
+   "paper_id": "openalex:W4402671950",
+   "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+   "topics": [
+    "Computer science",
+    "Natural language processing",
+    "Artificial intelligence"
+   ],
+   "published": "2024",
+   "votes": 242,
+   "venue": "",
+   "pdf_urls": [
+    "https://aclanthology.org/2024.acl-long.70.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.18653/v1/2024.acl-long.70",
+   "full_text": true
+  },
+  "openalex:W2581624817": {
+   "paper_id": "openalex:W2581624817",
+   "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+   "topics": [
+    "Computer science",
+    "Computation",
+    "Machine translation",
+    "Artificial neural network",
+    "Language model",
+    "Artificial intelligence"
+   ],
+   "published": "2017",
+   "votes": 267,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/1701.06538"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.1701.06538",
+   "full_text": null
+  },
+  "openalex:W4200634402": {
+   "paper_id": "openalex:W4200634402",
+   "title": "GLaM: Efficient Scaling of Language Models with Mixture-of-Experts",
+   "topics": [
+    "Computer science",
+    "Scaling",
+    "Inference",
+    "Language model",
+    "Computation",
+    "Context (archaeology)"
+   ],
+   "published": "2021",
+   "votes": 169,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2112.06905"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2112.06905",
+   "full_text": true
+  },
+  "openalex:W4226079124": {
+   "paper_id": "openalex:W4226079124",
+   "title": "Mixture-of-Experts with Expert Choice Routing",
+   "topics": [
+    "Security token",
+    "Computer science",
+    "Computation",
+    "Variable (mathematics)",
+    "Machine learning",
+    "Artificial intelligence"
+   ],
+   "published": "2022",
+   "votes": 59,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2202.09368"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2202.09368",
+   "full_text": true
+  },
+  "openalex:W4396815229": {
+   "paper_id": "openalex:W4396815229",
+   "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+   "topics": [
+    "Computer science",
+    "Natural language processing",
+    "Linguistics",
+    "Philosophy"
+   ],
+   "published": "2024",
+   "votes": 107,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2405.04434"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2405.04434",
+   "full_text": true
+  },
+  "openalex:W4390723197": {
+   "paper_id": "openalex:W4390723197",
+   "title": "Mixtral of Experts",
+   "topics": [
+    "Computer science",
+    "Security token",
+    "Context (archaeology)",
+    "License",
+    "Code (set theory)",
+    "Process (computing)"
+   ],
+   "published": "2024",
+   "votes": 136,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2401.04088"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2401.04088",
+   "full_text": true
+  },
+  "openalex:W4396817294": {
+   "paper_id": "openalex:W4396817294",
+   "title": "MoESys: A Distributed and Efficient Mixture-of-Experts Training and Inference System for Internet Services",
+   "topics": [
+    "Computer science",
+    "The Internet",
+    "Inference",
+    "Training (meteorology)",
+    "Artificial intelligence",
+    "Distributed computing"
+   ],
+   "published": "2024",
+   "votes": 20,
+   "venue": "IEEE Transactions on Services Computing",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tsc.2024.3399654",
+   "full_text": true
+  },
+  "openalex:W4281922990": {
+   "paper_id": "openalex:W4281922990",
+   "title": "Tutel: Adaptive Mixture-of-Experts at Scale",
+   "topics": [
+    "Speedup",
+    "Computer science",
+    "Scalability",
+    "Parallel computing",
+    "FLEX",
+    "Workload"
+   ],
+   "published": "2022",
+   "votes": 32,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2206.03382"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2206.03382",
+   "full_text": true
+  },
+  "openalex:W2103289002": {
+   "paper_id": "openalex:W2103289002",
+   "title": "Efficient Cache Attacks on AES, and Countermeasures",
+   "topics": [
+    "Computer science",
+    "Side channel attack",
+    "Encryption",
+    "Cryptanalysis",
+    "Cache",
+    "Cryptography"
+   ],
+   "published": "2009",
+   "votes": 449,
+   "venue": "Journal of Cryptology",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s00145-009-9049-y.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s00145-009-9049-y",
+   "full_text": true
+  },
+  "openalex:W2099085143": {
+   "paper_id": "openalex:W2099085143",
+   "title": "Second-generation PLINK: rising to the challenge of larger and richer datasets",
+   "topics": [
+    "Computer science",
+    "Codebase",
+    "Scalability",
+    "Genome-wide association study",
+    "Population",
+    "Data mining"
+   ],
+   "published": "2015",
+   "votes": 14366,
+   "venue": "GigaScience",
+   "pdf_urls": [
+    "https://academic.oup.com/gigascience/article-pdf/4/1/s13742-015-0047-8/25512027/13742_2015_article_47.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1186/s13742-015-0047-8",
+   "full_text": true
+  },
+  "openalex:W2095703264": {
+   "paper_id": "openalex:W2095703264",
+   "title": "Specifying and verifying a broadcast and a multicast snooping cache coherence protocol",
+   "topics": [
+    "Computer science",
+    "Cache coherence",
+    "Multicast",
+    "MESI protocol",
+    "Cache algorithms",
+    "Protocol (science)"
+   ],
+   "published": "2002",
+   "votes": 75,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "pdf_urls": [
+    "https://minds.wisconsin.edu/bitstream/1793/8672/1/file_1.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tpds.2002.1011412",
+   "full_text": false
+  },
+  "openalex:W2144554450": {
+   "paper_id": "openalex:W2144554450",
+   "title": "A coherent distributed file cache with directory write-behind",
+   "topics": [
+    "Computer science",
+    "Cache coherence",
+    "Cache",
+    "Directory",
+    "Echo (communications protocol)",
+    "Operating system"
+   ],
+   "published": "1994",
+   "votes": 56,
+   "venue": "ACM Transactions on Computer Systems",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/176575.176577"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/176575.176577",
+   "full_text": false
+  },
+  "openalex:W4399650795": {
+   "paper_id": "openalex:W4399650795",
+   "title": "data.table: Extension of `data.frame`",
+   "topics": [
+    "Table (database)",
+    "Extension (predicate logic)",
+    "Computer science",
+    "Frame (networking)",
+    "Database",
+    "Programming language"
+   ],
+   "published": "2006",
+   "votes": 457,
+   "venue": "",
+   "pdf_urls": [
+    "https://cran.r-project.org/web/packages/data.table/data.table.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.32614/cran.package.data.table",
+   "full_text": true
+  },
+  "openalex:W3122109253": {
+   "paper_id": "openalex:W3122109253",
+   "title": "Sustainable data analysis with Snakemake",
+   "topics": [
+    "Scripting language",
+    "Workflow",
+    "Computer science",
+    "Raw data",
+    "Python (programming language)",
+    "Adaptability"
+   ],
+   "published": "2021",
+   "votes": 1827,
+   "venue": "F1000Research",
+   "pdf_urls": [
+    "https://f1000research.com/articles/10-33/v2/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.12688/f1000research.29032.2",
+   "full_text": null
+  },
+  "openalex:W2128964206": {
+   "paper_id": "openalex:W2128964206",
+   "title": "Database indexing for production MegaBLAST searches",
+   "topics": [
+    "Computer science",
+    "Database",
+    "Search engine indexing",
+    "Preprocessor",
+    "Sequence database",
+    "Information retrieval"
+   ],
+   "published": "2008",
+   "votes": 1374,
+   "venue": "Bioinformatics",
+   "pdf_urls": [
+    "https://academic.oup.com/bioinformatics/article-pdf/24/16/1757/49051825/bioinformatics_24_16_1757.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1093/bioinformatics/btn322",
+   "full_text": true
+  },
+  "openalex:W4404770452": {
+   "paper_id": "openalex:W4404770452",
+   "title": "Movi: A fast and cache-efficient full-text pangenome index",
+   "topics": [
+    "Index (typography)",
+    "Cache",
+    "Computer science",
+    "Parallel computing",
+    "World Wide Web"
+   ],
+   "published": "2024",
+   "votes": 32,
+   "venue": "iScience",
+   "pdf_urls": [
+    "https://doi.org/10.1016/j.isci.2024.111464"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.isci.2024.111464",
+   "full_text": true
+  },
+  "openalex:W2101622459": {
+   "paper_id": "openalex:W2101622459",
+   "title": "Transactional Scheduling for Read-Dominated Workloads",
+   "topics": [
+    "Computer science",
+    "Database transaction",
+    "Transaction processing",
+    "Transactional memory",
+    "Scheduling (production processes)",
+    "Atomicity"
+   ],
+   "published": "2009",
+   "votes": 34,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [
+    "https://inria.hal.science/hal-00992692"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-10877-8_3",
+   "full_text": null
+  },
+  "openalex:W2982206554": {
+   "paper_id": "openalex:W2982206554",
+   "title": "A Task Scheduling Algorithm With Improved Makespan Based on Prediction of Tasks Computation Time algorithm for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Job shop scheduling",
+    "Algorithm",
+    "Scheduling (production processes)",
+    "Speedup",
+    "Dynamic priority scheduling"
+   ],
+   "published": "2019",
+   "votes": 107,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08878074.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2019.2948704",
+   "full_text": false
+  },
+  "openalex:W2072544773": {
+   "paper_id": "openalex:W2072544773",
+   "title": "Transactional contention management as a non-clairvoyant scheduling problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Database transaction",
+    "Commit",
+    "Transactional memory"
+   ],
+   "published": "2006",
+   "votes": 48,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/1146381.1146428",
+   "full_text": false
+  },
+  "openalex:W2334760274": {
+   "paper_id": "openalex:W2334760274",
+   "title": "Imperfect Information Dynamic Stackelberg Game Based Resource Allocation Using Hidden Markov for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Stackelberg competition",
+    "Cloud computing",
+    "Bidding",
+    "Service provider",
+    "Resource allocation"
+   ],
+   "published": "2016",
+   "votes": 349,
+   "venue": "IEEE Transactions on Services Computing",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tsc.2016.2528246",
+   "full_text": false
+  },
+  "openalex:W2108343462": {
+   "paper_id": "openalex:W2108343462",
+   "title": "A Novel Security-Driven Scheduling Algorithm for Precedence-Constrained Tasks in Heterogeneous Distributed Systems",
+   "topics": [
+    "Computer science",
+    "Scheduling (production processes)",
+    "Directed acyclic graph",
+    "Distributed computing",
+    "Speedup",
+    "Exploit"
+   ],
+   "published": "2010",
+   "votes": 131,
+   "venue": "IEEE Transactions on Computers",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tc.2010.117",
+   "full_text": false
+  },
+  "openalex:W1857380652": {
+   "paper_id": "openalex:W1857380652",
+   "title": "On Transactional Scheduling in Distributed Transactional Memory Systems",
+   "topics": [
+    "Computer science",
+    "Transactional memory",
+    "Parallel computing",
+    "Scheduling (production processes)",
+    "Cache",
+    "Distributed computing"
+   ],
+   "published": "2010",
+   "votes": 25,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-16023-3_29",
+   "full_text": null
+  },
+  "openalex:W2161205537": {
+   "paper_id": "openalex:W2161205537",
+   "title": "Transactional Contention Management as a Non-Clairvoyant Scheduling Problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Scheduling (production processes)",
+    "Transactional memory",
+    "Database transaction"
+   ],
+   "published": "2008",
+   "votes": 41,
+   "venue": "Algorithmica",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s00453-008-9195-x",
+   "full_text": null
+  },
+  "openalex:W2111714984": {
+   "paper_id": "openalex:W2111714984",
+   "title": "Coordination mechanisms for selfish scheduling",
+   "topics": [
+    "Job shop scheduling",
+    "Price of anarchy",
+    "Scheduling (production processes)",
+    "Computer science",
+    "Nash equilibrium",
+    "Mathematical optimization"
+   ],
+   "published": "2008",
+   "votes": 141,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S030439750800902X/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2008.12.032",
+   "full_text": null
+  },
+  "openalex:W3036601975": {
+   "paper_id": "openalex:W3036601975",
+   "title": "In-Kernel Aggregation and Broadcast Acceleration for Distributed Communication",
+   "topics": [
+    "Computer science",
+    "Natural language processing",
+    "Self representation",
+    "Artificial intelligence",
+    "Speech recognition",
+    "Art"
+   ],
+   "published": "2020",
+   "votes": 2452,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2006.11477"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.4230/oasics.nines.2026.13",
+   "full_text": true
+  },
+  "openalex:W2045287414": {
+   "paper_id": "openalex:W2045287414",
+   "title": "CloudSim: a toolkit for modeling and simulation of cloud computing environments and evaluation of resource provisioning algorithms",
+   "topics": [
+    "CloudSim",
+    "Provisioning",
+    "Cloud computing",
+    "Computer science",
+    "Distributed computing",
+    "Data center"
+   ],
+   "published": "2010",
+   "votes": 4960,
+   "venue": "Software Practice and Experience",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.995"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1002/spe.995",
+   "full_text": false
+  },
+  "openalex:W2181717997": {
+   "paper_id": "openalex:W2181717997",
+   "title": "The Dynamic Source Routing Protocol (DSR) for Mobile Ad Hoc Networks for IPv4",
+   "topics": [
+    "Computer science",
+    "Computer network",
+    "Dynamic Source Routing",
+    "Wireless Routing Protocol",
+    "Mobile ad hoc network",
+    "Optimized Link State Routing Protocol"
+   ],
+   "published": "2007",
+   "votes": 1531,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.17487/rfc4728",
+   "full_text": null
+  },
+  "openalex:W2956571997": {
+   "paper_id": "openalex:W2956571997",
+   "title": "A Survey on Internet of Things and Cloud Computing for Healthcare",
+   "topics": [
+    "Cloud computing",
+    "Health care",
+    "Internet of Things",
+    "Big data",
+    "Computer science",
+    "Computer security"
+   ],
+   "published": "2019",
+   "votes": 642,
+   "venue": "Electronics",
+   "pdf_urls": [
+    "https://www.mdpi.com/2079-9292/8/7/768/pdf?version=1562831363"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/electronics8070768",
+   "full_text": false
+  },
+  "openalex:W2931122162": {
+   "paper_id": "openalex:W2931122162",
+   "title": "An Open-Source Benchmark Suite for Microservices and Their Hardware-Software Implications for Cloud & Edge Systems",
+   "topics": [
+    "Microservices",
+    "Cloud computing",
+    "Suite",
+    "Benchmark (surveying)",
+    "Computer science",
+    "Enhanced Data Rates for GSM Evolution"
+   ],
+   "published": "2019",
+   "votes": 642,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3297858.3304013"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3297858.3304013",
+   "full_text": false
+  },
+  "openalex:W2105346939": {
+   "paper_id": "openalex:W2105346939",
+   "title": "A Cloud-Based Smart-Parking System Based on Internet-of-Things Technologies",
+   "topics": [
+    "Cloud computing",
+    "Computer science",
+    "Internet of Things",
+    "Architecture",
+    "The Internet",
+    "Space (punctuation)"
+   ],
+   "published": "2015",
+   "votes": 357,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://doi.org/10.1109/access.2015.2477299"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2015.2477299",
+   "full_text": false
+  },
+  "openalex:W2128145324": {
+   "paper_id": "openalex:W2128145324",
+   "title": "A Survey of 5G Network: Architecture and Emerging Technologies",
+   "topics": [
+    "Computer science",
+    "Cellular network",
+    "Cloud computing",
+    "Network architecture",
+    "Computer network",
+    "Quality of service"
+   ],
+   "published": "2015",
+   "votes": 2428,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/6287639/7042252/07169508.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2015.2461602",
+   "full_text": false
+  },
+  "openalex:W2065317549": {
+   "paper_id": "openalex:W2065317549",
+   "title": "An architecture for wide-area multicast routing",
+   "topics": [
+    "Multicast",
+    "Computer science",
+    "Computer network",
+    "Protocol Independent Multicast",
+    "Xcast",
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "published": "1994",
+   "votes": 345,
+   "venue": "ACM SIGCOMM Computer Communication Review",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/190809.190326"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/190809.190326",
+   "full_text": false
+  },
+  "openalex:W2125527601": {
+   "paper_id": "openalex:W2125527601",
+   "title": "Adaptive wavelet thresholding for image denoising and compression",
+   "topics": [
+    "Thresholding",
+    "Mathematics",
+    "Noise reduction",
+    "Artificial intelligence",
+    "Lossy compression",
+    "Image compression"
+   ],
+   "published": "2000",
+   "votes": 2942,
+   "venue": "IEEE Transactions on Image Processing",
+   "pdf_urls": [
+    "http://infoscience.epfl.ch/record/33854"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/83.862633",
+   "full_text": false
+  },
+  "openalex:W2161628678": {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "topics": [
+    "Arithmetic coding",
+    "Computer science",
+    "Data compression",
+    "Adaptive coding",
+    "Algorithm",
+    "Coding (social sciences)"
+   ],
+   "published": "1984",
+   "votes": 1255,
+   "venue": "IEEE Transactions on Communications",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcom.1984.1096090",
+   "full_text": false
+  },
+  "openalex:W2129768577": {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "topics": [
+    "Context-adaptive binary arithmetic coding",
+    "Context-adaptive variable-length coding",
+    "Arithmetic coding",
+    "Entropy encoding",
+    "Computer science",
+    "Data compression"
+   ],
+   "published": "2003",
+   "votes": 1219,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcsvt.2003.815173",
+   "full_text": false
+  },
+  "openalex:W2085904443": {
+   "paper_id": "openalex:W2085904443",
+   "title": "Generation of 38-fs pulses from adaptive compression of a cascaded hollow fiber supercontinuum",
+   "topics": [
+    "Supercontinuum",
+    "Optics",
+    "Pulse compression",
+    "Materials science",
+    "Interferometry",
+    "Self-phase modulation"
+   ],
+   "published": "2003",
+   "votes": 228,
+   "venue": "Optics Letters",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1364/ol.28.001987",
+   "full_text": false
+  },
+  "openalex:W1975965284": {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "topics": [
+    "Huffman coding",
+    "Computer science",
+    "Shannon\u2013Fano coding",
+    "Algorithm",
+    "Decoding methods",
+    "Tunstall coding"
+   ],
+   "published": "1986",
+   "votes": 529,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/5684.5688"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/5684.5688",
+   "full_text": false
+  },
+  "openalex:W2113641473": {
+   "paper_id": "openalex:W2113641473",
+   "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+   "topics": [
+    "Computer science",
+    "Novelty",
+    "Data compression",
+    "Divergence (linguistics)",
+    "Algorithm",
+    "Zero (linguistics)"
+   ],
+   "published": "1991",
+   "votes": 728,
+   "venue": "IEEE Transactions on Information Theory",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/18.87000",
+   "full_text": false
+  },
+  "openalex:W2062468501": {
+   "paper_id": "openalex:W2062468501",
+   "title": "Cloud-based adaptive compression and secure management services for 3D healthcare data",
+   "topics": [
+    "Computer science",
+    "Cloud computing",
+    "Lossless compression",
+    "Health care",
+    "Computer security",
+    "Architecture"
+   ],
+   "published": "2014",
+   "votes": 122,
+   "venue": "Future Generation Computer Systems",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.future.2014.07.001",
+   "full_text": false
+  },
+  "openalex:W2129652681": {
+   "paper_id": "openalex:W2129652681",
+   "title": "Arithmetic coding for data compression",
+   "topics": [
+    "Huffman coding",
+    "Arithmetic coding",
+    "Context-adaptive binary arithmetic coding",
+    "Tunstall coding",
+    "Data compression",
+    "Variable-length code"
+   ],
+   "published": "1987",
+   "votes": 2887,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/214762.214771"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/214762.214771",
+   "full_text": false
+  },
+  "openalex:W4319596548": {
+   "paper_id": "openalex:W4319596548",
+   "title": "A Survey of Bit-Flip Attacks on Deep Neural Network and Corresponding Defense Methods",
+   "topics": [
+    "Robustness (evolution)",
+    "Computer science",
+    "Artificial neural network",
+    "Resilience (materials science)",
+    "Deep neural networks",
+    "Deep learning"
+   ],
+   "published": "2023",
+   "votes": 37,
+   "venue": "Electronics",
+   "pdf_urls": [
+    "https://www.mdpi.com/2079-9292/12/4/853/pdf?version=1675845116"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/electronics12040853",
+   "full_text": false
+  },
+  "openalex:W3168489096": {
+   "paper_id": "openalex:W3168489096",
+   "title": "When Vision Transformers Outperform ResNets without Pre-training or Strong Data Augmentations",
+   "topics": [
+    "Computer science",
+    "Initialization",
+    "Transformer",
+    "Artificial intelligence",
+    "Robustness (evolution)",
+    "Machine learning"
+   ],
+   "published": "2021",
+   "votes": 103,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/2106.01548"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.2106.01548",
+   "full_text": true
+  },
+  "openalex:W4391023335": {
+   "paper_id": "openalex:W4391023335",
+   "title": "A Holistic Review of Machine Learning Adversarial Attacks in IoT Networks",
+   "topics": [
+    "Adversarial system",
+    "Computer science",
+    "Computer security",
+    "Adversarial machine learning",
+    "Attack surface",
+    "Internet of Things"
+   ],
+   "published": "2024",
+   "votes": 71,
+   "venue": "Future Internet",
+   "pdf_urls": [
+    "https://www.mdpi.com/1999-5903/16/1/32/pdf?version=1705676320"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/fi16010032",
+   "full_text": false
+  },
+  "openalex:W4390945703": {
+   "paper_id": "openalex:W4390945703",
+   "title": "Rowhammer Attacks in Dynamic Random-Access Memory and Defense Methods",
+   "topics": [
+    "Dram",
+    "Vulnerability (computing)",
+    "Dynamic random-access memory",
+    "Computer security",
+    "Random access",
+    "Row"
+   ],
+   "published": "2024",
+   "votes": 11,
+   "venue": "Sensors",
+   "pdf_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10819648/pdf/sensors-24-00592.pdf",
+    "https://www.mdpi.com/1424-8220/24/2/592/pdf?version=1705492683"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/s24020592",
+   "full_text": true
+  },
+  "openalex:W4410411356": {
+   "paper_id": "openalex:W4410411356",
+   "title": "A Comprehensive Review of Adversarial Attacks and Defense Strategies in Deep Neural Networks",
+   "topics": [
+    "Adversarial system",
+    "Deep neural networks",
+    "Computer science",
+    "Computer security",
+    "Artificial neural network",
+    "Artificial intelligence"
+   ],
+   "published": "2025",
+   "votes": 24,
+   "venue": "Technologies",
+   "pdf_urls": [
+    "https://www.mdpi.com/2227-7080/13/5/202/pdf?version=1747287284"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/technologies13050202",
+   "full_text": false
+  },
+  "openalex:W3044817893": {
+   "paper_id": "openalex:W3044817893",
+   "title": "Hybrid Malware Classification Method Using Segmentation-Based Fractal Texture Analysis and Deep Convolution Neural Network Features",
+   "topics": [
+    "Computer science",
+    "Malware",
+    "Artificial intelligence",
+    "Pattern recognition (psychology)",
+    "Convolutional neural network",
+    "Support vector machine"
+   ],
+   "published": "2020",
+   "votes": 136,
+   "venue": "Applied Sciences",
+   "pdf_urls": [
+    "https://www.mdpi.com/2076-3417/10/14/4966/pdf?version=1595149829"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/app10144966",
+   "full_text": false
+  },
+  "openalex:W4386261706": {
+   "paper_id": "openalex:W4386261706",
+   "title": "Intrusion Detection in the Automotive Domain: A Comprehensive Review",
+   "topics": [
+    "Automotive industry",
+    "Intrusion detection system",
+    "Domain (mathematical analysis)",
+    "Computer science",
+    "Engineering",
+    "Data mining"
+   ],
+   "published": "2023",
+   "votes": 104,
+   "venue": "IEEE Communications Surveys & Tutorials",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/9739/5451756/10233928.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/comst.2023.3309864",
+   "full_text": null
+  },
+  "openalex:W4389159687": {
+   "paper_id": "openalex:W4389159687",
+   "title": "DeepRover: A Query-Efficient Blackbox Attack for Deep Neural Networks",
+   "topics": [
+    "Computer science",
+    "Adversarial system",
+    "Robustness (evolution)",
+    "Deep neural networks",
+    "Artificial neural network",
+    "Artificial intelligence"
+   ],
+   "published": "2023",
+   "votes": 7,
+   "venue": "",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/3611643.3616370"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/3611643.3616370",
+   "full_text": false
+  },
+  "openalex:W2981860227": {
+   "paper_id": "openalex:W2981860227",
+   "title": "Bit-Flip Attack: Crushing Neural Network With Progressive Bit Search",
+   "topics": [
+    "Computer science",
+    "Artificial neural network",
+    "Bit (key)",
+    "Dram",
+    "Code (set theory)",
+    "Bit array"
+   ],
+   "published": "2019",
+   "votes": 264,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/iccv.2019.00130",
+   "full_text": true
+  },
+  "openalex:W3034579202": {
+   "paper_id": "openalex:W3034579202",
+   "title": "TBT: Targeted Neural Network Attack With Bit Trojan",
+   "topics": [
+    "Trojan",
+    "Computer science",
+    "Dram",
+    "Artificial neural network",
+    "Inference",
+    "Class (philosophy)"
+   ],
+   "published": "2020",
+   "votes": 196,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/cvpr42600.2020.01321",
+   "full_text": true
+  },
+  "openalex:W3092411122": {
+   "paper_id": "openalex:W3092411122",
+   "title": "Defending Bit-Flip Attack through DNN Weight Reconstruction",
+   "topics": [
+    "Bit (key)",
+    "Computer science",
+    "Arithmetic",
+    "Computer network",
+    "Mathematics"
+   ],
+   "published": "2020",
+   "votes": 55,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/dac18072.2020.9218665",
+   "full_text": false
+  },
+  "openalex:W2940895343": {
+   "paper_id": "openalex:W2940895343",
+   "title": "Machine Learning-Based Network Vulnerability Analysis of Industrial Internet of Things",
+   "topics": [
+    "Computer science",
+    "Testbed",
+    "Intrusion detection system",
+    "Computer security",
+    "Backdoor",
+    "Anomaly detection"
+   ],
+   "published": "2019",
+   "votes": 527,
+   "venue": "IEEE Internet of Things Journal",
+   "pdf_urls": [
+    "https://doi.org/10.1109/jiot.2019.2912022"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/jiot.2019.2912022",
+   "full_text": true
+  },
+  "openalex:W3197312262": {
+   "paper_id": "openalex:W3197312262",
+   "title": "SNIFF: Reverse Engineering of Neural Networks With Fault Attacks",
+   "topics": [
+    "Reverse engineering",
+    "Artificial neural network",
+    "Computer science",
+    "Reliability theory",
+    "Reliability engineering",
+    "Artificial intelligence"
+   ],
+   "published": "2021",
+   "votes": 50,
+   "venue": "IEEE Transactions on Reliability",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tr.2021.3105697",
+   "full_text": true
+  },
+  "openalex:W2948811271": {
+   "paper_id": "openalex:W2948811271",
+   "title": "Terminal Brain Damage: Exposing the Graceless Degradation in Deep Neural Networks Under Hardware Fault Attacks",
+   "topics": [
+    "Computer science",
+    "Artificial neural network",
+    "Vulnerability (computing)",
+    "Resilience (materials science)",
+    "Deep neural networks",
+    "Pruning"
+   ],
+   "published": "2019",
+   "votes": 103,
+   "venue": "arXiv (Cornell University)",
+   "pdf_urls": [
+    "https://arxiv.org/pdf/1906.01017"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.48550/arxiv.1906.01017",
+   "full_text": true
+  },
+  "openalex:W4385342469": {
+   "paper_id": "openalex:W4385342469",
+   "title": "Convolutional Neural Networks: A Survey",
+   "topics": [
+    "Convolutional neural network",
+    "Computer science",
+    "Artificial intelligence",
+    "Deep learning",
+    "Preprocessor",
+    "Field (mathematics)"
+   ],
+   "published": "2023",
+   "votes": 599,
+   "venue": "Computers",
+   "pdf_urls": [
+    "https://www.mdpi.com/2073-431X/12/8/151/pdf?version=1690537713"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.3390/computers12080151",
+   "full_text": false
+  },
+  "openalex:W2946682676": {
+   "paper_id": "openalex:W2946682676",
+   "title": "An Efficient Bit-Flip Resilience Optimization Method for Deep Neural Networks",
+   "topics": [
+    "Resilience (materials science)",
+    "Computer science",
+    "Artificial neural network",
+    "MNIST database",
+    "Fault tolerance",
+    "Fault (geology)"
+   ],
+   "published": "2019",
+   "votes": 62,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.23919/date.2019.8714885",
+   "full_text": false
+  }
+ }
+}

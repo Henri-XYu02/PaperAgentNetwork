@@ -1,0 +1,717 @@
+{
+ "task": "adrs_txn",
+ "resolved_at": "2026-09-18T10:04:32",
+ "topics": [
+  "evolutionary-algorithms",
+  "optimization-methods",
+  "cs.DC",
+  "cs.DS",
+  "cs.DB",
+  "math.OC",
+  "cs.SE",
+  "cs.AI"
+ ],
+ "found": {
+  "topics_used": [
+   "evolutionary-algorithms",
+   "optimization-methods",
+   "cs.DC",
+   "cs.DS",
+   "cs.DB",
+   "math.OC",
+   "cs.SE",
+   "cs.AI"
+  ],
+  "pool_size": 150,
+  "keyword_query": "schedule conflicting database transactions minimise makespan inverts higher",
+  "keyword_matches": [
+   {
+    "paper_id": "2512.23150",
+    "title": "Constraint programming model and biased random-key genetic ..."
+   },
+   {
+    "paper_id": "2608.08175",
+    "title": "AOC-CBS: Anytime-Optimal Continuous-time Conflict-Based ... - arXiv"
+   },
+   {
+    "paper_id": "2406.18980",
+    "title": "E-Mapper: Energy-Efficient Resource Allocation for Traditional ..."
+   },
+   {
+    "paper_id": "2006.09864",
+    "title": "Chapter 1Introduction - arXiv"
+   },
+   {
+    "paper_id": "2602.12847",
+    "title": "Optimizing ML Inference in FPGAs Using Reinforcement Learning"
+   },
+   {
+    "paper_id": "2608.07148",
+    "title": "A MARL Centered Reference Architecture for Large Language ..."
+   },
+   {
+    "paper_id": "2512.11588",
+    "title": "AI Benchmark Democratization and Carpentry - arXiv"
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2503.11575",
+    "title": "Finding a Fair Scoring Function for Top-$k$ Selection: From Hardness to Practice",
+    "score": 0.328,
+    "shared_topics": [
+     "cs.DB",
+     "cs.DC",
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "algorithm",
+     "best",
+     "does",
+     "finding",
+     "here",
+     "higher",
+     "including",
+     "into",
+     "not",
+     "real",
+     "score",
+     "scoring",
+     "several",
+     "task",
+     "than",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-03-30T16:05:34.000Z",
+    "votes": 148
+   },
+   {
+    "paper_id": "2311.06374",
+    "title": "Higher-Order Newton Methods with Polynomial Work per Iteration",
+    "score": 0.228,
+    "shared_topics": [
+     "math.OC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "algorithm",
+     "but",
+     "cost",
+     "get",
+     "higher",
+     "which"
+    ],
+    "found_via": "math.OC",
+    "published": "2024-06-12T17:30:24.000Z",
+    "votes": 144
+   },
+   {
+    "paper_id": "2504.11750",
+    "title": "Characterizing and Optimizing LLM Inference Workloads on CPU-GPU Coupled  Architectures",
+    "score": 0.215,
+    "shared_topics": [
+     "cs.AI",
+     "cs.DC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "higher",
+     "initial",
+     "point",
+     "systems",
+     "than",
+     "workload"
+    ],
+    "found_via": "cs.DC",
+    "published": "2025-04-16T04:02:39.000Z",
+    "votes": 227
+   },
+   {
+    "paper_id": "2609.02143",
+    "title": "A Power Law in Logarithm's Clothing: On the Scalability of Graph-Based Vector Search",
+    "score": 0.255,
+    "shared_topics": [
+     "cs.AI",
+     "cs.DB"
+    ],
+    "matched_terms": [
+     "benchmarks",
+     "cost",
+     "does",
+     "every",
+     "higher",
+     "into",
+     "itself",
+     "not",
+     "one",
+     "these",
+     "underlying",
+     "which"
+    ],
+    "found_via": "cs.DB",
+    "published": "2026-09-02T05:56:14.000Z",
+    "votes": 3
+   },
+   {
+    "paper_id": "2409.17286",
+    "title": "Scalable quality control on processing of large diffusion-weighted and  structural magnetic resonance imaging datasets",
+    "score": 0.282,
+    "shared_topics": [
+     "cs.DC"
+    ],
+    "matched_terms": [
+     "algorithm",
+     "cost",
+     "database",
+     "every",
+     "these",
+     "which",
+     "working"
+    ],
+    "found_via": "cs.DC",
+    "published": "2024-09-25T18:50:51.000Z",
+    "votes": 286
+   },
+   {
+    "paper_id": "2609.05014",
+    "title": "Reducing the Cross-Model Tax: Query Optimization over Multi-Model Data",
+    "score": 0.282,
+    "shared_topics": [
+     "cs.DB"
+    ],
+    "matched_terms": [
+     "but",
+     "database",
+     "itself",
+     "not",
+     "several",
+     "systems",
+     "underlying"
+    ],
+    "found_via": "cs.DB",
+    "published": "2026-09-04T11:23:57.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05132",
+    "title": "Strategic Facility Location in Euclidean Spaces",
+    "score": 0.213,
+    "shared_topics": [
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "best",
+     "between",
+     "but",
+     "cost",
+     "higher",
+     "means",
+     "rather",
+     "real",
+     "than",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-04T13:35:22.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2504.04699",
+    "title": "R2Vul: Learning to Reason about Software Vulnerabilities with Reinforcement Learning and Structured Reasoning Distillation",
+    "score": 0.153,
+    "shared_topics": [
+     "cs.AI",
+     "cs.SE"
+    ],
+    "matched_terms": [
+     "code",
+     "evaluate",
+     "higher",
+     "python",
+     "than",
+     "which"
+    ],
+    "found_via": "cs.SE",
+    "published": "2025-08-07T02:56:01.000Z",
+    "votes": 430
+   },
+   {
+    "paper_id": "2504.10326",
+    "title": "AlayaDB: The Data Foundation for Efficient and Effective Long-context  LLM Inference",
+    "score": 0.21,
+    "shared_topics": [
+     "cs.AI",
+     "cs.DB",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmarks",
+     "database",
+     "higher",
+     "into",
+     "systems"
+    ],
+    "found_via": "cs.DB",
+    "published": "2025-04-14T15:34:26.000Z",
+    "votes": 254
+   },
+   {
+    "paper_id": "2609.04026",
+    "title": "Stable and Scalable Bundle Adjustment of Holistic 3D Structures",
+    "score": 0.111,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "cost",
+     "higher",
+     "point",
+     "real",
+     "runtime",
+     "where"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-03T16:08:03.000Z",
+    "votes": 4
+   },
+   {
+    "paper_id": "2609.05364",
+    "title": "Design Docs Are All You Need: An AI-native Machine-Learning Performance Tool",
+    "score": 0.18,
+    "shared_topics": [
+     "cs.AI",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "code",
+     "cost",
+     "every",
+     "implementation",
+     "including",
+     "into",
+     "not",
+     "schedule",
+     "scheduling",
+     "systems",
+     "than",
+     "whose"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-04T17:08:51.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2609.03834",
+    "title": "Semantic Bayesian World Models",
+    "score": 0.171,
+    "shared_topics": [
+     "cs.AI",
+     "cs.DB"
+    ],
+    "matched_terms": [
+     "but",
+     "database",
+     "home",
+     "not",
+     "rather",
+     "systems",
+     "task",
+     "than",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DB",
+    "published": "2026-09-03T13:35:11.000Z",
+    "votes": 1
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "openalex:W2982206554",
+   "title": "A Task Scheduling Algorithm With Improved Makespan Based on Prediction of Tasks Computation Time algorithm for Cloud Computing",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2072544773",
+   "title": "Transactional contention management as a non-clairvoyant scheduling problem",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2311.06374",
+   "title": "Higher-Order Newton Methods with Polynomial Work per Iteration",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.05014",
+   "title": "Reducing the Cross-Model Tax: Query Optimization over Multi-Model Data",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2504.10326",
+   "title": "AlayaDB: The Data Foundation for Efficient and Effective Long-context  LLM Inference",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2512.23150",
+   "title": "Constraint programming model and biased random-key genetic ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2608.08175",
+   "title": "AOC-CBS: Anytime-Optimal Continuous-time Conflict-Based ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2406.18980",
+   "title": "E-Mapper: Energy-Efficient Resource Allocation for Traditional ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2006.09864",
+   "title": "Chapter 1Introduction - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2602.12847",
+   "title": "Optimizing ML Inference in FPGAs Using Reinforcement Learning",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2512.11588",
+   "title": "AI Benchmark Democratization and Carpentry - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2334760274",
+   "title": "Imperfect Information Dynamic Stackelberg Game Based Resource Allocation Using Hidden Markov for Cloud Computing",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "openalex:W2108343462",
+   "title": "A Novel Security-Driven Scheduling Algorithm for Precedence-Constrained Tasks in Heterogeneous Distributed Systems",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2125527601": {
+   "paper_id": "openalex:W2125527601",
+   "title": "Adaptive wavelet thresholding for image denoising and compression",
+   "topics": [
+    "Thresholding",
+    "Mathematics",
+    "Noise reduction",
+    "Artificial intelligence",
+    "Lossy compression",
+    "Image compression"
+   ],
+   "published": "2000",
+   "votes": 2942,
+   "venue": "IEEE Transactions on Image Processing",
+   "pdf_urls": [
+    "http://infoscience.epfl.ch/record/33854"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/83.862633",
+   "full_text": false
+  },
+  "openalex:W2161628678": {
+   "paper_id": "openalex:W2161628678",
+   "title": "Data Compression Using Adaptive Coding and Partial String Matching",
+   "topics": [
+    "Arithmetic coding",
+    "Computer science",
+    "Data compression",
+    "Adaptive coding",
+    "Algorithm",
+    "Coding (social sciences)"
+   ],
+   "published": "1984",
+   "votes": 1255,
+   "venue": "IEEE Transactions on Communications",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcom.1984.1096090",
+   "full_text": true
+  },
+  "openalex:W2129768577": {
+   "paper_id": "openalex:W2129768577",
+   "title": "Context-based adaptive binary arithmetic coding in the H.264/AVC video compression standard",
+   "topics": [
+    "Context-adaptive binary arithmetic coding",
+    "Context-adaptive variable-length coding",
+    "Arithmetic coding",
+    "Entropy encoding",
+    "Computer science",
+    "Data compression"
+   ],
+   "published": "2003",
+   "votes": 1219,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tcsvt.2003.815173",
+   "full_text": true
+  },
+  "openalex:W2085904443": {
+   "paper_id": "openalex:W2085904443",
+   "title": "Generation of 38-fs pulses from adaptive compression of a cascaded hollow fiber supercontinuum",
+   "topics": [
+    "Supercontinuum",
+    "Optics",
+    "Pulse compression",
+    "Materials science",
+    "Interferometry",
+    "Self-phase modulation"
+   ],
+   "published": "2003",
+   "votes": 228,
+   "venue": "Optics Letters",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1364/ol.28.001987",
+   "full_text": false
+  },
+  "openalex:W1975965284": {
+   "paper_id": "openalex:W1975965284",
+   "title": "A locally adaptive data compression scheme",
+   "topics": [
+    "Huffman coding",
+    "Computer science",
+    "Shannon\u2013Fano coding",
+    "Algorithm",
+    "Decoding methods",
+    "Tunstall coding"
+   ],
+   "published": "1986",
+   "votes": 529,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/5684.5688"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/5684.5688",
+   "full_text": true
+  },
+  "openalex:W2113641473": {
+   "paper_id": "openalex:W2113641473",
+   "title": "The zero-frequency problem: estimating the probabilities of novel events in adaptive text compression",
+   "topics": [
+    "Computer science",
+    "Novelty",
+    "Data compression",
+    "Divergence (linguistics)",
+    "Algorithm",
+    "Zero (linguistics)"
+   ],
+   "published": "1991",
+   "votes": 728,
+   "venue": "IEEE Transactions on Information Theory",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/18.87000",
+   "full_text": false
+  },
+  "openalex:W2062468501": {
+   "paper_id": "openalex:W2062468501",
+   "title": "Cloud-based adaptive compression and secure management services for 3D healthcare data",
+   "topics": [
+    "Computer science",
+    "Cloud computing",
+    "Lossless compression",
+    "Health care",
+    "Computer security",
+    "Architecture"
+   ],
+   "published": "2014",
+   "votes": 122,
+   "venue": "Future Generation Computer Systems",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.future.2014.07.001",
+   "full_text": false
+  },
+  "openalex:W2129652681": {
+   "paper_id": "openalex:W2129652681",
+   "title": "Arithmetic coding for data compression",
+   "topics": [
+    "Huffman coding",
+    "Arithmetic coding",
+    "Context-adaptive binary arithmetic coding",
+    "Tunstall coding",
+    "Data compression",
+    "Variable-length code"
+   ],
+   "published": "1987",
+   "votes": 2887,
+   "venue": "Communications of the ACM",
+   "pdf_urls": [
+    "https://dl.acm.org/doi/pdf/10.1145/214762.214771"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/214762.214771",
+   "full_text": false
+  },
+  "openalex:W2101622459": {
+   "paper_id": "openalex:W2101622459",
+   "title": "Transactional Scheduling for Read-Dominated Workloads",
+   "topics": [
+    "Computer science",
+    "Database transaction",
+    "Transaction processing",
+    "Transactional memory",
+    "Scheduling (production processes)",
+    "Atomicity"
+   ],
+   "published": "2009",
+   "votes": 34,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [
+    "https://inria.hal.science/hal-00992692"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-10877-8_3",
+   "full_text": null
+  },
+  "openalex:W2982206554": {
+   "paper_id": "openalex:W2982206554",
+   "title": "A Task Scheduling Algorithm With Improved Makespan Based on Prediction of Tasks Computation Time algorithm for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Job shop scheduling",
+    "Algorithm",
+    "Scheduling (production processes)",
+    "Speedup",
+    "Dynamic priority scheduling"
+   ],
+   "published": "2019",
+   "votes": 107,
+   "venue": "IEEE Access",
+   "pdf_urls": [
+    "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08878074.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/access.2019.2948704",
+   "full_text": false
+  },
+  "openalex:W2072544773": {
+   "paper_id": "openalex:W2072544773",
+   "title": "Transactional contention management as a non-clairvoyant scheduling problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Database transaction",
+    "Commit",
+    "Transactional memory"
+   ],
+   "published": "2006",
+   "votes": 48,
+   "venue": "",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/1146381.1146428",
+   "full_text": true
+  },
+  "openalex:W2334760274": {
+   "paper_id": "openalex:W2334760274",
+   "title": "Imperfect Information Dynamic Stackelberg Game Based Resource Allocation Using Hidden Markov for Cloud Computing",
+   "topics": [
+    "Computer science",
+    "Stackelberg competition",
+    "Cloud computing",
+    "Bidding",
+    "Service provider",
+    "Resource allocation"
+   ],
+   "published": "2016",
+   "votes": 349,
+   "venue": "IEEE Transactions on Services Computing",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tsc.2016.2528246",
+   "full_text": false
+  },
+  "openalex:W2108343462": {
+   "paper_id": "openalex:W2108343462",
+   "title": "A Novel Security-Driven Scheduling Algorithm for Precedence-Constrained Tasks in Heterogeneous Distributed Systems",
+   "topics": [
+    "Computer science",
+    "Scheduling (production processes)",
+    "Directed acyclic graph",
+    "Distributed computing",
+    "Speedup",
+    "Exploit"
+   ],
+   "published": "2010",
+   "votes": 131,
+   "venue": "IEEE Transactions on Computers",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1109/tc.2010.117",
+   "full_text": false
+  },
+  "openalex:W1857380652": {
+   "paper_id": "openalex:W1857380652",
+   "title": "On Transactional Scheduling in Distributed Transactional Memory Systems",
+   "topics": [
+    "Computer science",
+    "Transactional memory",
+    "Parallel computing",
+    "Scheduling (production processes)",
+    "Cache",
+    "Distributed computing"
+   ],
+   "published": "2010",
+   "votes": 25,
+   "venue": "Lecture notes in computer science",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/978-3-642-16023-3_29",
+   "full_text": null
+  },
+  "openalex:W2161205537": {
+   "paper_id": "openalex:W2161205537",
+   "title": "Transactional Contention Management as a Non-Clairvoyant Scheduling Problem",
+   "topics": [
+    "Computer science",
+    "Competitive analysis",
+    "Job shop scheduling",
+    "Scheduling (production processes)",
+    "Transactional memory",
+    "Database transaction"
+   ],
+   "published": "2008",
+   "votes": 41,
+   "venue": "Algorithmica",
+   "pdf_urls": [],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s00453-008-9195-x",
+   "full_text": null
+  },
+  "openalex:W2111714984": {
+   "paper_id": "openalex:W2111714984",
+   "title": "Coordination mechanisms for selfish scheduling",
+   "topics": [
+    "Job shop scheduling",
+    "Price of anarchy",
+    "Scheduling (production processes)",
+    "Computer science",
+    "Nash equilibrium",
+    "Mathematical optimization"
+   ],
+   "published": "2008",
+   "votes": 141,
+   "venue": "Theoretical Computer Science",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S030439750800902X/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.tcs.2008.12.032",
+   "full_text": null
+  }
+ }
+}

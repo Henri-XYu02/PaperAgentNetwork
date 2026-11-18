@@ -23,6 +23,7 @@ import json
 import os
 import re
 import shutil
+import site
 import socket
 import subprocess
 import sys
@@ -79,9 +80,10 @@ class ScoringServer:
         self.timeout = timeout
         self.env = env
         self.served = 0
-        # /tmp, not TMPDIR: a socket path over 108 characters cannot be bound,
-        # and runs point TMPDIR at long scratch paths.
-        self.dir = Path(tempfile.mkdtemp(prefix="pan-score-", dir="/tmp"))
+        # Not TMPDIR: a socket path over 108 characters cannot be bound, and runs
+        # point TMPDIR at long scratch paths. Not /tmp: when the root disk filled,
+        # every agent command in ten runs failed here.
+        self.dir = Path(tempfile.mkdtemp(prefix="pan-score-", dir="/dev/shm"))
         (self.dir / "client.py").write_text(_CLIENT)
         self._sock = socket.socket(socket.AF_UNIX)
         self._sock.bind(str(self.dir / "score.sock"))
@@ -145,7 +147,10 @@ def _base(work: Path, readable: set[Path]) -> list[str]:
             args += ["--ro-bind", name, name]
     # The interpreter, and a public dataset a task's local harness reads (AutoLab's
     # container provides it at /data/cifar10).
-    readable |= {Path(sys.prefix), Path(sys.base_prefix), DATA / "benchmarks" / "cifar10"}
+    # The user site too: torchvision there matches its torch, the environment's
+    # own torch does not, and without it every bit-flip evaluation failed to import.
+    readable |= {Path(sys.prefix), Path(sys.base_prefix), DATA / "benchmarks" / "cifar10",
+                 Path(site.getusersitepackages())}
     # Each path is mounted where code names it and where it really is: a config
     # or env var can go through a symlink (the checkout's `data/`), which does
     # not exist inside the sandbox.
@@ -156,7 +161,7 @@ def _base(work: Path, readable: set[Path]) -> list[str]:
     args += ["--bind", str(work), str(work)]
     # The run points temp and cache directories at its scratch volume, which is
     # not visible here.
-    for name, value in SANDBOX_ENV.items():
+    for name, value in {**SANDBOX_ENV, "PYTHONUSERBASE": site.getuserbase()}.items():
         args += ["--setenv", name, value]
     return args
 

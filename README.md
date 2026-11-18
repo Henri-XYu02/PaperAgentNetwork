@@ -37,7 +37,7 @@ Contents: [1. Setup](#1-setup) · [2. Quickstart](#2-quickstart) · [3. Running 
 ### Python environment
 
 ```bash
-git clone https://github.com/Henri-XYu02/PaperAgentNetwork.git && cd PaperAgentNetwork
+git clone <repository URL> PaperAgentNetwork && cd PaperAgentNetwork
 python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
@@ -282,30 +282,29 @@ scripts/run_lane.sh timed autolab_levenshtein:30 autolab_levenshtein:30 autolab_
 
 The CPU-timed task runs last, in a lane of its own, with nothing else on the machine.
 
-**Literature and agent-plurality ablation**: 8 tasks, four configurations, two replicates each.
+**Leave-one-out ablation and strong baseline**: 8 tasks, three runs per configuration, every
+configuration (Full included) in one setting. `scripts/run_ablations.sh` runs them:
 
 | configuration | settings |
 |---|---|
 | full | `PAPERS=3` |
-| no papers | `PAPERS=3 PAN_NO_PAPERS=1` |
-| one agent | `PAPERS=1` |
-| neither | `PAPERS=1 PAN_NO_PAPERS=1` |
+| single (one agent) | `PAPERS=1 PAN_NO_REFILL=1`: one agent for the whole run, no second agent joins |
+| nopapers | `PAPERS=3 PAN_NO_PAPERS=1` |
+| neither | `PAPERS=1 PAN_NO_PAPERS=1 PAN_NO_REFILL=1` |
+| uniform | `PAN_UNIFORM=1`: round-robin turns, no retirement or reserve admission |
+| norelay | `PAN_NO_RELAY=1`: agents never see each other's reports or reference programs |
+| nopersist | `PAN_NO_PERSIST=1`: a fresh agent session every turn, given its paper, best program and report history |
+| oepapers | OpenEvolve with the three selected papers' method indexes in its system prompt |
 
 ```bash
-ABLATION="ada_signal autolab_adaptive_compression autolab_resnet_bit_flip ada_heilbronn_tri
-          adrs_llm_sql ada_circle_square adrs_txn ada_heilbronn_convex"
-for t in $ABLATION; do
-  PAPERS=1 PAN_NO_PAPERS=1 scripts/run_lane.sh "neither-$t" $t:30 $t:30 > "$LOGDIR/neither_$t.log" 2>&1 &
-done
-wait
+MODEL=gpt-5.6-luna scripts/run_ablations.sh 12 full single nopapers neither uniform norelay nopersist oepapers
 ```
 
-and likewise for the other three configurations, one configuration at a time, so two lanes never run the
-same task at once.
+The model also makes the controller's judgement calls. Set `PAN_BEDROCK_KEYS` to an IAM access-key
+CSV to call it through Amazon Bedrock.
 
-**Other ablation switches**, each an environment variable set to `1`: `PAN_NO_RELAY` (agents do not
-receive each other's results), `PAN_NO_LOCAL_RUN` (programs run only through the evaluator) and
-`PAN_NO_SHELL` (only the scoring command is allowed).
+**Other ablation switches**, each an environment variable set to `1`: `PAN_NO_LOCAL_RUN` (programs
+run only through the evaluator) and `PAN_NO_SHELL` (only the scoring command is allowed).
 
 ---
 
@@ -320,6 +319,10 @@ Each task has a **pool** of candidate papers and a saved **choice** from it:
 | `paper/cache/text/<id>.json` | a paper's text by page |
 | `paper/cache/tree/<id>.json` | the method index agents read first: each method, how it works, its parameters and pages |
 | `paper/pdf/*.pdf` | PDFs downloaded or added by hand |
+
+`selections/` holds the saved pools and selections of the paper's tasks (paper ids and titles; abstracts
+belong to each paper's authors or publisher and are left out). Copy them to `paper/pools/` to run a task
+with the paper's choice of papers instead of selecting again.
 
 At the start of a run, a chosen paper that can be read only as an abstract (a saved choice on a machine
 without its PDF, or a fetch that failed) is dropped and the reserves move up; `--keep-abstract-only` turns
@@ -473,6 +476,7 @@ licenses/          licences and sources of the benchmark files
 | `PAN_SCRATCH` | `$PAN_DATA/scratch` | temp files during a run |
 | `PAN_SHARED_WORKSPACE` | unset | `1`: agents share one working directory (the paper's runs) |
 | `PAN_ADRS_PYTHON` | `$PAN_DATA/envs/adrs/bin/python` | pinned interpreter for `adrs_llm_sql` |
-| `PAN_NO_PAPERS`, `PAN_NO_RELAY`, `PAN_NO_LOCAL_RUN`, `PAN_NO_SHELL` | unset | ablations (section 4) |
+| `PAN_NO_PAPERS`, `PAN_NO_RELAY`, `PAN_NO_PERSIST`, `PAN_UNIFORM`, `PAN_NO_REFILL`, `PAN_NO_LOCAL_RUN`, `PAN_NO_SHELL` | unset | ablations (section 4) |
+| `PAN_BEDROCK_KEYS` | unset | IAM access-key CSV: call the model through Amazon Bedrock |
 | `PAN_PYTHON`, `LOGDIR`, `PAPERS`, `MODEL`, `JUDGE`, `BUDGET` | see `scripts/run_lane.sh` | lane settings |
 | `PAN_CODEEVOLVE_PYTHON`, `PAN_SKYDISCOVER_RUN` | `python3.13`, `skydiscover-run` | baselines (section 7) |

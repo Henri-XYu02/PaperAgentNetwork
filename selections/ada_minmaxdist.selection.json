@@ -1,0 +1,24 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 10:54:06",
+ "choices": [
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited",
+   "reason": "Directly addresses geometric optimization via nonlinear-program formulations and global optimization, which can be adapted to encode pairwise-distance, non-overlap, and containment constraints and then extract a feasible construction.",
+   "lineage": "Standalone global-NLP formulation/solver lineage."
+  },
+  {
+   "paper_id": "1411.7819",
+   "title": "Uniformity of point samples in metric spaces using gap ratio",
+   "reason": "Its covering-radius/packing-radius gap-ratio framework is closely aligned with controlling the ratio of largest to smallest separations. The stated approximation and coreset framework could provide an implementable way to generate and refine uniform planar point samples.",
+   "lineage": "Teramoto-style gap-ratio and metric-uniform-sampling lineage."
+  },
+  {
+   "paper_id": "2502.02530",
+   "title": "Max-Min Diversification with Asymmetric Distances",
+   "reason": "Although formulated for asymmetric finite distances, its concrete max-min diversification algorithm supplies a usable farthest-point-style initialization and local improvement mechanism for spreading points while respecting a bounded domain.",
+   "lineage": "Max-min diversification approximation-algorithm lineage."
+  }
+ ]
+}

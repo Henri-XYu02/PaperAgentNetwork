@@ -1208,8 +1208,7 @@ class TestPerAgentCandidates:
     def test_the_agent_is_told_the_file_is_its_own(self, tmp_path, monkeypatch):
         from pan.orchestration import adapters
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
 
@@ -1237,8 +1236,7 @@ class TestPerAgentCandidates:
         directory on arrival; three papers ended on one score."""
         from pan.orchestration import adapters
 
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         tools_seen = []
@@ -3304,8 +3302,7 @@ class TestAdmissionOnTheMeasuredScore:
         return SimpleNamespace(tools=tools)
 
     def _collect(self, tmp_path, monkeypatch, draws, bar):
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         task = pipeline.TaskSpec(name="t", benchmark="b", description="d",
                                  evaluate_command="python evaluate.py <program.py>",
@@ -3353,8 +3350,7 @@ class TestRelaysDoNotStartTurns:
     """
 
     def test_a_relay_waits_for_the_next_work_turn(self, tmp_path, monkeypatch):
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         sent = []
@@ -3374,8 +3370,7 @@ class TestRelaysDoNotStartTurns:
     def test_a_discussion_turn_cannot_spend_an_evaluation(self, tmp_path, monkeypatch):
         """One `adrs_txn` discussion reply measured 3846.15 — the run's best — and
         nothing collected it; the board ended at 3546.10."""
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         budget = EvaluationBudget(limit=5)
@@ -3451,6 +3446,36 @@ class TestVettedReserve:
             choices, tmp_path)
         assert started[:2] == ["A", "B"] and "R1" not in started[:2]
 
+    def test_the_strict_one_agent_arm_never_refills(self, tmp_path, monkeypatch):
+        import dataclasses
+
+        (tmp_path / "leaderboard.json").write_text(
+            '{"task_id":"t","has_evaluator":true,'
+            '"entries":[{"entry_id":"b","score":0.0}],"failures":[]}')
+        started, refills = [], []
+        monkeypatch.setattr(pipeline, "NO_REFILL", True)
+        monkeypatch.setattr(pipeline, "refill_reserve", lambda *a, **k: refills.append(1) or [])
+        monkeypatch.setattr(pipeline, "llm_start_paper_agent", lambda req: started.append(
+            req.paper_id) or pipeline.AgentHandle(session_id=req.paper_id, paper_id=req.paper_id))
+        report = lambda pid: pipeline.WorkerReport(
+            assigned_paper_id=pid, resolved_paper_id=pid, paper_title="t",
+            identity_confirmed=True, proposal="p", mechanism_argument="m",
+            artifact_path="c.py", measured_score=1.0, run_scores=(1.0,), finding=None)
+        (tmp_path / "c.py").write_text("x = 1")
+        monkeypatch.setattr(pipeline, "llm_wait_for_paper_agent", lambda h: report(h.paper_id))
+        monkeypatch.setattr(pipeline, "llm_queue_relay", lambda h, m: None)
+        monkeypatch.setattr(pipeline, "llm_continue_agent", lambda h, m: None)
+        monkeypatch.setattr(pipeline, "llm_ask_agent", lambda h, m: "ok")
+        monkeypatch.setattr(pipeline, "llm_distil_entry", lambda r: pipeline.EntryNarrative(
+            approach_summary="a", mechanism="m", built_on_prior_art=False))
+        choices = [pipeline.PaperChoice(paper_id="A", title="A", reason="r", lineage="A")]
+        config = dataclasses.replace(pipeline.Config(), first_round_papers=1, max_rounds=12)
+
+        pipeline.execute_rounds(
+            config, dataclasses.replace(minimising_task(), check_artifact=None),
+            choices, tmp_path)
+        assert started == ["A"] and refills == []
+
 
 class TestNewcomerBriefing:
     """An agent joining mid-run starts with what the run has learned."""
@@ -3477,8 +3502,7 @@ class TestNewcomerBriefing:
         assert "B tried X and Y" in brief, "the handover must arrive in the first turn"
 
     def test_a_newcomer_is_not_told_to_try_two_families(self, tmp_path, monkeypatch):
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         sent = []
@@ -3492,8 +3516,7 @@ class TestNewcomerBriefing:
         assert pipeline.BREADTH_INSTRUCTION not in sent[0]
 
     def test_the_start_turn_delivers_it(self, tmp_path, monkeypatch):
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         state = adapters.AdapterState(tmp_path)
         adapters.install(state)
         sent = []
@@ -4101,8 +4124,7 @@ class TestSelectorContext:
 
     def _select(self, tmp_path, monkeypatch):
         from pan.corpus import paper_text
-        monkeypatch.setattr(adapters, "load_api_key", lambda: "k")
-        monkeypatch.setattr(adapters, "OpenAI", lambda **kw: object())
+        monkeypatch.setattr(adapters.agent_mod, "make_client", lambda: object())
         monkeypatch.setattr(paper_text, "CACHE", tmp_path)
         monkeypatch.setattr(paper_text.alphaxiv, "get_paper", lambda pid: type("Card", (), {
             "abstract": "We propose a context-mixing coder with an adaptive order-k model."})())
@@ -4217,3 +4239,69 @@ class TestAbstractOnlyChoicesAreDropped:
             "b", "B", "", (), None, None, full_text=True))
         self._choices(tmp_path, monkeypatch, readable={"a"})
         assert pipeline.abstract_only("b")
+
+
+class TestControllerAblations:
+    """`PAN_UNIFORM` and `PAN_NO_PERSIST`, the two controller ablations."""
+
+    def test_uniform_retasks_the_opening_agents_round_robin(self, tmp_path, monkeypatch):
+        (tmp_path / "leaderboard.json").write_text(json.dumps({
+            "task_id": "t", "has_evaluator": True,
+            "entries": [{"entry_id": "baseline", "score": 0.0}], "failures": []}))
+        (tmp_path / "c.py").write_text("x = 1")
+        budget = EvaluationBudget(limit=9)
+        retasked = []
+
+        def wait(handle):
+            budget.used += 1
+            score = 0.01 * budget.used
+            return pipeline.WorkerReport(
+                assigned_paper_id=handle.paper_id, resolved_paper_id=handle.paper_id,
+                paper_title="t", identity_confirmed=True, proposal="p",
+                mechanism_argument=f"m{budget.used}", artifact_path="c.py",
+                measured_score=score, run_scores=(score,), finding=None)
+
+        monkeypatch.setattr(pipeline, "UNIFORM", True)
+        monkeypatch.setattr(pipeline, "llm_start_paper_agent",
+                            lambda r: pipeline.AgentHandle(session_id=r.paper_id,
+                                                           paper_id=r.paper_id))
+        monkeypatch.setattr(pipeline, "llm_wait_for_paper_agent", wait)
+        monkeypatch.setattr(pipeline, "llm_queue_relay", lambda h, m: None)
+        monkeypatch.setattr(pipeline, "llm_continue_agent",
+                            lambda h, m: retasked.append(h.paper_id))
+        monkeypatch.setattr(pipeline, "llm_distil_entry",
+                            lambda r: pipeline.EntryNarrative(
+                                approach_summary="a", mechanism="m",
+                                built_on_prior_art=False))
+        choices = [pipeline.PaperChoice(paper_id=p, title="t", reason="r", lineage="l")
+                   for p in "ABCD"]                 # D is a reserve, never brought in
+        pipeline.execute_rounds(
+            dataclasses.replace(pipeline.Config(), first_round_papers=3),
+            dataclasses.replace(get_task("ada_heilbronn_tri"), check_artifact=None,
+                                min_runs=1),
+            choices, tmp_path, evaluations=budget)
+        # The loop routes once more after the last harvest; that turn finds no
+        # evaluations left and its report is not counted.
+        assert retasked == list("ABCABCA")
+
+    def test_no_persist_starts_a_fresh_session_with_the_brief(self, tmp_path, monkeypatch):
+        (tmp_path / "leaderboard.json").write_text(json.dumps({
+            "task_id": "t", "has_evaluator": True,
+            "entries": [{"entry_id": "baseline", "score": 0.5}], "failures": []}))
+        state = SimpleNamespace(sessions={"A": SimpleNamespace(usage=adapters.TokenUsage())},
+                                closed_usage=adapters.TokenUsage(), workdir=tmp_path,
+                                assignments={"A": pipeline.AgentRequest(
+                                    task_name="t", task_description="d", workdir=str(tmp_path),
+                                    paper_id="A", paper_title="t", current_bar=0.0,
+                                    min_runs=1)},
+                                turn_limit=0)
+        started = []
+        monkeypatch.setattr(pipeline, "NO_PERSIST", True)
+        adapters.install(state)
+        monkeypatch.setattr(pipeline, "llm_start_paper_agent", started.append)
+        pipeline.llm_queue_relay(pipeline.AgentHandle("A", "A"), "B scored 0.6")
+        pipeline.llm_continue_agent(pipeline.AgentHandle("A", "A"), "BRIEF")
+        assert "A" not in state.sessions
+        [request] = started
+        assert request.current_bar == 0.5
+        assert "BRIEF" in request.briefing and "B scored 0.6" in request.briefing

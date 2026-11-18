@@ -489,6 +489,18 @@ POOL_CACHE = PAPER / "pools"
 # separate what the literature contributes from the rest of the architecture.
 NO_PAPERS = bool(os.environ.get("PAN_NO_PAPERS"))
 
+# Ablations of the controller. No persistence: every work turn after an agent's
+# first starts a fresh session on the same paper, given only the retask brief
+# (its attempt history, the bar, where its best program is saved). Uniform:
+# turns go round-robin over the opening agents, with no retirement, reserve or
+# newcomer — the adaptive allocation removed.
+NO_PERSIST = bool(os.environ.get("PAN_NO_PERSIST"))
+UNIFORM = bool(os.environ.get("PAN_UNIFORM"))
+# Strict one-agent arm: with one opening paper the reserve is empty, so the
+# plateau refill is the only way a second agent joins. It did in 18 of 27
+# "one agent" runs, so that arm measured fewer agents, not one.
+NO_REFILL = bool(os.environ.get("PAN_NO_REFILL"))
+
 # Scholar records for this process, keyed by paper id. A cached pool stores only
 # title and abstract, so an agent reading a paper needs the record that carried
 # its arXiv id and PDF link — without this, a resumed run can retrieve a paper
@@ -2069,7 +2081,7 @@ def execute_rounds(config: Config, task: TaskSpec, choices: Sequence[PaperChoice
 
         # Refill an empty reserve once, before routing can only retask. See
         # `refill_reserve`: AutoLab reserves were empty in 5 of 6 runs.
-        if (task.has_evaluator and not reserve and not refilled
+        if (task.has_evaluator and not reserve and not refilled and not NO_REFILL
                 and reports_since_admission >= config.long_plateau):
             refilled = True
             reserve.extend(refill_reserve(
@@ -2125,6 +2137,11 @@ def execute_rounds(config: Config, task: TaskSpec, choices: Sequence[PaperChoice
                 min_turns=config.retirement_turns, admitted=admitted)
             if task.has_evaluator else "",
         )
+        if UNIFORM and task.has_evaluator:
+            order = list(handles)
+            after = order.index(last_retasked) + 1 if last_retasked in order else 0
+            action = Action("retask", agents=(order[after % len(order)],),
+                            reason="round-robin (PAN_UNIFORM)")
         append_decision(workdir, f"- Round {rounds} decision: **{action.kind}** "
                                  f"{list(action.agents)} — {action.reason}")
 

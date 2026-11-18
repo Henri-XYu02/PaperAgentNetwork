@@ -1,0 +1,30 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 10:41:24",
+ "choices": [
+  {
+   "paper_id": "2605.04850",
+   "title": "Out-of-the-Box Global Optimization for Packing Problems",
+   "reason": "Directly addresses packing circles in squares and provides an implementable nonlinear optimization formulation for containment, pairwise non-overlap, and objective optimization. Its modeling choices could be translated into a deterministic local/global search construction for the 26-circle instance.",
+   "lineage": "Global nonlinear optimization/model-and-solve packing lineage."
+  },
+  {
+   "paper_id": "2602.02570",
+   "title": "An Improved Quasi-Physical Dynamic Algorithm for Efficient Circular Coverage",
+   "reason": "Provides a concrete heuristic mechanism applicable to circle placement: structure-preserving initialization, virtual repulsive/boundary forces, friction-like movement, and iterative radius expansion with boundary recovery. These components can be implemented directly and adapted from coverage to maximizing the sum of radii.",
+   "lineage": "Quasi-physical force-directed packing/coverage heuristic lineage."
+  },
+  {
+   "paper_id": "1802.07519",
+   "title": "Packing unequal rectangles and squares in a fixed size circular container",
+   "reason": "Although its objects and container differ, it offers an implementable mixed-integer nonlinear packing formulation plus a formulation-space search heuristic for unequal object sizes. The explicit treatment of pairwise placement and search over formulations can be adapted to unequal circles in a square.",
+   "lineage": "MINLP formulation-space search heuristic lineage."
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited",
+   "reason": "Directly addresses circle-packing-style nonlinear optimization and reports that generic global NLP solvers can reproduce or improve strong constructions. Its formulation-and-global-solve approach could plausibly search jointly over circle centers and radii, making it the only candidate with a clear route to a better feasible solution.",
+   "lineage": "Global nonlinear optimization for geometric packing"
+  }
+ ]
+}

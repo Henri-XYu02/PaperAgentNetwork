@@ -1,0 +1,515 @@
+{
+ "task": "autolab_levenshtein",
+ "resolved_at": "2026-09-06T06:46:37",
+ "topics": [
+  "inference-optimization",
+  "cs.DS",
+  "cs.CL",
+  "cs.DC",
+  "cs.PL",
+  "q-bio.GN",
+  "math.CO"
+ ],
+ "found": {
+  "topics_used": [
+   "inference-optimization",
+   "cs.DS",
+   "cs.CL",
+   "cs.DC",
+   "cs.PL",
+   "q-bio.GN",
+   "math.CO"
+  ],
+  "pool_size": 135,
+  "keyword_query": "levenshtein edit distance long strings holds dynamic programming",
+  "keyword_matches": [
+   {
+    "paper_id": "2608.19149",
+    "title": "Simple Low-Overhead Communication-Efficient String ... - arXiv"
+   },
+   {
+    "paper_id": "2203.06138",
+    "title": "A New String Edit Distance and Applications - arXiv"
+   },
+   {
+    "paper_id": "2007.03040",
+    "title": "Near-Linear Time Edit Distance for Indel Channels - arXiv"
+   },
+   {
+    "paper_id": "1502.01063",
+    "title": "Quadratic Conditional Lower Bounds for String Problems and ... - arXiv"
+   },
+   {
+    "paper_id": "2209.03198",
+    "title": "When Are Names Similar Or the Same? Introducing the Code ... - arXiv"
+   },
+   {
+    "paper_id": "2208.09985",
+    "title": "Scrooge: A Fast and Memory-Frugal Genomic Sequence Aligner for ..."
+   },
+   {
+    "paper_id": "1910.00901",
+    "title": "Sublinear Algorithms for Gap Edit Distance - arXiv"
+   },
+   {
+    "paper_id": "2511.09842",
+    "title": "Hardness of Dynamic Tree Edit Distance and Friends - arXiv"
+   },
+   {
+    "paper_id": "1904.12562",
+    "title": "Soft edit distance for differentiable comparison of symbolic sequences"
+   },
+   {
+    "paper_id": "2603.21836",
+    "title": "Instruction Set and Language for Symbolic Regression - arXiv"
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2608.28849",
+    "title": "Confounder-Aware Feature Correction for Single-Cell Batch Integration",
+    "score": 0.292,
+    "shared_topics": [
+     "q-bio.GN"
+    ],
+    "matched_terms": [
+     "across",
+     "all",
+     "batch",
+     "benchmark",
+     "better",
+     "domain",
+     "first",
+     "into",
+     "matches",
+     "must",
+     "one",
+     "other",
+     "reference",
+     "score",
+     "scoring",
+     "single",
+     "technical",
+     "values",
+     "where",
+     "which"
+    ],
+    "found_via": "q-bio.GN",
+    "published": "2026-08-28T20:41:24.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.03063",
+    "title": "Fully Fluctuating Sleepy Consensus from Minimal Assumptions",
+    "score": 0.285,
+    "shared_topics": [
+     "cs.DC"
+    ],
+    "matched_terms": [
+     "cannot",
+     "compute",
+     "function",
+     "have",
+     "how",
+     "must",
+     "not",
+     "only",
+     "other",
+     "over",
+     "path",
+     "public",
+     "random",
+     "time",
+     "where",
+     "which",
+     "work"
+    ],
+    "found_via": "cs.DC",
+    "published": "2026-09-02T18:36:19.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2609.03959",
+    "title": "The combinatorial Hopf algebra of signed graphs",
+    "score": 0.265,
+    "shared_topics": [
+     "math.CO"
+    ],
+    "matched_terms": [
+     "already",
+     "both",
+     "find",
+     "into",
+     "literature",
+     "results",
+     "work"
+    ],
+    "found_via": "math.CO",
+    "published": "2026-09-03T14:56:43.000Z",
+    "votes": 2
+   },
+   {
+    "paper_id": "2609.02737",
+    "title": "Language Models Can Control Their Own Attention",
+    "score": 0.189,
+    "shared_topics": [
+     "cs.CL",
+     "inference-optimization"
+    ],
+    "matched_terms": [
+     "across",
+     "already",
+     "calls",
+     "during",
+     "find",
+     "into",
+     "local",
+     "long",
+     "must",
+     "only",
+     "output",
+     "own",
+     "per",
+     "read",
+     "scores",
+     "scoring",
+     "specific",
+     "thought",
+     "three",
+     "where",
+     "which",
+     "work"
+    ],
+    "found_via": "inference-optimization",
+    "published": "2026-09-02T15:43:38.000Z",
+    "votes": 54
+   },
+   {
+    "paper_id": "2609.02005",
+    "title": "Unifying Function- and Argument-First Bidirectional Type Systems",
+    "score": 0.281,
+    "shared_topics": [
+     "cs.PL"
+    ],
+    "matched_terms": [
+     "argument",
+     "between",
+     "first",
+     "function",
+     "higher",
+     "how",
+     "into",
+     "not",
+     "one",
+     "only",
+     "other",
+     "select",
+     "single",
+     "two",
+     "which"
+    ],
+    "found_via": "cs.PL",
+    "published": "2026-09-02T02:30:20.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02702",
+    "title": "Trace as State: Reasoning Traces as Conditional States for Long-Context Transformers",
+    "score": 0.275,
+    "shared_topics": [
+     "cs.CL"
+    ],
+    "matched_terms": [
+     "across",
+     "first",
+     "fresh",
+     "long",
+     "may",
+     "metric",
+     "only",
+     "results",
+     "same",
+     "task",
+     "three",
+     "uses"
+    ],
+    "found_via": "cs.CL",
+    "published": "2026-09-02T15:06:46.000Z",
+    "votes": 48
+   },
+   {
+    "paper_id": "2609.03285",
+    "title": "Assortment and Procurement Design in Dual-Mode Content Platforms",
+    "score": 0.271,
+    "shared_topics": [
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "across",
+     "between",
+     "both",
+     "fixed",
+     "into",
+     "select",
+     "single",
+     "specific",
+     "then",
+     "two"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-03T02:28:22.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02783",
+    "title": "EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction",
+    "score": 0.176,
+    "shared_topics": [
+     "cs.CL",
+     "inference-optimization"
+    ],
+    "matched_terms": [
+     "across",
+     "benchmark",
+     "input",
+     "number",
+     "one",
+     "only",
+     "output",
+     "over",
+     "per",
+     "reference",
+     "run",
+     "single",
+     "task",
+     "three",
+     "two",
+     "work"
+    ],
+    "found_via": "inference-optimization",
+    "published": "2026-09-02T16:15:18.000Z",
+    "votes": 14
+   },
+   {
+    "paper_id": "2609.01338",
+    "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+    "score": 0.16,
+    "shared_topics": [
+     "cs.DC",
+     "inference-optimization"
+    ],
+    "matched_terms": [
+     "between",
+     "dynamic",
+     "first",
+     "into",
+     "must",
+     "time",
+     "times",
+     "where"
+    ],
+    "found_via": "cs.DC",
+    "published": "2026-09-01T14:49:20.000Z",
+    "votes": 8
+   },
+   {
+    "paper_id": "2002.08155",
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+    "score": 0.174,
+    "shared_topics": [
+     "cs.CL",
+     "cs.PL"
+    ],
+    "matched_terms": [
+     "better",
+     "both",
+     "evaluate",
+     "fixed",
+     "function",
+     "input",
+     "pairs",
+     "programming",
+     "results",
+     "search",
+     "task",
+     "two",
+     "what",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.PL",
+    "published": "2020-09-18T15:38:12.000Z",
+    "votes": 95
+   },
+   {
+    "paper_id": "2503.11575",
+    "title": "Finding a Fair Scoring Function for Top-$k$ Selection: From Hardness to Practice",
+    "score": 0.202,
+    "shared_topics": [
+     "cs.DC",
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "attribute",
+     "function",
+     "here",
+     "higher",
+     "into",
+     "must",
+     "not",
+     "possible",
+     "results",
+     "score",
+     "scoring",
+     "task",
+     "then",
+     "two",
+     "values",
+     "where",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-03-30T16:05:34.000Z",
+    "votes": 148
+   },
+   {
+    "paper_id": "2609.02851",
+    "title": "Almost Linear 3-Spanners of Temporal Cliques",
+    "score": 0.233,
+    "shared_topics": [
+     "cs.DS",
+     "math.CO"
+    ],
+    "matched_terms": [
+     "all",
+     "already",
+     "between",
+     "both",
+     "distance",
+     "dynamic",
+     "holds",
+     "lower",
+     "may",
+     "minimum",
+     "not",
+     "only",
+     "pairs",
+     "results",
+     "time",
+     "which"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-02T17:36:43.000Z",
+    "votes": 0
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2007.03040",
+   "title": "Near-Linear Time Edit Distance for Indel Channels - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1502.01063",
+   "title": "Quadratic Conditional Lower Bounds for String Problems and ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2603.21836",
+   "title": "Instruction Set and Language for Symbolic Regression - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2608.19149",
+   "title": "Simple Low-Overhead Communication-Efficient String ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2203.06138",
+   "title": "A New String Edit Distance and Applications - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2208.09985",
+   "title": "Scrooge: A Fast and Memory-Frugal Genomic Sequence Aligner for ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1910.00901",
+   "title": "Sublinear Algorithms for Gap Edit Distance - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2511.09842",
+   "title": "Hardness of Dynamic Tree Edit Distance and Friends - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1904.12562",
+   "title": "Soft edit distance for differentiable comparison of symbolic sequences",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2209.03198",
+   "title": "When Are Names Similar Or the Same? Introducing the Code ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2608.28849",
+   "title": "Confounder-Aware Feature Correction for Single-Cell Batch Integration",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.03063",
+   "title": "Fully Fluctuating Sleepy Consensus from Minimal Assumptions",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02005",
+   "title": "Unifying Function- and Argument-First Bidirectional Type Systems",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02702",
+   "title": "Trace as State: Reasoning Traces as Conditional States for Long-Context Transformers",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.03959",
+   "title": "The combinatorial Hopf algebra of signed graphs",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02737",
+   "title": "Language Models Can Control Their Own Attention",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.03285",
+   "title": "Assortment and Procurement Design in Dual-Mode Content Platforms",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02783",
+   "title": "EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.01338",
+   "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2002.08155",
+   "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02851",
+   "title": "Almost Linear 3-Spanners of Temporal Cliques",
+   "source": "shortlist"
+  }
+ ]
+}

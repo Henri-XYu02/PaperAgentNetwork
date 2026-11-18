@@ -1,0 +1,42 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:21:22",
+ "choices": [
+  {
+   "paper_id": "openalex:W2065317549",
+   "title": "An architecture for wide-area multicast routing",
+   "reason": "Directly addresses sparse wide-area multicast and provides a concrete distribution-tree architecture with configurable behavior, receiver membership, and adaptation to heterogeneous network conditions. Its tree construction and state-management ideas can inform relay-tree and Steiner-like broadcast routing.",
+   "lineage": "Wide-area multicast tree construction"
+  },
+  {
+   "paper_id": "2609.03590",
+   "title": "From Prior-Guided Heuristics to Deployable Agents: Accelerating Demonstration-Driven Reinforcement Learning for Deadline-Constrained Network Control",
+   "reason": "Although focused on deadline-aware control, its Effective Congestion metric and Uniform Path Grouping heuristic are concrete routing mechanisms for heterogeneous networks. They can be adapted to score expensive or congested egress edges and distribute traffic across shared relay paths.",
+   "lineage": "Congestion-aware routing and path-grouping heuristics"
+  },
+  {
+   "paper_id": "openalex:W3036601975",
+   "title": "In-Kernel Aggregation and Broadcast Acceleration for Distributed Communication",
+   "reason": "Provides implementable broadcast mechanisms, including stateless group acknowledgments and constrained-environment forwarding designs. These ideas are relevant to reliable relay dissemination and to reducing control overhead when executing a broadcast topology.",
+   "lineage": "In-kernel broadcast protocol acceleration"
+  },
+  {
+   "paper_id": "2504.02676",
+   "title": "Snow: Self-organizing Broadcast Protocol for Cloud",
+   "reason": "Directly addresses cloud broadcast and provides a concrete dynamic multi-way tree construction. Its balancing objective is not the same as minimum heterogeneous egress cost, but its parent/forwarder organization could plausibly be adapted into a cost-aware relay-tree heuristic.",
+   "lineage": "Independent broadcast-tree construction lineage."
+  },
+  {
+   "paper_id": "2605.22491",
+   "title": "Relay-Based Synchronization of Replicated Data Types in Opportunistic Networks",
+   "reason": "Presents concrete relay-based dissemination protocols. Although designed for opportunistic wireless contacts rather than cloud pricing, its relay selection and synchronization structure could plausibly inform shared-hop relay construction for multi-destination broadcast.",
+   "lineage": "Independent relay-assisted dissemination lineage."
+  },
+  {
+   "paper_id": "2602.11456",
+   "title": "Overcoming the Bandwidth Barrier with Lossless Sparse Deltas",
+   "reason": "Includes concrete bandwidth-aware scheduling and multi-region synchronization mechanisms over heterogeneous cloud links. The sparse-delta component is not directly applicable to full dataset broadcast, but the transfer scheduling and cross-region coordination could be adapted to choose efficient relay paths.",
+   "lineage": "Independent heterogeneous-cloud synchronization and scheduling lineage."
+  }
+ ]
+}

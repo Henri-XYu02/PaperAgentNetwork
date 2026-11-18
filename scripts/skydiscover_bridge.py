@@ -96,13 +96,80 @@ def evaluate(program_path):
 '''
 
 
-def slug(algo: str, task_name: str, replicate: int) -> str:
-    return f"{algo}_{task_name}__r{replicate}"
+# Bedrock names the model `us.openai.gpt-5.6-luna`, which OpenEvolve does not
+# recognise as a reasoning model, so it sends `max_tokens` and the call is refused.
+# Sent instead: exactly what OpenEvolve sends for a `gpt-5` name, as in the
+# OpenAI-served runs. Loaded through PYTHONPATH because workers are spawned.
+REASONING_PARAMS = '''try:
+    from openevolve.llm import openai as _oe
+except ImportError:
+    _oe = None
+if _oe is not None:
+    _call = _oe.OpenAILLM._call_api
+
+    async def _call_api(self, params):
+        if "max_tokens" in params:
+            params = {k: v for k, v in params.items() if k not in ("temperature", "top_p")}
+            params["max_completion_tokens"] = params.pop("max_tokens")
+        return await _call(self, params)
+
+    # OpenEvolve keeps no token counts, and Bedrock's usage is visible only
+    # inside Amazon: record each call's usage so a run's cost can be reported.
+    import json as _json, os as _os
+
+    def _logged(self):
+        client = self.client
+        if getattr(client.chat.completions, "_pan_logged", False):
+            return
+        create = client.chat.completions.create
+
+        def create_and_log(**kw):
+            response = create(**kw)
+            u = response.usage
+            cached = getattr(getattr(u, "prompt_tokens_details", None), "cached_tokens", 0) or 0
+            with open(_os.environ["PAN_TOKEN_LOG"], "a") as f:
+                f.write(_json.dumps({"in": u.prompt_tokens, "cached": cached,
+                                     "out": u.completion_tokens}) + "\\n")
+            return response
+
+        client.chat.completions.create = create_and_log
+        client.chat.completions._pan_logged = True
+
+    _init = _oe.OpenAILLM.__init__
+
+    def __init__(self, *a, **kw):
+        _init(self, *a, **kw)
+        if self.client is not None and _os.environ.get("PAN_TOKEN_LOG"):
+            _logged(self)
+
+    _oe.OpenAILLM.__init__ = __init__
+
+    _oe.OpenAILLM._call_api = _call_api
+'''
 
 
-def build(algo: str, task_name: str, cap: int, model: str, replicate: int) -> tuple[list[str], pathlib.Path]:
+def slug(algo: str, task_name: str, replicate: int, papers: int = 0) -> str:
+    return f"{algo}{'-papers' if papers else ''}_{task_name}__r{replicate}"
+
+
+def paper_context(task_name: str, papers: int) -> str:
+    """The method indexes of the task's first `papers` selected papers.
+
+    The same papers PAN's opening agents get, rendered as the index an agent reads
+    first. It answers "is PAN more than an evolution framework with the papers in
+    its prompt?", so nothing else about the framework changes.
+    """
+    from pan import PAPER
+    from pan.corpus import paper_text
+
+    chosen = json.loads((PAPER / "pools" / f"{task_name}.selection.json").read_text())["choices"]
+    return "\n\n".join(paper_text.read(c["paper_id"]) for c in chosen[:papers])
+
+
+def build(algo: str, task_name: str, cap: int, model: str, replicate: int,
+          papers: int = 0) -> tuple[list[str], pathlib.Path]:
     task = get_task(task_name)
-    name = slug(algo, task_name, replicate)
+    name = slug(algo, task_name, replicate, papers)
     task_dir, inpt, out = ROOT / "tasks" / name, ROOT / "input" / name, ROOT / "runs" / name
     for path in (task_dir, inpt, out):
         if path.exists():
@@ -143,7 +210,10 @@ def build(algo: str, task_name: str, cap: int, model: str, replicate: int) -> tu
         "llm": {"models": [{"name": model, "weight": 1.0}],
                 "api_base": "https://api.openai.com/v1"},
         "search": {"type": ALGOS[algo]},
-        "prompt": {"system_message": task.description[:6000]},
+        "prompt": {"system_message": task.description[:6000] + (
+            "\n\n## Research papers\nMethods from papers selected for this task. Draw "
+            "on them where they help.\n\n" + paper_context(task_name, papers)
+            if papers else "")},
         "evaluator": {"timeout": 3600, "cascade_evaluation": False},
     }
     import yaml
@@ -171,16 +241,29 @@ def main() -> None:
     parser.add_argument("--max-evaluations", type=int, required=True)
     parser.add_argument("--model", default="gpt-5.6-luna")
     parser.add_argument("--replicate", type=int, default=1)
+    parser.add_argument("--papers", type=int, default=0,
+                        help="put this many of the task's selected papers in the prompt")
     parser.add_argument("--build-only", action="store_true")
     args = parser.parse_args()
 
-    command, log_path = build(args.algo, args.task, args.max_evaluations, args.model, args.replicate)
+    command, log_path = build(args.algo, args.task, args.max_evaluations, args.model,
+                              args.replicate, args.papers)
     print("built:", " ".join(command))
     if args.build_only:
         return
-    key = (REPO / "api_key" / ".api-key.txt").read_text().strip()
-    process = subprocess.Popen(command, cwd=str(log_path.parent),
-                               env={**__import__("os").environ, "OPENAI_API_KEY": key})
+    if os.environ.get("PAN_BEDROCK_KEYS"):
+        from pan.orchestration.agent import bedrock_base_url, bedrock_token
+
+        # OpenEvolve reads OPENAI_BASE_URL ahead of the config's api_base.
+        api = {"OPENAI_API_KEY": bedrock_token(os.environ["PAN_BEDROCK_KEYS"]),
+               "OPENAI_BASE_URL": bedrock_base_url(),
+               "PYTHONPATH": str(log_path.parent / "bedrock_patch"),
+               "PAN_TOKEN_LOG": str(log_path.with_suffix(".tokens.jsonl"))}
+        (log_path.parent / "bedrock_patch").mkdir(exist_ok=True)
+        (log_path.parent / "bedrock_patch" / "sitecustomize.py").write_text(REASONING_PARAMS)
+    else:
+        api = {"OPENAI_API_KEY": (REPO / "api_key" / ".api-key.txt").read_text().strip()}
+    process = subprocess.Popen(command, cwd=str(log_path.parent), env={**os.environ, **api})
     # Stop once the cap is spent. The framework runs `2 * cap` iterations for
     # headroom, and every iteration past the cap still pays for an LLM call whose
     # candidate only scores the floor — the OpenEvolve smoke run spent 3 of 6.

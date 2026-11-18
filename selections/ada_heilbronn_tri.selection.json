@@ -1,0 +1,32 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 10:58:28",
+ "edited_at": "2026-09-18 11:27:20",
+ "edit": "manual: agents restored to the selector's earlier choice (unit triangle, unit square, farthest-point); the rerun had made FlowBoost, a search framework, an agent. Reserve: global NLP (2601.05943), since the pool's other Heilbronn papers prove bounds only.",
+ "choices": [
+  {
+   "paper_id": "2607.15021",
+   "title": "Heilbronn's Problem in the Unit Triangle: Certified Optimal Configurations for up to n<=8",
+   "reason": "Boundary-structure reduction and affine-symmetry labelling for Heilbronn configurations in a triangle, solved as a MIQCP; the reduction fixes four boundary points for any n>=5.",
+   "lineage": "heilbronn-triangle-miqcp"
+  },
+  {
+   "paper_id": "2603.11107",
+   "title": "From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization",
+   "reason": "Optimize-then-refine: MINLP with symmetry breaking and determinant constraints, then exact refinement of the configuration.",
+   "lineage": "heilbronn-square-minlp"
+  },
+  {
+   "paper_id": "openalex:W2094810132",
+   "title": "Farthest-point optimized point sets with maximized minimum distance",
+   "reason": "Iterative farthest-point relocation that spreads points apart; a different mechanism from the MINLP routes, usable as an initializer or local search.",
+   "lineage": "farthest-point-relaxation"
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited",
+   "reason": "Spatial branch-and-bound global NLP for small point-configuration problems (min-max distance ratio, packings); formulation techniques transfer to maximin triangle area.",
+   "lineage": "global-nlp-branch-and-bound"
+  }
+ ]
+}

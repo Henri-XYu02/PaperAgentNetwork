@@ -1,0 +1,31 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:31:28",
+ "edit": "manual: the selector's picks beyond the benchmark's source were a JSON format (JTON), a prefix-cache eviction study (eviction is fixed in this task) and a duplicate of the source paper under its OpenAlex id. Replaced by papers on reordering data for shared prefixes, added to the pool by arXiv id: 0909.1346, 2412.03594, and 2312.07104 as reserve.",
+ "choices": [
+  {
+   "paper_id": "2403.05821",
+   "title": "Optimizing LLM Queries in Relational Workloads",
+   "reason": "The benchmark's source: reorders rows and fields (greedy group recursion) so serialised rows share leading values, maximising prefix-cache hits.",
+   "lineage": "ggr-field-reordering"
+  },
+  {
+   "paper_id": "0909.1346",
+   "title": "Reordering Columns for Smaller Indexes",
+   "reason": "Column-permutation heuristics for lexicographically sorted tables (ordering columns by cardinality) that lengthen shared prefixes and runs, the same structure as the task's objective.",
+   "lineage": "column-order-heuristics"
+  },
+  {
+   "paper_id": "2412.03594",
+   "title": "BatchLLM: Optimizing Large Batched LLM Inference with Global Prefix Sharing and Throughput-oriented Token Batching",
+   "reason": "Identifies prefixes shared across a whole batch and reorders requests to maximise their reuse, a different mechanism from reordering fields.",
+   "lineage": "global-prefix-sharing"
+  },
+  {
+   "paper_id": "2312.07104",
+   "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+   "reason": "RadixAttention keeps prefixes in a radix tree and schedules requests in prefix order; a prefix-tree view of the ordering problem.",
+   "lineage": "radix-prefix-scheduling"
+  }
+ ]
+}

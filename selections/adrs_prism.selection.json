@@ -1,0 +1,42 @@
+{
+ "papers": 3,
+ "selected_at": "2026-09-18 11:00:51",
+ "choices": [
+  {
+   "paper_id": "2505.04021",
+   "title": "Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning",
+   "reason": "Directly addresses multi-LLM GPU memory pressure under bursty and shifting demand. Its ballooning mechanism and shared KV-memory reclamation could be adapted to estimate elastic per-model KV reservations and place models so that peak aggregate pressure is balanced across GPUs.",
+   "lineage": "Dynamic multi-LLM KV-memory sharing and reclamation"
+  },
+  {
+   "paper_id": "2608.07971",
+   "title": "Elastic Configuration and Interference-Aware Orchestration for GPU Clusters",
+   "reason": "Provides concrete allocation mechanisms\u2014feasible resource configurations, elastic shadow prices, and interference-aware placement\u2014that can be adapted to assign models to GPUs while penalizing worst-case memory pressure and accounting for co-location effects.",
+   "lineage": "Shadow-price resource allocation and interference-aware orchestration"
+  },
+  {
+   "paper_id": "2609.04774",
+   "title": "Adaptive Context Parallelism for Production LLM Serving",
+   "reason": "Its explicit placement cost combines cache-aware cost, queuing delay, and GPU-time cost, while its split/merge policy adapts worker composition to demand. These are implementable heuristics for balancing model/KV pressure across a fixed GPU cluster under changing loads.",
+   "lineage": "Cache-aware serving placement and adaptive worker composition"
+  },
+  {
+   "paper_id": "2606.24506",
+   "title": "Efficient Multi-LLM Serving for Cold MoE Models through KV-Cache ...",
+   "reason": "CrossPool is directly relevant: it separates model weights from a dynamically shared KV-cache pool and includes a KV-cache planner/virtualizer. Its aggregate-demand provisioning and dynamic pooling ideas could be adapted to assign models to GPUs based on worst-case or correlated KV demand, reducing peak per-GPU pressure.",
+   "lineage": "CrossPool"
+  },
+  {
+   "paper_id": "openalex:W4324297016",
+   "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+   "reason": "FlexGen provides a concrete linear-programming formulation for deciding where tensors and caches should reside under GPU/CPU memory constraints. The same optimization perspective could be adapted into a model-to-GPU placement solver that balances weights and projected KV-cache demand across fixed-capacity GPUs.",
+   "lineage": "FlexGen"
+  },
+  {
+   "paper_id": "openalex:W4387321091",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "reason": "PagedAttention offers a concrete page-based KV-cache allocation mechanism with low fragmentation and sharing. Incorporating page accounting into placement could make pressure estimates more realistic and allow capacity to be pooled or allocated flexibly across models, improving headroom under varying loads.",
+   "lineage": "PagedAttention"
+  }
+ ]
+}

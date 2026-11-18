@@ -1,0 +1,408 @@
+{
+ "task": "ada_heilbronn_convex",
+ "resolved_at": "2026-09-04T03:23:22",
+ "topics": [
+  "optimization-methods",
+  "cs.DM",
+  "math.MG",
+  "cs.DS",
+  "math.CO",
+  "cs.CG"
+ ],
+ "found": {
+  "topics_used": [
+   "optimization-methods",
+   "cs.DM",
+   "math.MG",
+   "cs.DS",
+   "math.CO",
+   "cs.CG"
+  ],
+  "pool_size": 113,
+  "keyword_query": "place convex region smallest triangle formed three heilbronn",
+  "keyword_matches": [
+   {
+    "paper_id": "2607.15021",
+    "title": "Heilbronn's Problem in the Unit Triangle: Certified Optimal ... - arXiv"
+   },
+   {
+    "paper_id": "2405.12945",
+    "title": "Improved upper bounds for the Heilbronn's Problem for $k - arXiv"
+   },
+   {
+    "paper_id": "2511.17592",
+    "title": "GigaEvo: An Open Source Optimization Framework Powered ... - arXiv"
+   },
+   {
+    "paper_id": "2603.11107",
+    "title": "Heilbronn's Triangle Problem on the Unit Square Using Mixed ..."
+   },
+   {
+    "paper_id": "2305.18253",
+    "title": "A new upper bound for the Heilbronn triangle problem - arXiv"
+   },
+   {
+    "paper_id": "2511.02864",
+    "title": "Mathematical exploration and discovery at scale - arXiv"
+   },
+   {
+    "paper_id": "2602.23413",
+    "title": "EvoX: Meta-Evolution for Automated Discovery - arXiv"
+   },
+   {
+    "paper_id": "2006.05269",
+    "title": "An improved lower bound of Heilbronn's triangle problem - arXiv"
+   },
+   {
+    "paper_id": "2605.28814",
+    "title": "Self-Improving Language Models with Bidirectional Evolutionary ..."
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2609.01412",
+    "title": "Flip-graph non-convexity for once-punctured polygons",
+    "score": 0.364,
+    "shared_topics": [
+     "math.CO",
+     "math.MG"
+    ],
+    "matched_terms": [
+     "any",
+     "contains",
+     "convex",
+     "into",
+     "not",
+     "one",
+     "place",
+     "points"
+    ],
+    "found_via": "math.MG",
+    "published": "2026-09-01T15:30:43.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2503.21409",
+    "title": "Efficient Algorithms for Minimizing the Kirchhoff Index via Adding Edges",
+    "score": 0.277,
+    "shared_topics": [
+     "cs.DM"
+    ],
+    "matched_terms": [
+     "between",
+     "convex",
+     "evaluate",
+     "first",
+     "large",
+     "real",
+     "where"
+    ],
+    "found_via": "cs.DM",
+    "published": "2025-03-27T11:52:24.000Z",
+    "votes": 43
+   },
+   {
+    "paper_id": "2503.06917",
+    "title": "Sample-Efficient Optimization over Generative Priors via Coarse Learnability",
+    "score": 0.193,
+    "shared_topics": [
+     "cs.DS",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "convex",
+     "must",
+     "one",
+     "only",
+     "satisfy",
+     "where",
+     "while"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-05-05T13:20:09.000Z",
+    "votes": 155
+   },
+   {
+    "paper_id": "2609.01682",
+    "title": "Albertson's Conjecture Holds for r at Most 26",
+    "score": 0.319,
+    "shared_topics": [
+     "cs.CG",
+     "cs.DM",
+     "math.CO"
+    ],
+    "matched_terms": [
+     "all",
+     "not",
+     "only",
+     "published",
+     "three"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T13:05:28.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2509.18383",
+    "title": "G\u00f6del Test: Can Large Language Models Solve Easy Conjectures?",
+    "score": 0.197,
+    "shared_topics": [
+     "cs.DM",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "gpt",
+     "large",
+     "one",
+     "own",
+     "papers",
+     "same",
+     "three",
+     "while"
+    ],
+    "found_via": "cs.DM",
+    "published": "2025-09-22T20:11:40.000Z",
+    "votes": 44
+   },
+   {
+    "paper_id": "2609.01528",
+    "title": "Sierpi\u0144ski--Knopp Wasserstein Distance for Persistence Diagrams and Applications to 2-Wasserstein Approximation",
+    "score": 0.205,
+    "shared_topics": [
+     "cs.CG",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "between",
+     "directly",
+     "into",
+     "one",
+     "per",
+     "points",
+     "positive",
+     "triangle",
+     "while"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T16:57:04.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.03685",
+    "title": "A PTAS for Non-Adaptive Stochastic Top-$k$ Sum under General Combinatorial Constraints",
+    "score": 0.201,
+    "shared_topics": [
+     "cs.DS"
+    ],
+    "matched_terms": [
+     "deterministic",
+     "not",
+     "objective",
+     "one",
+     "packing",
+     "query",
+     "same",
+     "search",
+     "three"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-03T11:21:38.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.03304",
+    "title": "AnyGS2Mesh: Feed-Forward Mesh Reconstruction from 3D Gaussian Splatting with Arbitrary-Resolution Views",
+    "score": 0.273,
+    "shared_topics": [
+     "cs.CG"
+    ],
+    "matched_terms": [
+     "deterministic",
+     "directly",
+     "first",
+     "real",
+     "three",
+     "while"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-03T02:53:45.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2608.30538",
+    "title": "Curves of constant width and Lebesgue's covering problem",
+    "score": 0.288,
+    "shared_topics": [
+     "cs.CG",
+     "math.MG"
+    ],
+    "matched_terms": [
+     "area",
+     "contains",
+     "convex",
+     "not",
+     "one",
+     "published",
+     "same",
+     "search",
+     "three",
+     "triangle"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T10:20:43.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02783",
+    "title": "EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction",
+    "score": 0.121,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "before",
+     "benchmark",
+     "evaluation",
+     "one",
+     "only",
+     "per",
+     "points",
+     "task",
+     "three",
+     "while"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-02T16:15:18.000Z",
+    "votes": 8
+   },
+   {
+    "paper_id": "2609.02504",
+    "title": "SR-Edit: Region-Aware Image Editing via Self-Refinement",
+    "score": 0.11,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "all",
+     "edit",
+     "first",
+     "only",
+     "own",
+     "region",
+     "while"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-02T12:08:23.000Z",
+    "votes": 1
+   },
+   {
+    "paper_id": "2609.04079",
+    "title": "Diffuse Gaussian Truncation For Deterministic Approximate Counting",
+    "score": 0.227,
+    "shared_topics": [
+     "cs.DS",
+     "math.CO"
+    ],
+    "matched_terms": [
+     "deterministic",
+     "first",
+     "function",
+     "large",
+     "real",
+     "recombined",
+     "three"
+    ],
+    "found_via": "cs.DS",
+    "published": "2026-09-03T16:47:58.000Z",
+    "votes": 0
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2602.23413",
+   "title": "EvoX: Meta-Evolution for Automated Discovery - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2405.12945",
+   "title": "Improved upper bounds for the Heilbronn's Problem for $k - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2511.17592",
+   "title": "GigaEvo: An Open Source Optimization Framework Powered ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2607.15021",
+   "title": "Heilbronn's Problem in the Unit Triangle: Certified Optimal ... - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2603.11107",
+   "title": "Heilbronn's Triangle Problem on the Unit Square Using Mixed ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2305.18253",
+   "title": "A new upper bound for the Heilbronn triangle problem - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2605.28814",
+   "title": "Self-Improving Language Models with Bidirectional Evolutionary ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2006.05269",
+   "title": "An improved lower bound of Heilbronn's triangle problem - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2608.30538",
+   "title": "Curves of constant width and Lebesgue's covering problem",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.02504",
+   "title": "SR-Edit: Region-Aware Image Editing via Self-Refinement",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2094810132",
+   "title": "Farthest-point optimized point sets with maximized minimum distance",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2094810132": {
+   "paper_id": "openalex:W2094810132",
+   "title": "Farthest-point optimized point sets with maximized minimum distance",
+   "topics": [
+    "Point (geometry)",
+    "Algorithm",
+    "Rendering (computer graphics)",
+    "Mathematics",
+    "Sampling (signal processing)",
+    "Iterative closest point"
+   ],
+   "published": "2011",
+   "votes": 98,
+   "venue": "",
+   "pdf_urls": [
+    "https://kops.uni-konstanz.de/server/api/core/bitstreams/512e8105-ee97-4f61-825d-6a2c752ae9ec/content"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1145/2018323.2018345",
+   "full_text": true
+  }
+ }
+}

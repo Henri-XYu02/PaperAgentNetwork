@@ -1,0 +1,585 @@
+{
+ "task": "ada_minmaxdist",
+ "resolved_at": "2026-09-13T21:18:42",
+ "topics": [
+  "cs.CG",
+  "optimization-methods",
+  "evolutionary-algorithms",
+  "math.MG",
+  "math.CO",
+  "math.OC"
+ ],
+ "found": {
+  "topics_used": [
+   "cs.CG",
+   "optimization-methods",
+   "evolutionary-algorithms",
+   "math.MG",
+   "math.CO",
+   "math.OC"
+  ],
+  "pool_size": 117,
+  "keyword_query": "place plane minimising ratio maximum minimum pairwise distance",
+  "keyword_matches": [
+   {
+    "paper_id": "2601.05943",
+    "title": "Global Optimization for Combinatorial Geometry Problems Revisited ..."
+   },
+   {
+    "paper_id": "1810.01786",
+    "title": "Towards Uniform Online Spherical Tessellations - arXiv"
+   },
+   {
+    "paper_id": "2510.26144",
+    "title": "The FM Agent - arXiv"
+   },
+   {
+    "paper_id": "2605.04715",
+    "title": "On the Complexity of Minimum Riesz s-Energy Subset Selection in ..."
+   },
+   {
+    "paper_id": "1411.7819",
+    "title": "Uniformity of point samples in metric spaces using gap ratio - arXiv"
+   },
+   {
+    "paper_id": "2111.07304",
+    "title": "Area-Optimal Simple Polygonalizations: The CG Challenge 2019"
+   },
+   {
+    "paper_id": "2502.02530",
+    "title": "Max-Min Diversification with Asymmetric Distances - arXiv"
+   },
+   {
+    "paper_id": "2405.20424",
+    "title": "Euclidean Maximum Matchings in the Plane\u2014Local to Global - arXiv"
+   },
+   {
+    "paper_id": "2205.08028",
+    "title": "Browser-based Hyperbolic Visualization of Graphs - arXiv"
+   },
+   {
+    "paper_id": "2603.18812",
+    "title": "Central Triangulation under Parallel Flip Operations: The CG:SHOP ..."
+   }
+  ],
+  "shortlist": [
+   {
+    "paper_id": "2411.19826",
+    "title": "Optimality of Gerver's Sofa",
+    "score": 0.383,
+    "shared_topics": [
+     "math.CO",
+     "math.MG",
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construction",
+     "maximum"
+    ],
+    "found_via": "math.MG",
+    "published": "2024-11-29T16:37:23.000Z",
+    "votes": 56
+   },
+   {
+    "paper_id": "2609.00393",
+    "title": "A Dimension-Reducing Fr\u00e9chet Simplification Oracle",
+    "score": 0.284,
+    "shared_topics": [
+     "cs.CG"
+    ],
+    "matched_terms": [
+     "all",
+     "distance",
+     "find",
+     "into",
+     "one",
+     "plane",
+     "query",
+     "real",
+     "where"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-08-31T21:23:47.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.02804",
+    "title": "frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study",
+    "score": 0.205,
+    "shared_topics": [
+     "evolutionary-algorithms",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "directly",
+     "into",
+     "maximum",
+     "minimum",
+     "ratio",
+     "same",
+     "search",
+     "three",
+     "two"
+    ],
+    "found_via": "evolutionary-algorithms",
+    "published": "2026-09-02T16:40:46.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.01528",
+    "title": "Sierpi\u0144ski--Knopp Wasserstein Distance for Persistence Diagrams and Applications to 2-Wasserstein Approximation",
+    "score": 0.212,
+    "shared_topics": [
+     "cs.CG",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "benchmark",
+     "between",
+     "directly",
+     "distance",
+     "into",
+     "one",
+     "per",
+     "points",
+     "positive",
+     "their",
+     "two",
+     "while"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T16:57:04.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.03355",
+    "title": "ALRA: Adaptive Local Relational Alignment for Logit-Based Pre-training Distillation of Autoregressive Language Models",
+    "score": 0.125,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "across",
+     "candidate",
+     "matches",
+     "objective",
+     "only",
+     "pairwise",
+     "points",
+     "select",
+     "two",
+     "vocabulary",
+     "while"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-03T04:26:39.000Z",
+    "votes": 10
+   },
+   {
+    "paper_id": "2609.05364",
+    "title": "Design Docs Are All You Need: An AI-native Machine-Learning Performance Tool",
+    "score": 0.117,
+    "shared_topics": [
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "all",
+     "construction",
+     "contains",
+     "edit",
+     "enough",
+     "into",
+     "not",
+     "only",
+     "two"
+    ],
+    "found_via": "optimization-methods",
+    "published": "2026-09-04T17:08:51.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04591",
+    "title": "Balanced Support Calibrations for Moser's Worm Problem: Exact Certificate and Bound of Triangular Cover",
+    "score": 0.277,
+    "shared_topics": [
+     "math.MG"
+    ],
+    "matched_terms": [
+     "checks",
+     "minimum",
+     "one",
+     "positive",
+     "satisfy",
+     "three",
+     "two"
+    ],
+    "found_via": "math.MG",
+    "published": "2026-09-04T00:46:13.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.05414",
+    "title": "Non-Hamiltonian $\\frac{3}{2}$-Tough Plane Triangulations",
+    "score": 0.277,
+    "shared_topics": [
+     "math.CO"
+    ],
+    "matched_terms": [
+     "construction",
+     "distance",
+     "not",
+     "pairwise",
+     "plane",
+     "positive",
+     "three"
+    ],
+    "found_via": "math.CO",
+    "published": "2026-09-04T17:58:53.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04294",
+    "title": "Approximating CDTW Distance of Piecewise Algebraic Curves",
+    "score": 0.223,
+    "shared_topics": [
+     "cs.CG",
+     "math.OC"
+    ],
+    "matched_terms": [
+     "between",
+     "distance",
+     "higher",
+     "not",
+     "two",
+     "where"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-03T13:42:37.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2504.12519",
+    "title": "Corner Gradient Descent",
+    "score": 0.189,
+    "shared_topics": [
+     "math.OC",
+     "optimization-methods"
+    ],
+    "matched_terms": [
+     "deterministic",
+     "max",
+     "min",
+     "plane",
+     "their",
+     "where"
+    ],
+    "found_via": "math.OC",
+    "published": "2025-04-16T22:39:41.000Z",
+    "votes": 239
+   },
+   {
+    "paper_id": "2609.00917",
+    "title": "The Discrete Harmonic Center of a Quadrilateral",
+    "score": 0.189,
+    "shared_topics": [
+     "cs.CG",
+     "math.MG"
+    ],
+    "matched_terms": [
+     "across",
+     "all",
+     "function",
+     "minimum",
+     "plane",
+     "points"
+    ],
+    "found_via": "cs.CG",
+    "published": "2026-09-01T08:44:27.000Z",
+    "votes": 0
+   },
+   {
+    "paper_id": "2609.04659",
+    "title": "A Complete Resolution of Forsythe's Conjecture for Restarted Conjugate Gradients",
+    "score": 0.148,
+    "shared_topics": [
+     "math.OC"
+    ],
+    "matched_terms": [
+     "construction",
+     "never",
+     "not",
+     "positive",
+     "published",
+     "real"
+    ],
+    "found_via": "math.OC",
+    "published": "2026-09-04T02:46:48.000Z",
+    "votes": 0
+   }
+  ],
+  "note": "Consider `shortlist` AND `keyword_matches` together. The shortlist is ranked but popularity-biased, so specialist work sinks; the keyword matches are unranked but are where domain-specific papers appear. Ranking is mechanical (topic and word overlap) and understands nothing about what a paper does \u2014 read the abstracts and drop the ones that cannot bear on this task."
+ },
+ "candidates": [
+  {
+   "paper_id": "2601.05943",
+   "title": "Global Optimization for Combinatorial Geometry Problems Revisited ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2510.26144",
+   "title": "The FM Agent - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1411.7819",
+   "title": "Uniformity of point samples in metric spaces using gap ratio - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "1810.01786",
+   "title": "Towards Uniform Online Spherical Tessellations - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2405.20424",
+   "title": "Euclidean Maximum Matchings in the Plane\u2014Local to Global - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2205.08028",
+   "title": "Browser-based Hyperbolic Visualization of Graphs - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2111.07304",
+   "title": "Area-Optimal Simple Polygonalizations: The CG Challenge 2019",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "openalex:W2061585704",
+   "title": "The dynamical distance and intrinsic structure of the globular cluster\u03c9Centauri",
+   "source": "scholar"
+  },
+  {
+   "paper_id": "2411.19826",
+   "title": "Optimality of Gerver's Sofa",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2605.04715",
+   "title": "On the Complexity of Minimum Riesz s-Energy Subset Selection in ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2502.02530",
+   "title": "Max-Min Diversification with Asymmetric Distances - arXiv",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2603.18812",
+   "title": "Central Triangulation under Parallel Flip Operations: The CG:SHOP ...",
+   "source": "keyword_matches"
+  },
+  {
+   "paper_id": "2609.00393",
+   "title": "A Dimension-Reducing Fr\u00e9chet Simplification Oracle",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.01528",
+   "title": "Sierpi\u0144ski--Knopp Wasserstein Distance for Persistence Diagrams and Applications to 2-Wasserstein Approximation",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.04591",
+   "title": "Balanced Support Calibrations for Moser's Worm Problem: Exact Certificate and Bound of Triangular Cover",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.05414",
+   "title": "Non-Hamiltonian $\\frac{3}{2}$-Tough Plane Triangulations",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "2609.04294",
+   "title": "Approximating CDTW Distance of Piecewise Algebraic Curves",
+   "source": "shortlist"
+  },
+  {
+   "paper_id": "openalex:W2783489174",
+   "title": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness",
+   "source": "scholar"
+  }
+ ],
+ "scholar": {
+  "openalex:W2061585704": {
+   "paper_id": "openalex:W2061585704",
+   "title": "The dynamical distance and intrinsic structure of the globular cluster\u03c9Centauri",
+   "topics": [
+    "Physics",
+    "Globular cluster",
+    "Rotation (mathematics)",
+    "Stars",
+    "Orbital plane",
+    "Orbit (dynamics)"
+   ],
+   "published": "2005",
+   "votes": 302,
+   "venue": "Astronomy and Astrophysics",
+   "pdf_urls": [
+    "https://www.aanda.org/articles/aa/pdf/2006/02/aa3061-05.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1051/0004-6361:20053061",
+   "full_text": false
+  },
+  "openalex:W2783489174": {
+   "paper_id": "openalex:W2783489174",
+   "title": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness",
+   "topics": [
+    "Popularity",
+    "Robustness (evolution)",
+    "Variety (cybernetics)",
+    "Criticism",
+    "Globe",
+    "Composite indicator"
+   ],
+   "published": "2018",
+   "votes": 1244,
+   "venue": "Social Indicators Research",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11205-017-1832-9.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1007/s11205-017-1832-9",
+   "full_text": true
+  },
+  "openalex:W2146942363": {
+   "paper_id": "openalex:W2146942363",
+   "title": "LHCb detector performance",
+   "topics": [
+    "Physics",
+    "Large Hadron Collider",
+    "Detector",
+    "Particle physics",
+    "Charm (quantum number)",
+    "Spectrometer"
+   ],
+   "published": "2015",
+   "votes": 1064,
+   "venue": "International Journal of Modern Physics A",
+   "pdf_urls": [
+    "https://pure.rug.nl/ws/files/130328286/s0217751x15300227.pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1142/s0217751x15300227",
+   "full_text": null
+  },
+  "openalex:W2084855057": {
+   "paper_id": "openalex:W2084855057",
+   "title": "Identification of structure in condensed matter with the topological cluster classification",
+   "topics": [
+    "Cluster (spacecraft)",
+    "Monatomic ion",
+    "Voronoi diagram",
+    "Topology (electrical circuits)",
+    "Binary number",
+    "Simple (philosophy)"
+   ],
+   "published": "2013",
+   "votes": 184,
+   "venue": "The Journal of Chemical Physics",
+   "pdf_urls": [
+    "https://aip.scitation.org/doi/pdf/10.1063/1.4832897"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1063/1.4832897",
+   "full_text": null
+  },
+  "openalex:W2169527365": {
+   "paper_id": "openalex:W2169527365",
+   "title": "A review of methods for the calculation of solution free energies and the modelling of systems in solution",
+   "topics": [
+    "Biochemical engineering",
+    "Solubility",
+    "Drug development",
+    "Drug",
+    "Aqueous medium",
+    "Computer science"
+   ],
+   "published": "2015",
+   "votes": 531,
+   "venue": "Physical Chemistry Chemical Physics",
+   "pdf_urls": [
+    "https://pubs.rsc.org/en/content/articlepdf/2015/cp/c5cp00288e"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1039/c5cp00288e",
+   "full_text": null
+  },
+  "openalex:W1591258193": {
+   "paper_id": "openalex:W1591258193",
+   "title": "Physics and Detectors at CLIC: CLIC Conceptual Design Report",
+   "topics": [
+    "Detector",
+    "Physics",
+    "Collider",
+    "Benchmark (surveying)",
+    "Particle physics",
+    "Physics beyond the Standard Model"
+   ],
+   "published": "2012",
+   "votes": 357,
+   "venue": "DESY (CERN, DESY, Fermilab, IHEP, and SLAC)",
+   "pdf_urls": [
+    "https://bib-pubdb1.desy.de/search?p=id:%22PHPPUBDB-23252%22"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.5170/cern-2012-003",
+   "full_text": null
+  },
+  "openalex:W1989914740": {
+   "paper_id": "openalex:W1989914740",
+   "title": "Deterministic planning in the fifth international planning competition: PDDL3 and experimental evaluation of the planners",
+   "topics": [
+    "Competition (biology)",
+    "Computer science",
+    "Plan (archaeology)",
+    "Quality (philosophy)",
+    "Benchmark (surveying)",
+    "Field (mathematics)"
+   ],
+   "published": "2008",
+   "votes": 296,
+   "venue": "Artificial Intelligence",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0004370208001847/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.artint.2008.10.012",
+   "full_text": null
+  },
+  "openalex:W1977659080": {
+   "paper_id": "openalex:W1977659080",
+   "title": "Distributing many points on spheres: Minimal energy and designs",
+   "topics": [
+    "SPHERES",
+    "Mathematics",
+    "Energy (signal processing)",
+    "Statistics",
+    "Engineering",
+    "Aerospace engineering"
+   ],
+   "published": "2015",
+   "votes": 110,
+   "venue": "Journal of Complexity",
+   "pdf_urls": [
+    "https://www.sciencedirect.com/science/article/pii/S0885064X15000205/pdf"
+   ],
+   "arxiv_id": "",
+   "doi": "https://doi.org/10.1016/j.jco.2015.02.003",
+   "full_text": null
+  }
+ }
+}
