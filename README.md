@@ -37,7 +37,7 @@ Contents: [1. Setup](#1-setup) · [2. Quickstart](#2-quickstart) · [3. Running 
 ### Python environment
 
 ```bash
-git clone <repository URL> PaperAgentNetwork && cd PaperAgentNetwork
+git clone https://github.com/Henri-XYu02/PaperAgentNetwork.git PaperAgentNetwork && cd PaperAgentNetwork
 python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
@@ -265,8 +265,8 @@ wait %2 %3 && echo "$(date '+%F %T') ALL DONE" >> "$LOGDIR/queue.log"
 All runs use the settings in section 3, with the lane environment above exported. Scores are the best
 leaderboard entry of each run, averaged over replicates.
 
-**Main comparison**: 20 tasks, three replicates each: six mathematics and signal-processing tasks, five
-systems tasks, three engineering tasks, TravelPlanner, SciCode's Ewald problem, and four MLE-Bench
+**Main comparison**: 21 tasks, three replicates each: six mathematics and signal-processing tasks, five
+systems tasks, four engineering tasks, TravelPlanner, SciCode's Ewald problem, and four MLE-Bench
 prediction tasks (TASKS.md lists them).
 
 ```bash
@@ -277,10 +277,10 @@ TASKS="ada_circle_square ada_circle_rect ada_heilbronn_tri ada_heilbronn_convex 
 for t in $TASKS; do scripts/run_lane.sh "$t" $t:30 $t:30 $t:30 > "$LOGDIR/lane_$t.log" 2>&1 & done
 wait
 scripts/run_lane.sh timed autolab_levenshtein:30 autolab_levenshtein:30 autolab_levenshtein:30 \
-    > "$LOGDIR/lane_timed.log" 2>&1
+    autolab_bvh:30 autolab_bvh:30 autolab_bvh:30 > "$LOGDIR/lane_timed.log" 2>&1
 ```
 
-The CPU-timed task runs last, in a lane of its own, with nothing else on the machine.
+The CPU-timed tasks run last, in a lane of their own, with nothing else on the machine.
 
 **Leave-one-out ablation and strong baseline**: 8 tasks, three runs per configuration, every
 configuration (Full included) in one setting. `scripts/run_ablations.sh` runs them:
@@ -292,19 +292,30 @@ configuration (Full included) in one setting. `scripts/run_ablations.sh` runs th
 | nopapers | `PAPERS=3 PAN_NO_PAPERS=1` |
 | neither | `PAPERS=1 PAN_NO_PAPERS=1 PAN_NO_REFILL=1` |
 | uniform | `PAN_UNIFORM=1`: round-robin turns, no retirement or reserve admission |
-| norelay | `PAN_NO_RELAY=1`: agents never see each other's reports or reference programs |
-| nopersist | `PAN_NO_PERSIST=1`: a fresh agent session every turn, given its paper, best program and report history |
 | oepapers | OpenEvolve with the three selected papers' method indexes in its system prompt |
 
 ```bash
-MODEL=gpt-5.6-luna scripts/run_ablations.sh 12 full single nopapers neither uniform norelay nopersist oepapers
+MODEL=gpt-5.6-luna scripts/run_ablations.sh 12 full single nopapers neither uniform oepapers
 ```
 
 The model also makes the controller's judgement calls. Set `PAN_BEDROCK_KEYS` to an IAM access-key
 CSV to call it through Amazon Bedrock.
 
-**Other ablation switches**, each an environment variable set to `1`: `PAN_NO_LOCAL_RUN` (programs
-run only through the evaluator) and `PAN_NO_SHELL` (only the scoring command is allowed).
+**Baselines with 45 evaluations**: AdaEvolve and OpenEvolve on the same 8 tasks, three replicates each:
+
+```bash
+TASKS="ada_signal autolab_adaptive_compression autolab_resnet_bit_flip ada_heilbronn_tri
+       adrs_llm_sql ada_circle_square adrs_txn ada_heilbronn_convex"
+for r in 451 452 453; do for t in $TASKS; do for a in adaevolve openevolve; do
+  .venv/bin/python scripts/skydiscover_bridge.py --algo $a --task $t --max-evaluations 45 --replicate $r \
+      --model openai/gpt-5.6-luna
+done; done; done
+```
+
+**Other ablation switches**, each an environment variable set to `1`: `PAN_NO_RELAY` (agents never
+see each other's reports or reference programs), `PAN_NO_PERSIST` (a fresh agent session every turn),
+`PAN_NO_LOCAL_RUN` (programs run only through the evaluator) and `PAN_NO_SHELL` (only the scoring
+command is allowed). `PAN_PAPERS_FROM=<task>` gives a run another task's saved papers.
 
 ---
 
@@ -320,7 +331,7 @@ Each task has a **pool** of candidate papers and a saved **choice** from it:
 | `paper/cache/tree/<id>.json` | the method index agents read first: each method, how it works, its parameters and pages |
 | `paper/pdf/*.pdf` | PDFs downloaded or added by hand |
 
-`selections/` holds the saved pools and selections of the paper's tasks (paper ids and titles; abstracts
+`selections/` holds the saved pools and selections of the paper's 15 mathematics, systems and engineering tasks (paper ids and titles; abstracts
 belong to each paper's authors or publisher and are left out). Copy them to `paper/pools/` to run a task
 with the paper's choice of papers instead of selecting again.
 

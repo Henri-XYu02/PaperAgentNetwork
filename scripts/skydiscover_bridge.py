@@ -43,6 +43,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 from pan import DATA  # noqa: E402
 from pan.experiments.tasks import get_task, use_data_scratch  # noqa: E402
+from pan.orchestration.agent import bedrock_base_url  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 PAN_PY = sys.executable           # this interpreter scores candidates
@@ -145,6 +146,44 @@ if _oe is not None:
     _oe.OpenAILLM.__init__ = __init__
 
     _oe.OpenAILLM._call_api = _call_api
+
+# AdaEvolve uses SkyDiscover's own client. It sends reasoning-model parameters only
+# for names starting `gpt-5` on OpenAI's own URL, so the Bedrock id `us.openai.gpt-5...`
+# got sampling parameters Bedrock rejects. Its calls are logged like OpenEvolve's.
+try:
+    import skydiscover.llm.openai as _sd
+except ImportError:
+    _sd = None
+if _sd is not None:
+    import json as _json, os as _os
+    _is_reasoning = _sd.is_openai_reasoning_model
+
+    def is_openai_reasoning_model(model_name, api_base):
+        if "bedrock-runtime" in (api_base or ""):
+            return _is_reasoning(model_name.split("us.openai.")[-1], "https://api.openai.com")
+        return _is_reasoning(model_name, api_base)
+
+    _sd.is_openai_reasoning_model = is_openai_reasoning_model
+    _sd_init = _sd.OpenAILLM.__init__
+
+    def _sd_logged_init(self, *a, **kw):
+        _sd_init(self, *a, **kw)
+        if not _os.environ.get("PAN_TOKEN_LOG"):
+            return
+        create = self.client.chat.completions.create
+
+        def create_and_log(**params):
+            response = create(**params)
+            u = response.usage
+            cached = getattr(getattr(u, "prompt_tokens_details", None), "cached_tokens", 0) or 0
+            with open(_os.environ["PAN_TOKEN_LOG"], "a") as f:
+                f.write(_json.dumps({"in": u.prompt_tokens, "cached": cached,
+                                     "out": u.completion_tokens}) + "\\n")
+            return response
+
+        self.client.chat.completions.create = create_and_log
+
+    _sd.OpenAILLM.__init__ = _sd_logged_init
 '''
 
 
@@ -203,12 +242,15 @@ def build(algo: str, task_name: str, cap: int, model: str, replicate: int,
                                      sign=1 if task.higher_is_better else -1,
                                      log_path=str(log_path)))
 
+    # `-m` rebuilds the model list from the command line with the provider's
+    # default URL, so the base URL is passed on the command line as well.
+    base = {"api_base": bedrock_base_url() if os.environ.get("PAN_BEDROCK_KEYS")
+            else "https://api.openai.com/v1"}
     config = {
         # Twice the cap: an iteration whose generation fails evaluates nothing,
         # so `cap` iterations could end short of the budget. The shim enforces it.
         "max_iterations": 2 * cap,
-        "llm": {"models": [{"name": model, "weight": 1.0}],
-                "api_base": "https://api.openai.com/v1"},
+        "llm": {"models": [{"name": model, "weight": 1.0}], **base},
         "search": {"type": ALGOS[algo]},
         "prompt": {"system_message": task.description[:6000] + (
             "\n\n## Research papers\nMethods from papers selected for this task. Draw "
@@ -219,7 +261,8 @@ def build(algo: str, task_name: str, cap: int, model: str, replicate: int,
     import yaml
     (inpt / "config.yaml").write_text(yaml.safe_dump(config, sort_keys=False))
     command = [SKY_RUN, str(program), str(evaluator), "-c", str(inpt / "config.yaml"),
-               "-s", ALGOS[algo], "-m", model, "-i", str(2 * cap), "-o", str(out)]
+               "-s", ALGOS[algo], "-m", model, "-i", str(2 * cap), "-o", str(out),
+           "--api-base", base["api_base"]]
     return command, log_path
 
 

@@ -233,6 +233,61 @@ runner.run()
     return workdir
 
 
+# Loaded by run_evo.py when PAN_BEDROCK_KEYS is set. Shinka resolves providers and
+# prices by model name, so the config keeps the OpenAI name and requests are renamed
+# to Bedrock's id here. Bedrock serves no OpenAI embedding model, so the novelty
+# filter's embeddings come from Titan Text Embeddings v2.
+BEDROCK_PATCH = '''import asyncio, csv, json, os
+import boto3
+import openai.resources.responses as _responses
+from shinka.embed import embedding as _embedding
+
+_MODEL = os.environ["PAN_BEDROCK_MODEL"]
+
+
+def _rename(kw):
+    if not str(kw.get("model", "")).startswith("us."):
+        kw["model"] = _MODEL
+    return kw
+
+
+_sync = _responses.Responses.create
+_responses.Responses.create = lambda self, *a, **kw: _sync(self, *a, **_rename(kw))
+_async = _responses.AsyncResponses.create
+
+
+async def _acreate(self, *a, **kw):
+    return await _async(self, *a, **_rename(kw))
+
+
+_responses.AsyncResponses.create = _acreate
+
+_row = next(csv.DictReader(open(os.environ["PAN_BEDROCK_KEYS"], encoding="utf-8-sig")))
+_titan = boto3.client(
+    "bedrock-runtime", region_name=os.environ.get("PAN_BEDROCK_REGION", "us-east-1"),
+    aws_access_key_id=next(v for k, v in _row.items() if "Access key ID" in k),
+    aws_secret_access_key=next(v for k, v in _row.items() if "Secret" in k))
+
+
+def get_embedding(self, code):
+    single = isinstance(code, str)
+    vectors = [json.loads(_titan.invoke_model(
+        modelId="amazon.titan-embed-text-v2:0",
+        body=json.dumps({"inputText": text[:40000] or " "}))["body"].read())["embedding"]
+        for text in ([code] if single else code)]
+    return (vectors[0] if single else vectors), 0.0
+
+
+async def embed_async(self, code):
+    return await asyncio.to_thread(get_embedding, self, code)
+
+
+_embedding.EmbeddingClient.get_embedding = get_embedding
+_embedding.AsyncEmbeddingClient.get_embedding = get_embedding
+_embedding.AsyncEmbeddingClient.embed_async = embed_async
+'''
+
+
 def main() -> int:
     use_data_scratch()
     parser = argparse.ArgumentParser()
@@ -251,9 +306,19 @@ def main() -> int:
     print(f"built {workdir}")
     if args.build_only:
         return 0
-    key = (Path(__file__).resolve().parent.parent / "api_key" / ".api-key.txt").read_text().strip()
-    done = subprocess.run([sys.executable, "run_evo.py"], cwd=workdir,
-                          env={**__import__("os").environ, "OPENAI_API_KEY": key})
+    import os
+    if os.environ.get("PAN_BEDROCK_KEYS"):
+        from pan.orchestration.agent import bedrock_base_url, bedrock_token
+        (workdir / "bedrock_patch.py").write_text(BEDROCK_PATCH)
+        evo = workdir / "run_evo.py"
+        if not evo.read_text().startswith("import bedrock_patch"):
+            evo.write_text("import bedrock_patch  # noqa: F401\n" + evo.read_text())
+        api = {"OPENAI_API_KEY": bedrock_token(os.environ["PAN_BEDROCK_KEYS"]),
+               "OPENAI_BASE_URL": bedrock_base_url(), "PAN_BEDROCK_MODEL": f"us.openai.{args.model}"}
+    else:
+        api = {"OPENAI_API_KEY": (Path(__file__).resolve().parent.parent / "api_key"
+                                  / ".api-key.txt").read_text().strip()}
+    done = subprocess.run([sys.executable, "run_evo.py"], cwd=workdir, env={**os.environ, **api})
     return done.returncode
 
 

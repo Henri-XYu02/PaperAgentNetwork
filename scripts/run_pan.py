@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import dataclasses
 import json
+import os
 import sys
 import traceback
 from pathlib import Path
@@ -198,6 +199,14 @@ def main() -> int:
             # which would pick different papers and overwrite the frozen
             # selection every other run reads.
             choices = pipeline.load_selection(args.task, args.papers)
+            # Random-paper control: another task's saved team, so the agents get
+            # papers chosen the same way but for a different problem.
+            papers_from = os.environ.get("PAN_PAPERS_FROM")
+            if papers_from:
+                pipeline.load_pool(papers_from)
+                adapter.scholar_papers.update(pipeline.RETRIEVED_SCHOLAR)
+                choices = pipeline.load_selection(papers_from, args.papers)
+                print(f"random-paper control: papers from {papers_from}")
             if choices is None:
                 for papers in (3, 4, 5):
                     saved = pipeline.load_selection(args.task, papers)

@@ -300,14 +300,20 @@ def main() -> None:
     out = ROOT / "runs" / slug(args.task, args.replicate)
     if out.exists() and not args.resume:
         shutil.rmtree(out)
-    key = (REPO / "api_key" / ".api-key.txt").read_text().strip()
+    import os
+    if os.environ.get("PAN_BEDROCK_KEYS"):
+        # Pass the Bedrock model id as --model (e.g. us.openai.gpt-5.6-luna).
+        from pan.orchestration.agent import bedrock_base_url, bedrock_token
+        api = {"API_KEY": bedrock_token(os.environ["PAN_BEDROCK_KEYS"]), "API_BASE": bedrock_base_url()}
+    else:
+        api = {"API_KEY": (REPO / "api_key" / ".api-key.txt").read_text().strip(), "API_BASE": API_BASE}
     subprocess.run(
         [CODEEVOLVE_PY, "-m", "codeevolve.cli", "--y",
          f"--inpt_dir={inpt}/", f"--cfg_path={inpt}/config.yaml", f"--out_dir={out}/",
          # -1 loads the latest per-island checkpoint; 0 starts fresh.
          f"--load_ckpt={-1 if args.resume else 0}"],
         cwd=str(inpt),
-        env={**__import__("os").environ, "API_KEY": key, "API_BASE": API_BASE},
+        env={**os.environ, **api},
         # CodeEvolve asks "Do you wish to continue?" on stdin before starting.
         input="y\n", text=True, check=False,
     )
